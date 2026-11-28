@@ -269,7 +269,7 @@ async function main() {
     await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(800);
     await js(`document.activeElement&&document.activeElement.blur&&document.activeElement.blur();return 1`); await sleep(800);
     // C: a long Reports list scrolls both ways
-    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`).then(v => console.log("    C show:", JSON.stringify(v))); await sleep(1200);
+    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B, Reading A",files:[]});save();show("reports");return 1`).then(v => console.log("    C show:", JSON.stringify(v))); await sleep(1200);
     const a = await where(); await swipe("up"); const b2 = await where(); await swipe("down"); await swipe("down"); await swipe("down"); const c = await where();
     ok("a long Reports list scrolls down and back up", b2.y > a.y && c.y <= 2 && c.h2 >= 0, `${JSON.stringify(a)} → ${JSON.stringify(b2)} → ${JSON.stringify(c)}`);
     await js(`state.reports=(state.reports||[]).filter(r=>!/^tr\d/.test(r.id));save();show("home");return 1`); await sleep(500);
