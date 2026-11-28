@@ -283,7 +283,7 @@ async function main() {
   }
   if (step("schedule")) { // ---- the plan's accommodations page and the school staff page are read on the phone too
     const pa = await js(`const t0=Date.now();try{state.plan.accoms=[];const b=Uint8Array.from(atob("${PLAN_B64}"),c=>c.charCodeAt(0));const r=await readPlanPage(new Blob([b],{type:"image/jpeg"}));return{secs:Math.round((Date.now()-t0)/1000),rows:r.filter(x=>x.keep).map(x=>x.text)}}catch(e){return{secs:Math.round((Date.now()-t0)/1000),err:String(e&&e.message||e)}}`);
-    ok("plan page: accommodations read on this phone", pa && pa.rows && pa.rows.length >= 5 && pa.rows.some(x => /Extended time/.test(x)) && !pa.rows.some(x => /Daily|All classes/.test(x)), JSON.stringify(pa).slice(0, 300));
+    ok("plan page: accommodations read on this phone", pa && pa.rows && pa.rows.length >= 5 && pa.rows.some(x => /Extended time/.test(x)) && !pa.rows.some(x => /Daily|All classes/.test(x)) && pa.rows.every(x => /^[A-Z]/.test(x) && x.length < 60), JSON.stringify(pa).slice(0, 300));
     const sp = await js(`const t0=Date.now();try{state.child.contacts=[];state.child.to="";const b=Uint8Array.from(atob("${STAFF_B64}"),c=>c.charCodeAt(0));const r=await readStaffPage(new Blob([b],{type:"image/png"}));return{secs:Math.round((Date.now()-t0)/1000),rows:r.map(x=>(x.keep?"x ":"- ")+x.name+"/"+x.role+"/"+x.email)}}catch(e){return{secs:Math.round((Date.now()-t0)/1000),err:String(e&&e.message||e)}}`);
     ok("staff page: contacts read on this phone", sp && sp.rows && sp.rows.filter(x => x.startsWith("x ")).length >= 4 && sp.rows.some(x => /Fields\/School Counselor/.test(x)), JSON.stringify(sp).slice(0, 300));
   }
