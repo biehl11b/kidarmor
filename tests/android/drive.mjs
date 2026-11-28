@@ -4,6 +4,8 @@
 import { execSync, execFileSync } from "child_process";
 import fs from "fs";
 const SCHED_B64 = fs.readFileSync(new URL("../fixtures/schedules/paper-photo.jpg", import.meta.url)).toString("base64");
+const PLAN_B64 = fs.readFileSync(new URL("../fixtures/plans/plan-photo.jpg", import.meta.url)).toString("base64");
+const STAFF_B64 = fs.readFileSync(new URL("../fixtures/staff/staff-page.png", import.meta.url)).toString("base64");
 const PKG = "com.coastlinecode.kidarmor", OUT = process.env.OUT || "emu";
 fs.mkdirSync(OUT, { recursive: true });
 const LONG = !!process.env.LONG;
@@ -168,6 +170,12 @@ async function main() {
     const saved = await waitFor(`state.docs.length>${before}`, 15000);
     const d = await js(`const d=state.docs[state.docs.length-1];if(!d)return null;const f=await getFile(d.files[0].id);let rd=-1,err="";try{rd=(await f.blob.arrayBuffer()).byteLength}catch(e){err=e.message}return{name:d.name,type:f&&f.type,size:f&&f.blob.size,pickedSize:d.files[0].size,readBytes:rd,err}`);
     ok("photo saved with the case", saved && d && d.readBytes > 100, JSON.stringify(d)); snap("photo-saved");
+  }
+  if (step("schedule")) { // ---- the plan's accommodations page and the school staff page are read on the phone too
+    const pa = await js(`const t0=Date.now();try{state.plan.accoms=[];const b=Uint8Array.from(atob("${PLAN_B64}"),c=>c.charCodeAt(0));const r=await readPlanPage(new Blob([b],{type:"image/jpeg"}));return{secs:Math.round((Date.now()-t0)/1000),rows:r.filter(x=>x.keep).map(x=>x.text)}}catch(e){return{secs:Math.round((Date.now()-t0)/1000),err:String(e&&e.message||e)}}`);
+    ok("plan page: accommodations read on this phone", pa && pa.rows && pa.rows.length >= 5 && pa.rows.some(x => /Extended time/.test(x)) && !pa.rows.some(x => /Daily|All classes/.test(x)), JSON.stringify(pa).slice(0, 300));
+    const sp = await js(`const t0=Date.now();try{state.child.contacts=[];state.child.to="";const b=Uint8Array.from(atob("${STAFF_B64}"),c=>c.charCodeAt(0));const r=await readStaffPage(new Blob([b],{type:"image/png"}));return{secs:Math.round((Date.now()-t0)/1000),rows:r.map(x=>(x.keep?"x ":"- ")+x.name+"/"+x.role+"/"+x.email)}}catch(e){return{secs:Math.round((Date.now()-t0)/1000),err:String(e&&e.message||e)}}`);
+    ok("staff page: contacts read on this phone", sp && sp.rows && sp.rows.filter(x => x.startsWith("x ")).length >= 4 && sp.rows.some(x => /Fields\/School Counselor/.test(x)), JSON.stringify(sp).slice(0, 300));
   }
   if (step("schedule")) { // ---- a phone photo of a paper schedule is read on the phone and fills in classes
     await js(`show("me");return 1`); await sleep(1000);

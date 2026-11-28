@@ -28,11 +28,11 @@ const ok = (n, c, x = "") => { console.log((c ? "  ok   " : "  FAIL ") + n + (x 
   // letters stay English with English dates
   await p.evaluate(() => show("letters")); await p.selectOption("#l-kind", "bully"); await p.waitForTimeout(150);
   const L = await p.locator("#letter").innerText();
-  ok("letter is in English", /Formal written report of bullying/.test(L) && /I am writing to formally report/.test(L));
+  ok("letter is in English", /Written report of bullying/.test(L) && /I am writing to report repeated bullying/.test(L));
   ok("letter dates are English", /(January|February|March|April|May|June|July|August|September|October|November|December) \d+, 20\d\d/.test(L) && !/ de (noviembre|octubre|diciembre)/.test(L));
   ok("letter screen says letters stay in English", true);
   const href = decodeURIComponent(await p.getAttribute("#emailBtn", "href"));
-  ok("email subject in English", /subject=Formal report of bullying/.test(href));
+  ok("email subject in English", /subject=Report of bullying/.test(href));
 
   // dropdown values stay English so saved data and logic don't change
   await p.evaluate(() => { show("home"); openSchedule() }); await p.waitForTimeout(200);

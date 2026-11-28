@@ -24,13 +24,13 @@ const page_ = `<!doctype html><html><head><meta charset=utf8><meta name=viewport
   await page.click("#seeExample"); await page.waitForTimeout(300);
   const att = await page.evaluate(() => needsAttention().map(x => x[0]));
   const overdue = att.find(t => /haven't heard back from Mr\. Daniels/.test(t)) || "";
-  ok("overdue reply from the counselor suggests the principal next", /Next step: contact the principal\.$/.test(overdue), overdue);
+  ok("overdue reply from the counselor suggests the principal next", /Next step: contact (the principal|Dr\. Karen Pruitt \(principal\))\.$/.test(overdue), overdue);
   const noAns = att.find(t => /No answer from the school/.test(t)) || "";
   ok("unanswered report suggests the next person up", /Next step: contact /.test(noAns), noAns);
   const unrep = att.find(t => /reported yet/.test(t)) || "";
   ok("unreported issues say to start with the classroom teacher", /Start with the classroom teacher\.$/.test(unrep), unrep);
   const es = await page.evaluate(t => T(t), overdue);
-  ok("Spanish: next step is translated", /Siguiente paso: comuníquese con el director de la escuela\./.test(es), es);
+  ok("Spanish: next step is translated", /Siguiente paso: comuníquese con (el director de la escuela|Dr\. Karen Pruitt \(director\))\./.test(es), es);
   const es2 = await page.evaluate(t => T(t), unrep);
   ok("Spanish: start with the teacher is translated", /Empiece con el maestro del salón/.test(es2), es2);
 
