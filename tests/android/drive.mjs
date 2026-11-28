@@ -61,6 +61,14 @@ async function main() {
   await sleep(1500); await click("#fsDone"); await sleep(500); await click('nav.tabs button[data-v="home"]'); await sleep(800);
   ok("child added", await js(`return state&&state.child&&state.child.name==="Ava Test"`)); snap("home");
 
+  if (step("layout")) { // ---- every screen starts below the KidArmor bar and fits the screen; the recording-notice letter works
+    for (const v of ["home", "add", "plan", "letters", "reports", "res", "me"]) {
+      const r = await js(`closeSheet&&closeSheet();show(${JSON.stringify(v)});scrollTo(0,0);await new Promise(r=>setTimeout(r,500));const h=document.querySelector("header").getBoundingClientRect().bottom,V=document.querySelector(".view:not([hidden])"),f=V&&[...V.querySelectorAll("h2,h3,p,button,.panel,.banner")].find(e=>e.offsetParent&&e.getBoundingClientRect().height>0);return{gap:f?Math.round(f.getBoundingClientRect().top-h):null,wide:document.documentElement.scrollWidth-innerWidth,headTop:Math.round(document.querySelector("header").getBoundingClientRect().top)}`);
+      ok(`${v}: starts below the KidArmor bar and fits the screen`, r && r.gap >= 0 && r.wide <= 1 && r.headTop >= 0, JSON.stringify(r)) }
+    const L = await js(`state.upcoming=[{id:"lt1",mtype:"IEP meeting",date:daysAhead(5),time:"10:00",minutes:60}];save();show("home");await new Promise(r=>setTimeout(r,300));const b=document.querySelector('[data-umn="lt1"]');if(!b)return "no button";b.click();await new Promise(r=>setTimeout(r,400));return document.querySelector("#l-kind").value+"|"+/plan to make an audio recording of the IEP meeting/.test(document.querySelector("#letter").textContent)+"|"+/subject=Notice/.test(document.querySelector("#emailBtn").href)`);
+    ok("recording notice letter opens from the meeting", L === "recnotice|true|true", String(L));
+    await js(`state.upcoming=[];save();show("home");return 1`);
+  }
   if (step("record")) { // ---- record a meeting (microphone permission + MediaRecorder on Android)
     await click("#homeRecord"); await sleep(1000); await click("#recStart"); await sleep(1500);
     // first recording asks how to make transcripts; pick the private option like a cautious parent would
