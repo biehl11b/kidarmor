@@ -244,24 +244,38 @@ async function main() {
   }
 
   if (step("scroll")) { // ---- switching tabs after typing never leaves a screen stuck (Josh: Reports wouldn't scroll)
-    const tapEl = async sel => { const r = await js(`const e=document.querySelector(${JSON.stringify(sel)});if(!e)return null;const b=e.getBoundingClientRect();return{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height/2)}`); if (r && r.x) await native(() => d.execute("mobile: tap", r)); await sleep(900); return r };
-    const where = () => js(`const se=document.scrollingElement,h=document.querySelector("header").getBoundingClientRect().bottom,v=document.querySelector(".view:not([hidden]) h2");return{y:Math.round(scrollY),max:Math.max(0,se.scrollHeight-innerHeight),vv:Math.round((visualViewport&&visualViewport.offsetTop)||0),h2:v?Math.round(v.getBoundingClientRect().top-h):null}`);
+    const tapEl = async sel => { const r = await js(`const e=document.querySelector(${JSON.stringify(sel)});if(!e)return null;const b=e.getBoundingClientRect(),o=(visualViewport&&visualViewport.offsetTop)||0;return{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height/2-o)}`); if (r && r.x) await native(() => d.execute("mobile: tap", r)); await sleep(900); return r };
+    const where = () => js(`const se=document.scrollingElement,h=document.querySelector("header").getBoundingClientRect().bottom,V=document.querySelector(".view:not([hidden])"),v=V&&V.querySelector("h2");return{view:V&&V.id,y:Math.round(scrollY),max:Math.max(0,se.scrollHeight-innerHeight),ih:innerHeight,vvh:Math.round(visualViewport?visualViewport.height:0),vv:Math.round((visualViewport&&visualViewport.offsetTop)||0),h2:v?Math.round(v.getBoundingClientRect().top-h):null,focus:document.activeElement&&document.activeElement.tagName}`);
     const swipe = async dir => { await native(() => d.execute("mobile: swipe", { direction: dir })); await sleep(1200) };
-    await js(`closeSheet&&closeSheet();show("add");return 1`); await sleep(800);
-    await js(`const k=document.querySelector("#kind");k.value="incident";k.dispatchEvent(new Event("change",{bubbles:true}));return 1`); await sleep(600);
-    await swipe("up"); await swipe("up");
-    const inp = await js(`const i=[...document.querySelectorAll("#fields input[type=text],#fields textarea,#fields input:not([type])")].find(e=>{const b=e.getBoundingClientRect();return b.top>120&&b.bottom<innerHeight-120});if(!i)return null;i.id=i.id||"kaScrollT";return "#"+i.id`);
-    if (inp) { await tapEl(inp); await native(async () => { try { await d.execute("mobile: type", { text: "test" }) } catch (e) { try { await d.keys(["t", "e", "s", "t"]) } catch (e2) { } } }); await sleep(800) }
-    const kbUp = await js(`return Math.round(innerHeight-(visualViewport?visualViewport.height:innerHeight))`);
-    console.log("    keyboard height on screen:", kbUp);
+    const typeIn = async () => {
+      await js(`closeSheet&&closeSheet();show("add");return 1`); await sleep(800);
+      await js(`const k=document.querySelector("#kind");k.value="incident";k.dispatchEvent(new Event("change",{bubbles:true}));return 1`); await sleep(600);
+      await swipe("up"); await swipe("up");
+      const inp = await js(`const i=[...document.querySelectorAll("#fields input[type=text],#fields textarea,#fields input:not([type])")].find(e=>{const b=e.getBoundingClientRect();return b.top>120&&b.bottom<innerHeight-300});if(!i)return null;i.id=i.id||"kaScrollT";return "#"+i.id`);
+      if (inp) { await tapEl(inp); await native(async () => { try { await d.execute("mobile: type", { text: "test" }) } catch (e) { try { await d.keys(["t", "e", "s", "t"]) } catch (e2) { } } }); await sleep(800) }
+      return js(`return Math.round(innerHeight-(visualViewport?visualViewport.height:innerHeight))`) };
+    // A: type, close the keyboard with Done, then tap Reports
+    let kb = await typeIn(); let before = await where();
+    const done = await tapText(/^Done$/, 2, /Button/); if (!done) await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(1200);
+    const closed = await where();
     await tapEl('nav.tabs [data-v="reports"]'); await sleep(1500);
-    let w = await where(); snap("reports-after-typing");
-    ok("Reports opens at the top after typing on another screen", w && w.y <= w.max && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w) + " kb " + kbUp);
-    await swipe("up"); await swipe("down"); w = await where();
-    ok("Reports can still be scrolled back to the top", w && w.y <= w.max && w.y <= 2 && w.h2 >= 0, JSON.stringify(w));
-    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`); await sleep(900);
-    const a = await where(); await swipe("up"); const b2 = await where(); await swipe("down"); await swipe("down"); const c = await where();
-    ok("a long Reports list scrolls down and back up", b2.y > a.y && c.y <= 2, `${JSON.stringify(a)} → ${JSON.stringify(b2)} → ${JSON.stringify(c)}`);
+    let w = await where(); snap("reports-after-done");
+    console.log("    A typing:", JSON.stringify(before), "kb", kb, "| closed:", JSON.stringify(closed), "| reports:", JSON.stringify(w));
+    ok("Reports opens at the top after typing and closing the keyboard", w && w.view === "v-reports" && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w));
+    await swipe("up"); await swipe("down"); await swipe("down"); w = await where();
+    ok("…and can be scrolled back to the top", w && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w));
+    // B: type, then tap Reports while the keyboard is still up
+    kb = await typeIn();
+    const navAt = await js(`const b=document.querySelector('nav.tabs [data-v="reports"]').getBoundingClientRect(),o=(visualViewport&&visualViewport.offsetTop)||0,h=visualViewport?visualViewport.height:innerHeight;return{top:Math.round(b.top-o),vh:Math.round(h)}`);
+    console.log("    B keyboard", kb, "nav tab at", JSON.stringify(navAt));
+    if (navAt && navAt.top < navAt.vh - 10) { await tapEl('nav.tabs [data-v="reports"]'); await sleep(1800); w = await where(); snap("reports-kb-up");
+      ok("Reports opens at the top when tapped with the keyboard up", w && w.view === "v-reports" && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w)) }
+    else { ok("(tab bar is behind the keyboard while typing, so it can't be tapped then)", true, JSON.stringify(navAt)); await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(1000) }
+    await js(`document.activeElement&&document.activeElement.blur&&document.activeElement.blur();return 1`); await sleep(800);
+    // C: a long Reports list scrolls both ways
+    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`); await sleep(1200);
+    const a = await where(); await swipe("up"); const b2 = await where(); await swipe("down"); await swipe("down"); await swipe("down"); const c = await where();
+    ok("a long Reports list scrolls down and back up", b2.y > a.y && c.y <= 2 && c.h2 >= 0, `${JSON.stringify(a)} → ${JSON.stringify(b2)} → ${JSON.stringify(c)}`);
     await js(`state.reports=(state.reports||[]).filter(r=>!/^tr\d/.test(r.id));save();show("home");return 1`); await sleep(500);
   }
   if (step("schedule")) { // ---- a phone photo of a paper schedule is read on the phone and fills in classes

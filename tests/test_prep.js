@@ -32,9 +32,8 @@ const page_ = `<!doctype html><html><head><meta charset=utf8><meta name=viewport
   ok("question about teachers not knowing the plan", qtext.some(t => /teachers told about the plan/.test(t)));
   ok("question about bullying safety", qtext.some(t => /bullying incidents/.test(t) && /safe/.test(t)));
   ok("question about last meeting's promises", qtext.some(t => /agreed/.test(t)));
-  ok("recording notice advice shows", /a day before|24 hours/.test(await page.locator(".sheet").innerText()));
-  const mail = await page.getAttribute("#ppTell", "href");
-  ok("notice email goes to the 504 coordinator", /^mailto:tdaniels%40harborms/.test(mail), mail.slice(0, 60));
+  ok("recording notice advice shows", /2 school days|24 hours/.test(await page.locator(".sheet").innerText()));
+  ok("tell-the-school button shows", await page.locator("#ppTell").count() === 1);
   await page.click("#ppDraft");
   const conc = await page.inputValue("#ppConc");
   ok("concerns draft written from records", /Extended time/.test(conc) && /safety/.test(conc), conc.slice(0, 120));

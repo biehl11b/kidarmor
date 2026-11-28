@@ -971,5 +971,13 @@
 "Class": "Clase",
 "Teacher": "Maestro",
 "Room": "Salón",
-"Save or share a copy of the recording": "Guardar o compartir una copia de la grabación"
+"Save or share a copy of the recording": "Guardar o compartir una copia de la grabación",
+"Tell the school I'll record a meeting": "Avisar a la escuela que voy a grabar una reunión",
+"Tell the school I'll record": "Avisar a la escuela que voy a grabar",
+"Told the school I'll record. Send again": "Ya avisé a la escuela que voy a grabar. Enviar de nuevo",
+"school told you'll record": "la escuela sabe que va a grabar",
+"in your calendar": "en su calendario",
+"See the example family": "Ver la familia de ejemplo",
+"Leave the example family": "Salir de la familia de ejemplo",
+"No upcoming meetings scheduled": "No hay reuniones próximas programadas"
 }
