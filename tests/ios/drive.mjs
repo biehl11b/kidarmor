@@ -257,10 +257,10 @@ async function main() {
       if (inp) { await tapEl(inp); await native(async () => { try { await d.execute("mobile: type", { text: "test" }) } catch (e) { try { await d.keys(["t", "e", "s", "t"]) } catch (e2) { } } }); await sleep(800) }
       return js(`return Math.round(innerHeight-(visualViewport?visualViewport.height:innerHeight))`) };
     // A: type, close the keyboard with Done, then tap Reports
-    let kb = await typeIn(); let before = await where();
+    let kb = await typeIn(); let before = await where(); console.log("    sheet after typing:", JSON.stringify(await js(`const s=document.querySelector(".sheetwrap .sheet");return s?s.innerText.slice(0,160):null`)));
     const done = await tapText(/^Done$/, 2, /Button/); if (!done) await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(1200);
     const closed = await where();
-    const hit = await js(`const e=document.querySelector('nav.tabs [data-v="reports"]'),b=e.getBoundingClientRect(),x=b.x+b.width/2,y=b.y+b.height/2,h=document.elementFromPoint(x,y);return{at:[Math.round(x),Math.round(y)],hit:h?(h.tagName+"."+(h.className||"")+"#"+(h.id||"")).slice(0,60):null,inNav:!!(h&&h.closest("nav.tabs")),ov:document.body.style.overflow,overlays:[...document.querySelectorAll(".sheetwrap,.viewer,.tourcard,.quietask,.toast,.recbar,.wizard,.agreescreen,.legalview,.lockscreen")].filter(x=>x.offsetParent||getComputedStyle(x).position==="fixed").map(x=>x.className.split(" ")[0])}`);
+    const hit = await js(`const e=document.querySelector('nav.tabs [data-v="reports"]'),b=e.getBoundingClientRect(),x=b.x+b.width/2,y=b.y+b.height/2,h=document.elementFromPoint(x,y);return{at:[Math.round(x),Math.round(y)],hit:h?(h.tagName+"."+(h.className||"")+"#"+(h.id||"")).slice(0,60):null,inNav:!!(h&&h.closest("nav.tabs")),ov:document.body.style.overflow,overlays:[...document.querySelectorAll(".sheetwrap,.viewer,.tourcard,.quietask,.toast,.recbar,.wizard,.agreescreen,.legalview,.lockscreen")].filter(x=>x.offsetParent||getComputedStyle(x).position==="fixed").map(x=>x.className.split(" ")[0]),sheet:(document.querySelector(".sheetwrap .sheet")||{}).innerText?document.querySelector(".sheetwrap .sheet").innerText.slice(0,160):null,toast:(document.querySelector(".toast")||{}).innerText||null}`);
     console.log("    before tapping Reports:", JSON.stringify(hit));
     await tapEl('nav.tabs [data-v="reports"]'); await sleep(1500);
     let w = await where(); snap("reports-after-done");
