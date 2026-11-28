@@ -252,7 +252,7 @@ async function main() {
     const where = () => js(`const se=document.scrollingElement,h=document.querySelector("header").getBoundingClientRect().bottom,V=document.querySelector(".view:not([hidden])"),v=V&&V.querySelector("h2");return{view:V&&V.id,y:Math.round(scrollY),max:Math.max(0,se.scrollHeight-innerHeight),ih:innerHeight,vvh:Math.round(visualViewport?visualViewport.height:0),vv:Math.round((visualViewport&&visualViewport.offsetTop)||0),h2:v?Math.round(v.getBoundingClientRect().top-h):null,focus:document.activeElement&&document.activeElement.tagName}`);
     const swipe = async dir => { await native(() => d.execute("mobile: swipe", { direction: dir })); await sleep(1200) };
     const typeIn = async () => {
-      await js(`closeSheet&&closeSheet();show("add");return 1`); await sleep(800);
+      await js(`document.querySelectorAll(".legalview").forEach(w=>{const b=w.querySelector("[data-stt=phone],[data-sttclose],[data-lvclose]");if(b)b.click();else w.remove()});document.querySelectorAll(".toast").forEach(t=>t.remove());closeSheet&&closeSheet();show("add");return 1`); await sleep(800);
       await js(`const k=document.querySelector("#kind");k.value="incident";k.dispatchEvent(new Event("change",{bubbles:true}));return 1`); await sleep(600);
       await swipe("up"); await swipe("up");
       const inp = await js(`const i=[...document.querySelectorAll("#fields input[type=text],#fields textarea,#fields input:not([type])")].find(e=>{const b=e.getBoundingClientRect();return b.top>120&&b.bottom<innerHeight-300});if(!i)return null;i.id=i.id||"kaScrollT";return "#"+i.id`);
