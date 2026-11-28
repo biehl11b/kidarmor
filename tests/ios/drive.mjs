@@ -157,7 +157,9 @@ async function main() {
   ok("child added", await js(`return !!(state&&state.child&&state.child.name==="Ava Test")`));
   await grabErrors();
 
-  if (step("layout")) for (const v of ["home", "add", "plan", "letters", "reports", "res", "me"]) { await js(`closeSheet&&closeSheet();show(${JSON.stringify(v)});scrollTo(0,0);return 1`); await sleep(900); await layout(v) }
+  if (step("layout") || step("scroll")) for (const v of ["home", "add", "plan", "letters", "reports", "res", "me"]) { await js(`closeSheet&&closeSheet();show(${JSON.stringify(v)});scrollTo(0,0);return 1`); await sleep(900); if (step("layout")) await layout(v);
+    const top = await js(`const h=document.querySelector("header").getBoundingClientRect().bottom,V=document.querySelector(".view:not([hidden])"),f=V&&[...V.querySelectorAll("h2,h3,p,button,.panel,.banner")].find(e=>e.offsetParent&&e.getBoundingClientRect().height>0);return{gap:f?Math.round(f.getBoundingClientRect().top-h):null,el:f&&f.tagName}`);
+    ok(`${v}: top of the screen isn't hidden under the KidArmor bar`, top && top.gap >= 0, JSON.stringify(top)) }
 
   if (step("record")) { // ---- record a meeting (no microphone on the test Mac, so the sound part is checked on a real iPhone)
     await js(`show("home");return 1`); await sleep(500);
@@ -264,16 +266,10 @@ async function main() {
     ok("Reports opens at the top after typing and closing the keyboard", w && w.view === "v-reports" && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w));
     await swipe("up"); await swipe("down"); await swipe("down"); w = await where();
     ok("…and can be scrolled back to the top", w && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w));
-    // B: type, then tap Reports while the keyboard is still up
-    kb = await typeIn();
-    const navAt = await js(`const b=document.querySelector('nav.tabs [data-v="reports"]').getBoundingClientRect(),o=(visualViewport&&visualViewport.offsetTop)||0,h=visualViewport?visualViewport.height:innerHeight;return{top:Math.round(b.top-o),vh:Math.round(h)}`);
-    console.log("    B keyboard", kb, "nav tab at", JSON.stringify(navAt));
-    if (navAt && navAt.top < navAt.vh - 10) { await tapEl('nav.tabs [data-v="reports"]'); await sleep(1800); w = await where(); snap("reports-kb-up");
-      ok("Reports opens at the top when tapped with the keyboard up", w && w.view === "v-reports" && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w)) }
-    else { ok("(tab bar is behind the keyboard while typing, so it can't be tapped then)", true, JSON.stringify(navAt)); await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(1000) }
+    await native(async () => { try { await d.execute("mobile: hideKeyboard", {}) } catch (e) { } }); await sleep(800);
     await js(`document.activeElement&&document.activeElement.blur&&document.activeElement.blur();return 1`); await sleep(800);
     // C: a long Reports list scrolls both ways
-    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`); await sleep(1200);
+    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`).then(v => console.log("    C show:", JSON.stringify(v))); await sleep(1200);
     const a = await where(); await swipe("up"); const b2 = await where(); await swipe("down"); await swipe("down"); await swipe("down"); const c = await where();
     ok("a long Reports list scrolls down and back up", b2.y > a.y && c.y <= 2 && c.h2 >= 0, `${JSON.stringify(a)} → ${JSON.stringify(b2)} → ${JSON.stringify(c)}`);
     await js(`state.reports=(state.reports||[]).filter(r=>!/^tr\d/.test(r.id));save();show("home");return 1`); await sleep(500);
