@@ -899,7 +899,7 @@ function guardExample(){if(state.readOnly){toast("This case was shared with you,
 
 /* ---------- navigation ---------- */
 let current="home";
-function show(v){try{const a=document.activeElement;if(a&&a!==document.body&&a.blur)a.blur()}catch(e){}current=v;document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
+function show(v){try{const a=document.activeElement;if(a&&a!==document.body&&a.blur)a.blur()}catch(e){}try{if(document.body.style.overflow&&!document.querySelector(".sheetwrap,.viewer"))document.body.style.overflow=""}catch(e){}current=v;document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
   document.querySelectorAll("nav.tabs button").forEach(b=>b.dataset.v===v?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
   ({home:renderHome,plan:renderPlan,letters:renderLetter,me:renderMe,add:()=>{},res:()=>{renderStateResources();renderLawyers();refreshResources()},reports:()=>renderReports()})[v]();window.scrollTo(0,0);try{requestAnimationFrame(()=>window.scrollTo(0,0));setTimeout(fixScroll,350)}catch(e){}}
 /* iPhone: after the keyboard closes, or the screen gets shorter, the page can stay pushed up past its end and stop scrolling; put it back */

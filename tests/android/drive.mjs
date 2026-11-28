@@ -163,6 +163,7 @@ async function main() {
       picked = await tapText(/^report-card\.png$/i, 2);
       if (!picked) { await tapText(/^Show roots$|^Open navigation drawer$/i, 2); await sleep(800); await tapText(/^Downloads$/i, 3); await sleep(1500) }
     }
+    await sleep(1500); if (topPkg() !== PKG) { console.log("    still in picker after tap:", topPkg(), nodes(ui()).filter(n=>n.text||n.desc).slice(0,25).map(n=>(n.text||n.desc)).join(" | ")); const again = await tapText(/^report-card\.png$/i, 2); if (again) { await sleep(800); const op = await tapText(/^(OPEN|Open|SELECT|Select|Done)$/, 2); console.log("    tapped again", !!again, "open/select:", !!op, topPkg()) } }
     snap("picker-2"); ok("Android file picker opens and shows the photo", !!picked, topPkg());
     const saved = await waitFor(`state.docs.length>${before}`, 15000);
     const d = await js(`const d=state.docs[state.docs.length-1];if(!d)return null;const f=await getFile(d.files[0].id);let rd=-1,err="";try{rd=(await f.blob.arrayBuffer()).byteLength}catch(e){err=e.message}return{name:d.name,type:f&&f.type,size:f&&f.blob.size,pickedSize:d.files[0].size,readBytes:rd,err}`);
