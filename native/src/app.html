@@ -898,9 +898,12 @@ function guardExample(){if(state.readOnly){toast("This case was shared with you,
 
 /* ---------- navigation ---------- */
 let current="home";
-function show(v){current=v;document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
+function show(v){try{const a=document.activeElement;if(a&&a!==document.body&&a.blur)a.blur()}catch(e){}current=v;document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
   document.querySelectorAll("nav.tabs button").forEach(b=>b.dataset.v===v?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
-  ({home:renderHome,plan:renderPlan,letters:renderLetter,me:renderMe,add:()=>{},res:()=>{renderStateResources();renderLawyers();refreshResources()},reports:()=>renderReports()})[v]();window.scrollTo(0,0)}
+  ({home:renderHome,plan:renderPlan,letters:renderLetter,me:renderMe,add:()=>{},res:()=>{renderStateResources();renderLawyers();refreshResources()},reports:()=>renderReports()})[v]();window.scrollTo(0,0);try{requestAnimationFrame(()=>window.scrollTo(0,0));setTimeout(fixScroll,350)}catch(e){}}
+/* iPhone: after the keyboard closes, or the screen gets shorter, the page can stay pushed up past its end and stop scrolling; put it back */
+function fixScroll(){try{const se=document.scrollingElement||document.documentElement,max=Math.max(0,se.scrollHeight-window.innerHeight);if(window.scrollY>max||window.scrollY<0)window.scrollTo(0,max);else window.scrollTo(window.scrollX,window.scrollY)}catch(e){}}
+try{let kbT;const kb=()=>{clearTimeout(kbT);kbT=setTimeout(fixScroll,120)};document.addEventListener("focusout",kb);if(window.visualViewport)visualViewport.addEventListener("resize",kb);window.addEventListener("orientationchange",kb)}catch(e){}
 document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>{if(b.dataset.v==="add"){if(state.readOnly){toast("This case was shared with you, so it's read-only.");return}if(editing)resetForm()}show(b.dataset.v)});
 $("#brandHome").onclick=()=>{if(document.querySelector(".viewer"))closeViewer();show("home");try{window.scrollTo(0,0)}catch(e){}};
 $("#homeAdd").onclick=()=>{if(state.readOnly)return;if(editing)resetForm();show("add")};

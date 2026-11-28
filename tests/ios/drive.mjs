@@ -243,6 +243,27 @@ async function main() {
     ok("a face that doesn't match is refused", await js(`return window.__unl`) === false, await js(`return String(window.__unl)`)); await grabErrors();
   }
 
+  if (step("scroll")) { // ---- switching tabs after typing never leaves a screen stuck (Josh: Reports wouldn't scroll)
+    const tapEl = async sel => { const r = await js(`const e=document.querySelector(${JSON.stringify(sel)});if(!e)return null;const b=e.getBoundingClientRect();return{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height/2)}`); if (r && r.x) await native(() => d.execute("mobile: tap", r)); await sleep(900); return r };
+    const where = () => js(`const se=document.scrollingElement,h=document.querySelector("header").getBoundingClientRect().bottom,v=document.querySelector(".view:not([hidden]) h2");return{y:Math.round(scrollY),max:Math.max(0,se.scrollHeight-innerHeight),vv:Math.round((visualViewport&&visualViewport.offsetTop)||0),h2:v?Math.round(v.getBoundingClientRect().top-h):null}`);
+    const swipe = async dir => { await native(() => d.execute("mobile: swipe", { direction: dir })); await sleep(1200) };
+    await js(`closeSheet&&closeSheet();show("add");return 1`); await sleep(800);
+    await js(`const k=document.querySelector("#kind");k.value="incident";k.dispatchEvent(new Event("change",{bubbles:true}));return 1`); await sleep(600);
+    await swipe("up"); await swipe("up");
+    const inp = await js(`const i=[...document.querySelectorAll("#fields input[type=text],#fields textarea,#fields input:not([type])")].find(e=>{const b=e.getBoundingClientRect();return b.top>120&&b.bottom<innerHeight-120});if(!i)return null;i.id=i.id||"kaScrollT";return "#"+i.id`);
+    if (inp) { await tapEl(inp); await native(async () => { try { await d.execute("mobile: type", { text: "test" }) } catch (e) { try { await d.keys(["t", "e", "s", "t"]) } catch (e2) { } } }); await sleep(800) }
+    const kbUp = await js(`return Math.round(innerHeight-(visualViewport?visualViewport.height:innerHeight))`);
+    console.log("    keyboard height on screen:", kbUp);
+    await tapEl('nav.tabs [data-v="reports"]'); await sleep(1500);
+    let w = await where(); snap("reports-after-typing");
+    ok("Reports opens at the top after typing on another screen", w && w.y <= w.max && w.y <= 2 && w.vv === 0 && w.h2 >= 0, JSON.stringify(w) + " kb " + kbUp);
+    await swipe("up"); await swipe("down"); w = await where();
+    ok("Reports can still be scrolled back to the top", w && w.y <= w.max && w.y <= 2 && w.h2 >= 0, JSON.stringify(w));
+    await js(`state.reports=state.reports||[];for(let i=0;i<12;i++)state.reports.push({id:"tr"+i,type:"Report card",date:"2026-0"+(1+i%9)+"-15",period:"Week "+i,grades:"Math B\nReading A",files:[]});save();show("reports");return 1`); await sleep(900);
+    const a = await where(); await swipe("up"); const b2 = await where(); await swipe("down"); await swipe("down"); const c = await where();
+    ok("a long Reports list scrolls down and back up", b2.y > a.y && c.y <= 2, `${JSON.stringify(a)} → ${JSON.stringify(b2)} → ${JSON.stringify(c)}`);
+    await js(`state.reports=(state.reports||[]).filter(r=>!/^tr\d/.test(r.id));save();show("home");return 1`); await sleep(500);
+  }
   if (step("schedule")) { // ---- a phone photo of a paper schedule is read on the phone and fills in classes
     await js(`show("me");return 1`); await sleep(1000);
     const eng = await js(`const t0=Date.now();try{const b=Uint8Array.from(atob("${SCHED_B64}"),c=>c.charCodeAt(0));const r=await readSchedule(new Blob([b],{type:"image/jpeg"}));return{secs:Math.round((Date.now()-t0)/1000),rows:r.rows.map(x=>x.cls+"/"+x.teacher)}}catch(e){return{secs:Math.round((Date.now()-t0)/1000),err:String(e&&e.message||e).slice(0,300)}}`, 240000);
