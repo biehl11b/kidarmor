@@ -1,0 +1,15 @@
+Android API 26: 14 passed, 0 failed
+ok   app opens and connects
+ok   web view version  → Chrome/69.0.3497.100
+ok   phone features load (native mode)
+ok   child added
+ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   recording notice letter opens from the meeting  → recnotice|true|true
+ok   no app crashes
+ok   no script errors in the app

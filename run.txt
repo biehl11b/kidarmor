@@ -1,0 +1,57 @@
+Android API 26
+/tmp/report-card.png: 1 file pushed, 0 skipped. 128.6 MB/s (7965 bytes in 0.000s)
+/tmp/report-card.png: 1 file pushed, 0 skipped. 172.8 MB/s (7965 bytes in 0.000s)
+Error while accessing provider:media
+java.lang.UnsupportedOperationException: Unsupported call: scan_volume
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:167)
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:135)
+	at android.content.ContentProviderProxy.call(ContentProviderNative.java:651)
+	at com.android.commands.content.Content$CallCommand.onExecute(Content.java:537)
+	at com.android.commands.content.Content$Command.execute(Content.java:447)
+	at com.android.commands.content.Content.main(Content.java:664)
+	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:284)
+  ok   app opens and connects
+  ok   web view version  → Chrome/69.0.3497.100
+  ok   phone features load (native mode)
+  ok   child added
+  ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   recording notice letter opens from the meeting  → recnotice|true|true
+---- reminder lines from the phone log ----
+11-28 20:47:34.697  4747  4747 D Capacitor: Registering plugin instance: LocalNotifications
+11-28 20:47:35.260  4747  4747 I Capacitor/Console: File: https://localhost/ - Line 5595 - Msg: KA_NATIVE_OK {"registerPlugin":true,"plugins":["App","CapacitorCalendar","CapacitorCookies","CapacitorHttp","Filesystem","InAppReview","KaTranscribe","LocalNotifications","NativeBiometric","Share","SpeechRecognition","SplashScreen","StatusBar","SystemBars","WebView"]}
+11-28 20:47:38.262  4747  4855 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 133177348, pluginId: LocalNotifications, methodName: getPending
+11-28 20:47:38.262  4747  4855 V Capacitor: callback: 133177348, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+11-28 20:47:40.268  4747  4747 D Capacitor: Sending plugin error: {"save":false,"callbackId":"133177349","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+11-28 20:47:40.268  4747  4747 D Capacitor: Sending plugin error: {"save":false,"callbackId":"133177350","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-tx\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+11-28 20:47:45.048  4747  4747 I Capacitor/Console: File: https://localhost/ - Line 5595 - Msg: KA_NATIVE_OK {"registerPlugin":true,"plugins":["App","CapacitorCalendar","CapacitorCookies","CapacitorHttp","Filesystem","InAppReview","KaTranscribe","LocalNotifications","NativeBiometric","Share","SpeechRecognition","SplashScreen","StatusBar","SystemBars","WebView"]}
+11-28 20:47:47.771  4747  4855 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 64180545, pluginId: LocalNotifications, methodName: getPending
+11-28 20:47:47.771  4747  4855 V Capacitor: callback: 64180545, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+11-28 20:47:49.932  4747  4747 D Capacitor: Sending plugin error: {"save":false,"callbackId":"64180548","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+11-28 20:47:49.933  4747  4747 D Capacitor: Sending plugin error: {"save":false,"callbackId":"64180549","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-tx\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+11-28 20:47:52.008  4747  4855 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 64180551, pluginId: LocalNotifications, methodName: getPending
+11-28 20:47:52.008  4747  4855 V Capacitor: callback: 64180551, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+  ok   no app crashes
+  ok   no script errors in the app
+Android API 26: 14 passed, 0 failed
+ok   app opens and connects
+ok   web view version  → Chrome/69.0.3497.100
+ok   phone features load (native mode)
+ok   child added
+ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   recording notice letter opens from the meeting  → recnotice|true|true
+ok   no app crashes
+ok   no script errors in the app
+
