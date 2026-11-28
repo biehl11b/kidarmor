@@ -262,6 +262,7 @@ async function main() {
     const closed = await where();
     const hit = await js(`const e=document.querySelector('nav.tabs [data-v="reports"]'),b=e.getBoundingClientRect(),x=b.x+b.width/2,y=b.y+b.height/2,h=document.elementFromPoint(x,y);return{at:[Math.round(x),Math.round(y)],hit:h?(h.tagName+"."+(h.className||"")+"#"+(h.id||"")).slice(0,60):null,inNav:!!(h&&h.closest("nav.tabs")),ov:document.body.style.overflow,overlays:[...document.querySelectorAll(".sheetwrap,.viewer,.tourcard,.quietask,.toast,.recbar,.wizard,.agreescreen,.legalview,.lockscreen")].filter(x=>x.offsetParent||getComputedStyle(x).position==="fixed").map(x=>x.className.split(" ")[0]),sheet:(document.querySelector(".sheetwrap .sheet")||{}).innerText?document.querySelector(".sheetwrap .sheet").innerText.slice(0,160):null,toast:(document.querySelector(".toast")||{}).innerText||null}`);
     console.log("    before tapping Reports:", JSON.stringify(hit));
+    if (hit && hit.sheet) { console.log("    an app reminder sheet is open (expected after several saves); closing it like a parent would"); await js(`closeSheet();return 1`); await sleep(600) }
     await tapEl('nav.tabs [data-v="reports"]'); await sleep(1500);
     let w = await where(); snap("reports-after-done");
     if (w && w.view !== "v-reports") { console.log("    tap didn't switch tabs; tapping again"); await tapEl('nav.tabs [data-v="reports"]'); await sleep(1500); w = await where(); ok("(info) Reports needed a second tap in the test", true, JSON.stringify(hit)) }
