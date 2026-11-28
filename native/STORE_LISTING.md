@@ -17,6 +17,137 @@ Marketing URL (optional): https://coastlinecode.com/kidarmor/
 
 ---
 
+## CURRENT LISTING TEXT (November 28, 2026; use this, it replaces the descriptions further down)
+
+- Price: USD 1.99 one-time download (no in-app purchases). Never put the price in the name, subtitle, screenshots or description.
+- Apple subtitle: IEP, 504 & school records
+- Apple promotional text: Walk into IEP and 504 meetings prepared. Keep a dated record of what happens at school, get a one-page meeting plan and send letters, all private on your phone.
+- Google short description: Keep a private, dated record for IEP, 504 and bullying concerns at school.
+
+### Apple description
+
+KidArmor helps parents keep a clear, dated record of their child's school life, so you and the school can work from the same set of facts and you can walk into every meeting prepared.
+
+Everything stays on your phone. No account, no sign-up, no tracking and no pop-up ads.
+
+GET STARTED IN MINUTES
+• A short tour shows how it works using a made-up example family
+• Large, simple buttons, in English or Spanish
+
+KEEP THE RECORD
+• Write down bullying, IEP and 504 concerns, calls and emails with the school, and meetings, each dated
+• Add photos and documents to any entry
+• Talk instead of type
+• Save school emails without copying and pasting
+• Write or say a note when you're upset, and KidArmor helps you turn it into a calm, factual version you can send
+• See open follow-ups and accommodations that need attention
+
+YOUR CHILD'S PLAN
+• Take a picture of each page of the IEP or 504 plan. KidArmor reads the accommodations on your phone and fills them in for you to check and fix, and keeps the pages with your documents
+• Add any accommodation, even if it isn't on the list
+
+SCHOOL CONTACTS
+• Keep the principal, assistant principal, counselors and the people who run the 504 and special education programs in one place
+• Type them in, or take a picture of the school's staff page and KidArmor fills them in
+• Tap a name to write to them, and see who to contact next when you haven't heard back
+
+GET READY FOR MEETINGS
+• Schedule IEP and 504 meetings with reminders and add them to your calendar
+• Tap Get ready for a one-page meeting plan: what's happened since the last meeting, what everyone agreed to, your goals and concerns in your own words, and questions to ask
+• Bring it on your phone or as a PDF
+
+RECORD MEETINGS
+• Send the school a ready-made note ahead of time saying you plan to record the meeting, with notes for states that have their own rules
+• Record school meetings, with a reminder to tell everyone it's being recorded
+• Live transcript while the meeting happens
+• When you stop, KidArmor saves a summary with the main points, what was agreed and next steps, plus the full transcript
+
+DEADLINES
+• When you ask for school records or an evaluation, KidArmor tracks the federal timeline and reminds you before it's due
+
+LETTERS AND SHARING
+• Letters and emails filled in from your record: report bullying, ask for a safety plan, follow up on the plan, ask for an evaluation or records, meeting recaps and friendly follow-ups
+• A PDF of everything, with entries, photos, documents and transcripts
+• Share with the other parent: pair your phones once with a QR code, then send each other updates
+• Share chosen parts with your advocate, attorney, counselor, doctor or tutor (your private notes stay private)
+• Teachers can send you updates with a link, no app needed
+
+REPORTS AND RESOURCES
+• Keep report cards, progress reports and test scores, and make a PDF for a doctor or counselor
+• Your state's parent center and advocacy agency, with tap-to-call
+• Local professionals, clearly labeled as paid listings
+
+PRIVATE AND EASY TO USE
+• Lock with a PIN and Face ID
+• Encrypted backups you control, to move to a new phone
+• Works with VoiceOver, follows your iPhone's text size and respects Reduce Motion
+• Up to 5 children
+
+KidArmor helps you organize facts. It isn't legal or medical advice, and it isn't a medical device. Talk with your child's doctor about medicines and treatment. Recording laws vary by state; always tell everyone when you're recording.
+
+### Google Play full description
+
+KidArmor helps parents keep a clear, dated record of their child's school life, so you and the school can work from the same set of facts and you can walk into every meeting prepared.
+
+Everything stays on your phone. No account, no sign-up, no tracking and no pop-up ads.
+
+GET STARTED IN MINUTES
+• A short tour shows how it works using a made-up example family
+• Large, simple buttons, in English or Spanish
+
+KEEP THE RECORD
+• Write down bullying, IEP and 504 concerns, calls and emails with the school, and meetings, each dated
+• Add photos and documents to any entry
+• Talk instead of type
+• Save school emails without copying and pasting
+• Write or say a note when you're upset, and KidArmor helps you turn it into a calm, factual version you can send
+• See open follow-ups and accommodations that need attention
+
+YOUR CHILD'S PLAN
+• Take a picture of each page of the IEP or 504 plan. KidArmor reads the accommodations on your phone and fills them in for you to check and fix, and keeps the pages with your documents
+• Add any accommodation, even if it isn't on the list
+
+SCHOOL CONTACTS
+• Keep the principal, assistant principal, counselors and the people who run the 504 and special education programs in one place
+• Type them in, or take a picture of the school's staff page and KidArmor fills them in
+• Tap a name to write to them, and see who to contact next when you haven't heard back
+
+GET READY FOR MEETINGS
+• Schedule IEP and 504 meetings with reminders and add them to your calendar
+• Tap Get ready for a one-page meeting plan: what's happened since the last meeting, what everyone agreed to, your goals and concerns in your own words, and questions to ask
+• Bring it on your phone or as a PDF
+
+RECORD MEETINGS
+• Send the school a ready-made note ahead of time saying you plan to record the meeting, with notes for states that have their own rules
+• Record school meetings, with a reminder to tell everyone it's being recorded
+• Live transcript while the meeting happens
+• When you stop, KidArmor saves a summary with the main points, what was agreed and next steps, plus the full transcript
+
+DEADLINES
+• When you ask for school records or an evaluation, KidArmor tracks the federal timeline and reminds you before it's due
+
+LETTERS AND SHARING
+• Letters and emails filled in from your record: report bullying, ask for a safety plan, follow up on the plan, ask for an evaluation or records, meeting recaps and friendly follow-ups
+• A PDF of everything, with entries, photos, documents and transcripts
+• Share with the other parent: pair your phones once with a QR code, then send each other updates
+• Share chosen parts with your advocate, attorney, counselor, doctor or tutor (your private notes stay private)
+• Teachers can send you updates with a link, no app needed
+
+REPORTS AND RESOURCES
+• Keep report cards, progress reports and test scores, and make a PDF for a doctor or counselor
+• Your state's parent center and advocacy agency, with tap-to-call
+• Local professionals, clearly labeled as paid listings
+
+PRIVATE AND EASY TO USE
+• Lock with a PIN, fingerprint or face unlock
+• Encrypted backups you control, to move to a new phone
+• Works with TalkBack, follows your phone's text size and respects reduced animations
+• Up to 5 children
+
+KidArmor helps you organize facts. It isn't legal or medical advice, and it isn't a medical device. Talk with your child's doctor about medicines and treatment. Recording laws vary by state; always tell everyone when you're recording.
+
+---
+
 ## Name and short text
 
 - **Support email:** info@coastlinecode.com

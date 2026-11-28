@@ -16,8 +16,8 @@ function patchIOS() {
   add("NSCalendarsFullAccessUsageDescription", str("KidArmor adds school meetings you schedule to your calendar with your reminders."));
   add("NSRemindersUsageDescription", str("KidArmor asks only if you choose to save a school follow-up as a reminder. It doesn't read your other reminders."));
   add("NSRemindersFullAccessUsageDescription", str("KidArmor asks only if you choose to save a school follow-up as a reminder. It doesn't read your other reminders."));
-  add("NSCameraUsageDescription", str("Take pictures of report cards, documents and incidents to keep with your records."));
-  add("NSPhotoLibraryUsageDescription", str("Choose photos and documents to keep with your records."));
+  add("NSCameraUsageDescription", str("Take pictures of report cards, IEP and 504 plan pages, school staff pages and other documents to keep with your records. KidArmor reads the words on your phone; the pictures aren't sent to us."));
+  add("NSPhotoLibraryUsageDescription", str("Choose photos and documents, like IEP and 504 plan pages, to keep with your records. KidArmor reads the words on your phone; the pictures aren't sent to us."));
   add("NSPhotoLibraryAddUsageDescription", str("Save files you choose to share from KidArmor."));
   add("ITSAppUsesNonExemptEncryption", "<false/>");
   add("CFBundleURLTypes", `<array><dict><key>CFBundleURLName</key><string>com.coastlinecode.kidarmor</string><key>CFBundleURLSchemes</key><array><string>kidarmor</string></array></dict></array>`);
