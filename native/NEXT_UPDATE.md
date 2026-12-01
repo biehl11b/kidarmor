@@ -1,0 +1,14 @@
+# KidArmor: next update and upkeep
+
+## To do in the next update (noted Nov 30, 2026)
+- App Store "Languages" shows only English. Add Spanish to the iOS build (CFBundleLocalizations / es.lproj) so the store lists English and Spanish.
+- App Store "Accessibility" says "not yet indicated." Fill in App Accessibility in App Store Connect (VoiceOver, Larger Text, Reduced Motion, Sufficient Contrast). No build needed.
+- Google Play: turn on code shrinking/obfuscation (R8) before Feb 2027 (Play Console "DEX code optimization" warning).
+- Move the iOS build to Xcode 27 / iOS 27 SDK (Apple requires it for uploads from April 2027).
+- Android 7.0 transcript fix (deferred from launch).
+
+## How often to update
+- Store rules: Apple needs builds made with the newest Xcode each spring (next: April 2027). Google needs apps to target a recent Android version each year (usually by Aug 31). Miss these and new updates are blocked; very old apps can be hidden from new users.
+- Plan: a small update every 2-3 months (fixes, feedback from parents), plus the two yearly store deadlines above.
+- State resources and paid listings update from the server without an app update.
+- Check after each new iOS/Android release in the fall that the app still works (recording, transcripts, photos, notifications).
