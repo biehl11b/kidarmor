@@ -1,5 +1,9 @@
 name: App Store review status
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [dec-update]
+    paths: [".github/workflows/asc-status.yml"]
 jobs:
   status:
     runs-on: ubuntu-latest
