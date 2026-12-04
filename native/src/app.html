@@ -918,6 +918,20 @@ const first=()=>state.child.name?state.child.name.split(" ")[0]:"my child";
 const planName=()=>state.plan.type||"plan";
 function guardExample(){if(state.readOnly){toast("This case was shared with you, so it's read-only.");return true}if(state.example){toast("Tap \"Start my case file\" on the Case tab first. These are examples.");show("home");return true}return false}
 
+
+/* ---------- ask for a store rating (native only) ----------
+   Counts "good moments" (a meeting saved with its summary, a meeting plan saved).
+   Asks only on a later unlock, never in the middle of something: after 2+ good moments,
+   3+ days after first use, at most once every 120 days and 3 times total. Apple and Google
+   decide whether the rating box actually shows. Never in the example family or a shared case. */
+const RATEKEY="ka_rate_v1";
+function rateRead(){try{return JSON.parse(localStorage.getItem(RATEKEY)||"{}")||{}}catch(e){return {}}}
+function rateWrite(r){try{localStorage.setItem(RATEKEY,JSON.stringify(r))}catch(e){}}
+function rateGood(){try{if(state.example||state.readOnly)return;const r=rateRead();if(!r.first)r.first=Date.now();r.good=(r.good||0)+1;rateWrite(r)}catch(e){}}
+function maybeAskRating(){try{if(typeof window.KA_RATE!=="function"||state.example||state.readOnly)return;const r=rateRead(),now=Date.now(),day=864e5;if(!r.first){r.first=now;rateWrite(r);return}
+  if((r.good||0)<2||now-r.first<3*day||(r.times||0)>=3||(r.asked&&now-r.asked<120*day))return;
+  if(document.querySelector(".sheetwrap,.viewer,.legalview")||(typeof REC!=="undefined"&&REC&&REC.rec))return;
+  r.asked=now;r.times=(r.times||0)+1;r.good=0;rateWrite(r);window.KA_RATE().catch(()=>{})}catch(e){}}
 /* ---------- navigation ---------- */
 let current="home";
 function show(v){try{const a=document.activeElement;if(a&&a!==document.body&&a.blur)a.blur()}catch(e){}try{if(document.body.style.overflow&&!document.querySelector(".sheetwrap,.viewer"))document.body.style.overflow=""}catch(e){}current=v;document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
@@ -1852,7 +1866,7 @@ function showLock(){if($(".lockscreen"))return;const rec=pinRec();if(!rec)return
     <p class="note">or enter your PIN</p>`:`<p class="lede">Enter your PIN to open your records.</p>`}
     <label for="lockPin" style="align-items:center">PIN<input id="lockPin" type="password" inputmode="numeric" autocomplete="current-password"></label>
     <button class="btn ${bio?"ghost":"primary"}" id="lockGo" type="button" style="min-width:200px">Unlock with PIN</button><p class="note" id="lockErr" role="alert"></p>`;
-  document.body.appendChild(l);const behind=[...document.body.children].filter(x=>x!==l&&!x.inert);behind.forEach(x=>x.inert=true);const done=()=>{l.remove();behind.forEach(x=>x.inert=false)};
+  document.body.appendChild(l);const behind=[...document.body.children].filter(x=>x!==l&&!x.inert);behind.forEach(x=>x.inert=true);const done=()=>{l.remove();behind.forEach(x=>x.inert=false);setTimeout(maybeAskRating,1500)};
   const go=async()=>{if(Date.now()<lockWait){$("#lockErr").textContent=`Too many tries. Wait ${Math.ceil((lockWait-Date.now())/1000)} seconds.`;return}
     const p=$("#lockPin").value.trim();const h=await pinHash(p,rec.s,rec.i||100000);
     if(h.h===rec.h){lockWrong=0;lockWait=0;saveLockState({n:0,rounds:0,until:0});done();return}
@@ -2553,7 +2567,7 @@ async function stopRecording(){REC.stopping=true;clearInterval(REC.timer);clearI
     clearRecDraft();
     if(window.KA_STT_AFTER&&!e.transcript){const s2=document.querySelector(".sheet");if(s2)s2.innerHTML=`<p class="note" style="text-align:center;padding:30px 0" id="txProg">Recording saved. Writing the transcript… It takes about as long as the recording itself, so keep KidArmor open.</p>`;
       try{await addTranscript(e,p=>{const el=$("#txProg");if(el)el.textContent=typeof p==="string"?`Recording saved. ${p}`:`Recording saved. Writing the transcript… ${Math.round(p*100)}%. It takes about as long as the recording itself, so keep KidArmor open.`})}catch(err){setTimeout(()=>toast(txErrMsg(err)),400)}}
-    closeSheet();filter="all";show("home");showSavedMeeting(e)}
+    closeSheet();filter="all";show("home");showSavedMeeting(e);rateGood()}
   catch(e){closeSheet();toast("Couldn't save the recording. Free up space on your device and try again.")}}
 
 $("#homeRecord").onclick=()=>openRecorder();$("#homeSchedule").onclick=()=>openSchedule();$("#homeInvite").onclick=()=>openInvite();
@@ -3025,7 +3039,7 @@ function openPrep(id){const m=(state.upcoming||[]).find(x=>x.id===id);if(!m)retu
   const read=()=>{const g=s=>sh.querySelector(s).value.trim();P.goals=g("#ppGoals");P.concerns=g("#ppConc");P.myq=g("#ppMy");
     P.picked=[...sh.querySelectorAll("[data-pq]")].filter(x=>x.checked).map(x=>x.dataset.pq);P.done=[...sh.querySelectorAll("[data-pc]")].filter(x=>x.checked).map(x=>x.dataset.pc);P.savedAt=new Date().toISOString();save()};
   sh.querySelector("#ppDraft").onclick=()=>{const c=sh.querySelector("#ppConc");c.value=D.concernsDraft;c.focus();toast("Read it over and change anything so it sounds like you.")};
-  sh.querySelector("#ppSave").onclick=()=>{read();closeSheet();renderHome();toast("Meeting plan saved")};
+  sh.querySelector("#ppSave").onclick=()=>{read();closeSheet();renderHome();toast("Meeting plan saved");rateGood()};
   sh.querySelector("#ppClose").onclick=()=>{read();closeSheet();renderHome()};
   sh.querySelector("#ppTell").onclick=()=>{if(!state.example&&!state.readOnly)read();closeSheet();openRecNotice(m.id)};
   sh.querySelector("#ppPdf").onclick=async e=>{read();const b=e.currentTarget;b.disabled=true;toast("Making your meeting plan…");
