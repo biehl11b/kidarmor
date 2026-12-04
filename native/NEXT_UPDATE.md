@@ -1,6 +1,7 @@
 # KidArmor: next update and upkeep
 
 ## To do in the next update (noted Nov 30, 2026)
+- Wording (Dec 3, 2026): the "tell your parent center" email no longer says "school issues"; it now says "keep my child's school records, meetings and plans organized." Josh doesn't want "school issue(s)" used when KidArmor is shared. Already changed in dec-update; ships with the next build.
 - App Store "Languages" shows only English. Add Spanish to the iOS build (CFBundleLocalizations / es.lproj) so the store lists English and Spanish.
 - App Store "Accessibility" says "not yet indicated." Fill in App Accessibility in App Store Connect (VoiceOver, Larger Text, Reduced Motion, Sufficient Contrast). No build needed.
 - Google Play: turn on code shrinking/obfuscation (R8) before Feb 2027 (Play Console "DEX code optimization" warning).

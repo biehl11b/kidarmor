@@ -3342,7 +3342,7 @@ function openWizard(){if($(".wizard"))return;const w=document.createElement("div
           if(await bioSupported()){draw();return}}
         step=3;draw()}}
     if(step===3){if(q("#wzPartner"))q("#wzPartner").onclick=()=>{const pt=PARTNERS[P.state];
-        location.href=`mailto:${encodeURIComponent(pt.email)}?subject=${encodeURIComponent("A parent started using KidArmor")}&body=${encodeURIComponent(`Hello,\n\nI just started using KidArmor to keep track of my child's school issues. I'd like a point of contact in case I need help.\n\nName: ${P.name}\nEmail: ${P.email}${P.phone?"\nPhone: "+P.phone:""}\nState: ${stateName(P.state)}\n\nThank you.`)}`;P.partnerAt=new Date().toISOString()};
+        location.href=`mailto:${encodeURIComponent(pt.email)}?subject=${encodeURIComponent("A parent started using KidArmor")}&body=${encodeURIComponent(`Hello,\n\nI just started using KidArmor to keep my child's school records, meetings and plans organized. I'd like a point of contact in case I ever have questions.\n\nName: ${P.name}\nEmail: ${P.email}${P.phone?"\nPhone: "+P.phone:""}\nState: ${stateName(P.state)}\n\nThank you.`)}`;P.partnerAt=new Date().toISOString()};
       q("#wzDone").onclick=finish}};
   const finish=()=>{root.profile={...P,createdAt:(root.profile&&root.profile.createdAt)||new Date().toISOString()};
     const used=new Set();
