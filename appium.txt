@@ -1,0 +1,3 @@
+2026-12-05 04:10:17:187 [0e59b546][XCUITest] RemoteXPC devices listing unavailable: Tunnel registry port not found. Please run the tunnel creation script first See https://appium.github.io/appium-xcuitest-driver/latest/guides/remotexpc-tunnels-real-devices/ Falling back to appium-ios-device.
+2026-12-05 04:10:17:878 [0e59b546][XCUITestDriver@6f30] Reset: failed to terminate Simulator application with id "com.coastlinecode.kidarmor"
+2026-12-05 04:11:11:949 [0e59b546][XCUITestDriver@6f30] UI client 'com.apple.iphonesimulator' did not become discoverable within 30000ms

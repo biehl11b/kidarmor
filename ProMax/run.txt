@@ -1,0 +1,215 @@
+Quick check: install and open the app
+  install 1: ok
+  open: com.coastlinecode.kidarmor: 23915
+  ok   quick: test helper started in the app
+  ok   quick: app answers  → 2
+  info quick: inside the app  → {"native":true,"show":"function","state":"object","errs":[]}
+Wrote screenshot to: sim/ProMax/01-quick-open.png
+  info quick: Documents  → ["ka-rpc","ka-rpc/alive.json"]
+Device: iPhone 16 Pro Max 26.2
+  ok   app opens and its screen loads
+  ok   phone features load (native mode)  → Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148
+  info first screen  → Welcome to KidArmor
+KidArmor helps you keep your own records organized. It is not legal advice.
+What you save stays on t
+Wrote screenshot to: sim/ProMax/02-screen-first-open.png
+  ok   first-open: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   first-open: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   child added
+Wrote screenshot to: sim/ProMax/03-screen-home.png
+  ok   home: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   home: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   home: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/04-screen-add.png
+  ok   add: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   add: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   add: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/05-screen-plan.png
+  ok   plan: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   plan: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   plan: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/06-screen-letters.png
+  ok   letters: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   letters: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   letters: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/07-screen-reports.png
+  ok   reports: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   reports: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   reports: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/08-screen-res.png
+  ok   res: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   res: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   res: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+Wrote screenshot to: sim/ProMax/09-screen-me.png
+  ok   me: nothing wider than the screen  → screen 440x956, page 440 wide 
+  ok   me: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+  ok   me: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+    chose on-phone
+2026-12-05T04:15:34.632Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:15:36.020Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:15:37.384Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:15:39.273Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:15:40.548Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:15:41.895Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+Wrote screenshot to: sim/ProMax/10-recording.png
+  info recording formats this iPhone supports  → audio/mp4:true audio/webm:true audio/webm;codecs=opus:true
+  info recording (needs a real iPhone microphone)  → timer ""; on screen: Child & privacy
+Your child's info fills in the letters.
+Your children
+Each child has their own case file, plan and documents.
+Ava Test · showing
+0 entries
+Remov
+Wrote screenshot to: sim/ProMax/11-picker-menu.png
+    on screen: KidArmor | Deadlines the school has to meet | When you ask the school for your child's records or for an evaluation, the law gives the school a deadline. KidArmor counts it down here and reminds you before it's due. | Transcripts, web dialog | How should KidArmor make transcripts? | When you record a meeting or talk instead of typing, KidArmor can type out what's said. Choose how. Either way, your recordings and transcripts are saved only on this phone, and we never receive them. | On this phone only MOST PRIVATE | On this phone only | MOST PRIVATE | + The sound never leaves your phone. | + | The sound never leaves your phone. | + Works without internet. | Works without internet. | − Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − | Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − Can be a little less accurate. | Can be a little less accurate. | Use on this phone only | Apple speech service | + Works on every phone and is usually the most accurate. | Works on every phone and is usually the most accurate. | − On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us. | On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us.
+Wrote screenshot to: sim/ProMax/12-picker.png
+    picker: KidArmor | Deadlines the school has to meet | When you ask the school for your child's records or for an evaluation, the law gives the school a deadline. KidArmor counts it down here and reminds you before it's due. | Transcripts, web dialog | How should KidArmor make transcripts? | When you record a meeting or talk instead of typing, KidArmor can type out what's said. Choose how. Either way, your recordings and transcripts are saved only on this phone, and we never receive them. | On this phone only MOST PRIVATE | On this phone only | MOST PRIVATE | + The sound never leaves your phone. | + | The sound never leaves your phone. | + Works without internet. | Works without internet. | − Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − | Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − Can be a little less accurate. | Can be a little less accurate. | Use on this phone only | Apple speech service | + Works on every phone and is usually the most accurate. | Works on every phone and is usually the most accurate. | − On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us. | On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us.
+  info photo tap  → tapped spot
+Wrote screenshot to: sim/ProMax/13-picker-after-tap.png
+  info page after picking  → {"docs":1,"errs":[],"file":0}
+  ok   photo picker opens and a photo can be picked  → picker opened; saved: true
+  ok   photo saved with the case  → {"name":"Report card","type":"image/jpeg","readBytes":4127524}
+Wrote screenshot to: sim/ProMax/14-photo-saved.png
+Wrote screenshot to: sim/ProMax/15-notify-permission.png
+  ok   notification permission prompt appears  → Allow
+  ok   notifications allowed  → granted
+  ok   meeting reminders scheduled with the iPhone  → pending: 2
+2026-12-05T04:17:36.901Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:17:38.867Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+Wrote screenshot to: sim/ProMax/16-calendar.png
+    on screen: KidArmor | Share with the other parent | Transcripts, web dialog | How should KidArmor make transcripts? | When you record a meeting or talk instead of typing, KidArmor can type out what's said. Choose how. Either way, your recordings and transcripts are saved only on this phone, and we never receive them. | On this phone only MOST PRIVATE | On this phone only | MOST PRIVATE | + The sound never leaves your phone. | + | The sound never leaves your phone. | + Works without internet. | Works without internet. | − Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − | Some phones can't do this. If yours can't, KidArmor still records the meeting, just without a live transcript. | − Can be a little less accurate. | Can be a little less accurate. | Use on this phone only | Apple speech service | + Works on every phone and is usually the most accurate. | Works on every phone and is usually the most accurate. | − On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us. | On some phones, the sound is sent to Apple to turn it into text, under Apple's privacy policy. It isn't sent to us. | − Needs an internet connection on those phones.
+  ok   calendar screen opens with the meeting  → New Event
+  info calendar save button  → tapped Done
+  ok   meeting added to the iPhone calendar  → true 
+  ok   Face ID available to the app
+2026-12-05T04:17:56.289Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:17:57.516Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:17:58.747Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+2026-12-05T04:18:00.181Z ERROR webdriver: WebDriverError: An attempt was made to operate on a modal dialog when one was not open when running "execute/sync" with method "POST"
+    Face ID permission: null
+Wrote screenshot to: sim/ProMax/17-faceid.png
+  ok   Face ID turns on  → on
+  ok   Face ID unlocks the app  → true
+Wrote screenshot to: sim/ProMax/18-faceid-wrong-face.png
+  info Face ID retry screen  → tapped spot
+  ok   a face that doesn't match is refused  → false
+2026-12-05T04:18:26.718Z ERROR webdriver: WebDriverError: Method is not implemented when running "execute/sync" with method "POST"
+2026-12-05T04:18:26.834Z ERROR webdriver: WebDriverError: Error Domain=com.facebook.WebDriverAgent Code=1 "Key Down action 't' must have a closing Key Up successor in '{
+    type = keyDown;
+    value = t;
+}'" UserInfo={NSLocalizedDescription=Key Down action 't' must have a closing Key Up successor in '{
+    type = keyDown;
+    value = t;
+}'} when running "actions" with method "POST"
+    sheet after typing: null
+    before tapping Reports: {"at":[158,891],"hit":"svg.[object SVGAnimatedString]#","inNav":true,"ov":"","overlays":[],"sheet":null,"toast":null}
+Wrote screenshot to: sim/ProMax/19-reports-after-done.png
+    A typing: {"view":"v-add","y":363,"max":397,"ih":956,"vvh":570,"vv":0,"h2":-343,"focus":"TEXTAREA"} kb 386 | closed: {"view":"v-add","y":363,"max":397,"ih":956,"vvh":956,"vv":0,"h2":-343,"focus":"BODY"} | reports: {"view":"v-reports","y":0,"max":0,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+  ok   Reports opens at the top after typing and closing the keyboard  → {"view":"v-reports","y":0,"max":0,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+  ok   …and can be scrolled back to the top  → {"view":"v-reports","y":0,"max":0,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+    C show: 1
+    long list: {"ov":"","htmlOv":"visible","bodyOv":"visible","overlays":[]}
+  ok   a long Reports list scrolls down and back up  → {"view":"v-reports","y":0,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"} → {"view":"v-reports","y":710,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":-690,"focus":"BODY"} → {"view":"v-reports","y":0,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+  ok   plan page: accommodations read on this phone  → {"secs":4,"rows":["Extended time (1.5x) on tests and quizzes","Preferential seating near the teacher","Short breaks during long assignments","Copy of class notes provided","Tests read aloud on request","Each test","Use of a calculator for math"]}
+  ok   staff page: contacts read on this phone  → {"secs":1,"rows":["x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org","x Marcus Hill/Assistant Principal/mhill@coastalschools.org","x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org","x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org","x Renee Ortiz/Special Ed
+  ok   schedule reader works on this phone  → {"secs":3,"rows":["Homeroom/Mrs. Ladner","Reading/Mrs. Ladner","Math/Mr. Cuevas","Writing/Mrs. Ladner","Science/Ms. Taylor","Social Studies/Ms. Taylor","Art Music/Mrs. Fields","PE/Coach Peterson"]}
+Wrote screenshot to: sim/ProMax/20-schedule-read.png
+  ok   schedule photo is read on the phone  → 3 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Mrs. Fields; PE/Coach Peterson  | 
+
+Your schedule picture. Tap to open it.
+Found 8 classes. Check the list, fix anything that's off, then tap "Save schedule"
+  ok   reading the schedule takes under 2 minutes  → 3 s
+  ok   classes show up in the forms
+  ok   QR code library loads  → ok
+Wrote screenshot to: sim/ProMax/21-binder.png
+  ok   PDF preview library loads  → pdf viewer loaded
+  ok   PDF binder is made and shows  → no viewer
+Wrote screenshot to: sim/ProMax/22-share-sheet.png
+  ok   PDF file written for sharing  → Case Binder - Ava Test - 2026-12-05.pdf
+  ok   iPhone share sheet opens  → Copy
+  ok   app reopens after being closed
+  ok   records still there after reopening  → {"entries":0,"docs":1,"name":"Ava Test"} → {"entries":0,"docs":1,"name":"Ava Test"}
+Wrote screenshot to: sim/ProMax/23-after-restart.png
+  ok   app still running at the end  → state 4
+  ok   no app crashes
+  ok   no script errors in the app
+iPhone 16 Pro Max (iOS 26.2): 58 passed, 0 failed
+ok   quick: test helper started in the app
+ok   quick: app answers  → 2
+info quick: inside the app  → {"native":true,"show":"function","state":"object","errs":[]}
+info quick: Documents  → ["ka-rpc","ka-rpc/alive.json"]
+ok   app opens and its screen loads
+ok   phone features load (native mode)  → Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148
+info first screen  → Welcome to KidArmor
+KidArmor helps you keep your own records organized. It is not legal advice.
+What you save stays on t
+ok   first-open: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   first-open: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   child added
+ok   home: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   home: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   home: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   add: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   add: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   add: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   plan: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   plan: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   plan: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   letters: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   letters: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   letters: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   reports: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   reports: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   reports: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   res: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   res: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   res: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+ok   me: nothing wider than the screen  → screen 440x956, page 440 wide 
+ok   me: buttons clear of the notch and home bar  → safe top 62, bottom 34 
+ok   me: top of the screen isn't hidden under the KidArmor bar  → {"gap":20,"el":"H2"}
+info recording formats this iPhone supports  → audio/mp4:true audio/webm:true audio/webm;codecs=opus:true
+info recording (needs a real iPhone microphone)  → timer ""; on screen: Child & privacy
+Your child's info fills in the letters.
+Your children
+Each child has their own case file, plan and documents.
+Ava Test · showing
+0 entries
+Remov
+info photo tap  → tapped spot
+info page after picking  → {"docs":1,"errs":[],"file":0}
+ok   photo picker opens and a photo can be picked  → picker opened; saved: true
+ok   photo saved with the case  → {"name":"Report card","type":"image/jpeg","readBytes":4127524}
+ok   notification permission prompt appears  → Allow
+ok   notifications allowed  → granted
+ok   meeting reminders scheduled with the iPhone  → pending: 2
+ok   calendar screen opens with the meeting  → New Event
+info calendar save button  → tapped Done
+ok   meeting added to the iPhone calendar  → true 
+ok   Face ID available to the app
+ok   Face ID turns on  → on
+ok   Face ID unlocks the app  → true
+info Face ID retry screen  → tapped spot
+ok   a face that doesn't match is refused  → false
+ok   Reports opens at the top after typing and closing the keyboard  → {"view":"v-reports","y":0,"max":0,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+ok   …and can be scrolled back to the top  → {"view":"v-reports","y":0,"max":0,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+ok   a long Reports list scrolls down and back up  → {"view":"v-reports","y":0,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"} → {"view":"v-reports","y":710,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":-690,"focus":"BODY"} → {"view":"v-reports","y":0,"max":1146,"ih":956,"vvh":956,"vv":0,"h2":20,"focus":"BODY"}
+ok   plan page: accommodations read on this phone  → {"secs":4,"rows":["Extended time (1.5x) on tests and quizzes","Preferential seating near the teacher","Short breaks during long assignments","Copy of class notes provided","Tests read aloud on request","Each test","Use of a calculator for math"]}
+ok   staff page: contacts read on this phone  → {"secs":1,"rows":["x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org","x Marcus Hill/Assistant Principal/mhill@coastalschools.org","x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org","x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org","x Renee Ortiz/Special Ed
+ok   schedule reader works on this phone  → {"secs":3,"rows":["Homeroom/Mrs. Ladner","Reading/Mrs. Ladner","Math/Mr. Cuevas","Writing/Mrs. Ladner","Science/Ms. Taylor","Social Studies/Ms. Taylor","Art Music/Mrs. Fields","PE/Coach Peterson"]}
+ok   schedule photo is read on the phone  → 3 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Mrs. Fields; PE/Coach Peterson  | 
+
+Your schedule picture. Tap to open it.
+Found 8 classes. Check the list, fix anything that's off, then tap "Save schedule"
+ok   reading the schedule takes under 2 minutes  → 3 s
+ok   classes show up in the forms
+ok   QR code library loads  → ok
+ok   PDF preview library loads  → pdf viewer loaded
+ok   PDF binder is made and shows  → no viewer
+ok   PDF file written for sharing  → Case Binder - Ava Test - 2026-12-05.pdf
+ok   iPhone share sheet opens  → Copy
+ok   app reopens after being closed
+ok   records still there after reopening  → {"entries":0,"docs":1,"name":"Ava Test"} → {"entries":0,"docs":1,"name":"Ava Test"}
+ok   app still running at the end  → state 4
+ok   no app crashes
+ok   no script errors in the app
+
