@@ -27,6 +27,42 @@ function patchIOS() {
   // iPad held sideways that window flipped between portrait and landscape whenever the keyboard came up.
   s = s.replace(/(<key>UISupportedInterfaceOrientations<\/key>\s*)<array>[\s\S]*?<\/array>/, "$1<array>\n\t\t<string>UIInterfaceOrientationPortrait</string>\n\t</array>");
   fs.writeFileSync(f, s); console.log("iOS Info.plist patched");
+  // English and Spanish permission texts. The es.lproj folder also makes the App Store list Spanish
+  // (KidArmor's screens already switch to Spanish). ci-ios.sh adds both files to the Xcode project.
+  const strings = {
+    en: {
+      NSMicrophoneUsageDescription: "KidArmor uses the microphone to record school meetings and to let you talk instead of type. Recordings stay on your phone.",
+      NSSpeechRecognitionUsageDescription: "KidArmor writes a transcript of what's said in your meetings and notes. If you choose Apple's speech service instead of On this phone only, the audio is sent to Apple to make the transcript.",
+      NSFaceIDUsageDescription: "Use Face ID to unlock your KidArmor records.",
+      NSCalendarsUsageDescription: "KidArmor adds school meetings you schedule to your calendar with your reminders.",
+      NSCalendarsWriteOnlyAccessUsageDescription: "KidArmor adds school meetings you schedule to your calendar with your reminders.",
+      NSCalendarsFullAccessUsageDescription: "KidArmor adds school meetings you schedule to your calendar with your reminders.",
+      NSRemindersUsageDescription: "KidArmor asks only if you choose to save a school follow-up as a reminder. It doesn't read your other reminders.",
+      NSRemindersFullAccessUsageDescription: "KidArmor asks only if you choose to save a school follow-up as a reminder. It doesn't read your other reminders.",
+      NSCameraUsageDescription: "Take pictures of report cards, IEP and 504 plan pages, school staff pages and other documents to keep with your records. KidArmor reads the words on your phone; the pictures aren't sent to us.",
+      NSPhotoLibraryUsageDescription: "Choose photos and documents, like IEP and 504 plan pages, to keep with your records. KidArmor reads the words on your phone; the pictures aren't sent to us.",
+      NSPhotoLibraryAddUsageDescription: "Save files you choose to share from KidArmor."
+    },
+    es: {
+      NSMicrophoneUsageDescription: "KidArmor usa el micrófono para grabar las reuniones escolares y para que pueda hablar en vez de escribir. Las grabaciones se quedan en su teléfono.",
+      NSSpeechRecognitionUsageDescription: "KidArmor escribe una transcripción de lo que se dice en sus reuniones y notas. Si elige el servicio de voz de Apple en vez de Solo en este teléfono, el audio se envía a Apple para hacer la transcripción.",
+      NSFaceIDUsageDescription: "Use Face ID para desbloquear sus registros de KidArmor.",
+      NSCalendarsUsageDescription: "KidArmor agrega a su calendario las reuniones escolares que programe, con sus recordatorios.",
+      NSCalendarsWriteOnlyAccessUsageDescription: "KidArmor agrega a su calendario las reuniones escolares que programe, con sus recordatorios.",
+      NSCalendarsFullAccessUsageDescription: "KidArmor agrega a su calendario las reuniones escolares que programe, con sus recordatorios.",
+      NSRemindersUsageDescription: "KidArmor solo pregunta si usted decide guardar un seguimiento escolar como recordatorio. No lee sus otros recordatorios.",
+      NSRemindersFullAccessUsageDescription: "KidArmor solo pregunta si usted decide guardar un seguimiento escolar como recordatorio. No lee sus otros recordatorios.",
+      NSCameraUsageDescription: "Tome fotos de boletas de calificaciones, páginas del plan IEP o 504, páginas del personal de la escuela y otros documentos para guardarlos con sus registros. KidArmor lee las palabras en su teléfono; las fotos no se nos envían.",
+      NSPhotoLibraryUsageDescription: "Elija fotos y documentos, como páginas del plan IEP o 504, para guardarlos con sus registros. KidArmor lee las palabras en su teléfono; las fotos no se nos envían.",
+      NSPhotoLibraryAddUsageDescription: "Guarde los archivos que decida compartir desde KidArmor."
+    }
+  };
+  for (const [lang, o] of Object.entries(strings)) {
+    const dir = path.join(root, "ios/App/App", lang + ".lproj"); fs.mkdirSync(dir, { recursive: true });
+    const body = Object.entries(o).map(([k, v]) => `"${k}" = "${v.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}";`).join("\n") + "\n";
+    fs.writeFileSync(path.join(dir, "InfoPlist.strings"), body, "utf8");
+  }
+  console.log("iOS en/es permission texts written");
   // iPhone only (it still runs on iPad in iPhone mode). Avoids needing iPad screenshots and iPad review.
   const pbx = path.join(root, "ios/App/App.xcodeproj/project.pbxproj"); let p = fs.readFileSync(pbx, "utf8");
   p = p.replace(/TARGETED_DEVICE_FAMILY = "1,2";/g, "TARGETED_DEVICE_FAMILY = 1;"); fs.writeFileSync(pbx, p);

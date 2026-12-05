@@ -35,6 +35,14 @@ ruby -e '
     puts "Privacy manifest added to the app"
   else
     puts "Privacy manifest already in the app"
+  end
+  unless g.children.any? { |c| c.display_name == "InfoPlist.strings" }
+    vg = g.new_variant_group("InfoPlist.strings")
+    %w[en es].each { |l| r = vg.new_reference("#{l}.lproj/InfoPlist.strings"); r.name = l; r.last_known_file_type = "text.plist.strings" }
+    t.resources_build_phase.add_file_reference(vg)
+    p.root_object.known_regions = (p.root_object.known_regions + %w[en es Base]).uniq
+    p.save
+    puts "English and Spanish added to the app"
   end'
 npx capacitor-assets generate --ios --iconBackgroundColor '#e19a12' --splashBackgroundColor '#1f5d70' --splashBackgroundColorDark '#13232b' || echo "ICON STEP FAILED (using defaults)"
 npx cap sync ios
