@@ -31,3 +31,4 @@ jobs:
           r=requests.get(f"https://api.appstoreconnect.apple.com/v1/appStoreVersions/{v['id']}",headers=h)
           print("AFTER",r.json()["data"]["attributes"]["appStoreState"])
           PY
+# rerun 2026-12-05T18:14:47Z
