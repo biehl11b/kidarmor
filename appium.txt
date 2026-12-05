@@ -1,0 +1,23 @@
+2026-12-05 03:44:29:010 [079b4e6f][XCUITest] RemoteXPC devices listing unavailable: Tunnel registry port not found. Please run the tunnel creation script first See https://appium.github.io/appium-xcuitest-driver/latest/guides/remotexpc-tunnels-real-devices/ Falling back to appium-ios-device.
+2026-12-05 03:44:30:046 [079b4e6f][XCUITestDriver@9c53] Reset: failed to terminate Simulator application with id "com.coastlinecode.kidarmor"
+2026-12-05 03:45:12:507 [079b4e6f][XCUITestDriver@9c53] UI client 'com.apple.iphonesimulator' did not become discoverable within 30000ms
+2026-12-05 03:47:14:578 [079b4e6f][XCUITestDriver@9c53] NativeSimError: Device '5AEC6254-CFB1-4FE3-9FF9-8B13FB3A12A5' did not finish booting within 120000ms
+    at wrapNativeError (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/@appium/coresim/lib/src/errors.js:79:19)
+    at runCatchingAsync (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/@appium/coresim/lib/src/utils/run-catching.js:8:9)
+    at async SimulatorXcode15.waitForBoot (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-ios-simulator/build/lib/extensions/lifecycle.js:106:5)
+    at async SimulatorXcode15.run (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-ios-simulator/build/lib/extensions/ui-client.js:212:9)
+    at async XCUITestDriver.startSim (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/simulator.js:68:5)
+    at async XCUITestDriver.initSimulator (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/simulator.js:13:5)
+    at async XCUITestDriver.setupDevice (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/driver.js:1166:13)
+    at async XCUITestDriver.start (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/driver.js:1056:9)
+    at async XCUITestDriver.createSession (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/driver.js:749:13)
+    at async AppiumDriver.createSession (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/build/lib/appium.js:266:44)
+    at async runCommandPromise (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:120:24)
+    at async AppiumDriver.executeCommand (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/node_modules/@appium/base-driver/build/lib/basedriver/driver.js:161:15)
+    at async defaultBehavior (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/build/lib/appium.js:575:24)
+    at async AppiumDriver.executeWrappedCommand (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/build/lib/appium.js:683:22)
+    at async AppiumDriver.executeCommand (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/build/lib/appium.js:591:21)
+    at async asyncHandler (/Users/runner/hostedtoolcache/node/22.23.5/arm64/lib/node_modules/appium/node_modules/@appium/base-driver/build/lib/protocol/protocol.js:393:25)
+2026-12-05 03:47:35:344 [b3ab073b][XCUITest] RemoteXPC devices listing unavailable: Tunnel registry port not found. Please run the tunnel creation script first See https://appium.github.io/appium-xcuitest-driver/latest/guides/remotexpc-tunnels-real-devices/ Falling back to appium-ios-device.
+2026-12-05 03:50:24:109 [b3ab073b][XCUITestDriver@da9d] Reset: failed to terminate Simulator application with id "com.coastlinecode.kidarmor"
+2026-12-05 03:51:13:224 [b3ab073b][XCUITestDriver@da9d] UI client 'com.apple.iphonesimulator' did not become discoverable within 30000ms
