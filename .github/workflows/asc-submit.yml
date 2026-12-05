@@ -1,0 +1,51 @@
+name: App Store submit 1.0.1
+on:
+  workflow_dispatch:
+  push:
+    branches: [dec-update]
+    paths: [".github/workflows/asc-submit.yml"]
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Attach build and submit 1.0.1 for review
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          pip install -q pyjwt cryptography requests
+          python3 - <<'PY'
+          import os,time,jwt,requests
+          import re
+          raw=os.environ["ASC_KEY_P8"]
+          body=re.sub(r"(BEGIN|END)\s*(EC\s*)?PRIVATE\s*KEY","",raw); body=re.sub(r"[^A-Za-z0-9+/=]","",body)
+          key="-----BEGIN PRIVATE KEY-----\n"+"\n".join(body[i:i+64] for i in range(0,len(body),64))+"\n-----END PRIVATE KEY-----\n"
+          tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":int(time.time()),"exp":int(time.time())+600,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"]})
+          h={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+          API="https://api.appstoreconnect.apple.com/v1"; APP="6840180711"; BUILD="204"
+          WHATS_NEW={"en":"Small improvements and clearer wording. Spanish is now listed for iPhone.","es":"Pequeñas mejoras y textos más claros. Ahora el español aparece en la lista para iPhone."}
+          vs=requests.get(f"{API}/apps/{APP}/appStoreVersions",headers=h,params={"filter[platform]":"IOS","fields[appStoreVersions]":"versionString,appStoreState,releaseType"}).json()["data"]
+          v=[x for x in vs if x["attributes"]["versionString"]=="1.0.1"][0]; vid=v["id"]; print("VERSION",v["attributes"])
+          assert v["attributes"]["appStoreState"]=="PREPARE_FOR_SUBMISSION", "not editable"
+          if v["attributes"].get("releaseType")!="MANUAL":
+              r=requests.patch(f"{API}/appStoreVersions/{vid}",headers=h,json={"data":{"type":"appStoreVersions","id":vid,"attributes":{"releaseType":"MANUAL"}}}); print("RELEASE TYPE",r.status_code)
+          bs=requests.get(f"{API}/builds",headers=h,params={"filter[app]":APP,"filter[version]":BUILD,"fields[builds]":"version,processingState"}).json()["data"]
+          print("BUILD",[b["attributes"] for b in bs]); b=bs[0]; assert b["attributes"]["processingState"]=="VALID"
+          r=requests.patch(f"{API}/appStoreVersions/{vid}/relationships/build",headers=h,json={"data":{"type":"builds","id":b["id"]}}); print("ATTACH BUILD",r.status_code,r.text[:200]); r.raise_for_status()
+          for l in requests.get(f"{API}/appStoreVersions/{vid}/appStoreVersionLocalizations",headers=h).json()["data"]:
+              loc=l["attributes"]["locale"]; txt=WHATS_NEW["es" if loc.startswith("es") else "en"]
+              r=requests.patch(f"{API}/appStoreVersionLocalizations/{l['id']}",headers=h,json={"data":{"type":"appStoreVersionLocalizations","id":l["id"],"attributes":{"whatsNew":txt}}})
+              print("WHATS NEW",loc,r.status_code,"keywords:",l["attributes"].get("keywords")); r.raise_for_status()
+          r=requests.post(f"{API}/reviewSubmissions",headers=h,json={"data":{"type":"reviewSubmissions","attributes":{"platform":"IOS"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+          print("NEW SUBMISSION",r.status_code,r.text[:300])
+          if r.status_code==409:
+              subs=requests.get(f"{API}/reviewSubmissions",headers=h,params={"filter[app]":APP,"filter[state]":"READY_FOR_REVIEW"}).json()["data"]; sid=subs[0]["id"]
+          else:
+              r.raise_for_status(); sid=r.json()["data"]["id"]
+          r=requests.post(f"{API}/reviewSubmissionItems",headers=h,json={"data":{"type":"reviewSubmissionItems","relationships":{"reviewSubmission":{"data":{"type":"reviewSubmissions","id":sid}},"appStoreVersion":{"data":{"type":"appStoreVersions","id":vid}}}}})
+          print("ADD ITEM",r.status_code,r.text[:400]); r.raise_for_status()
+          r=requests.patch(f"{API}/reviewSubmissions/{sid}",headers=h,json={"data":{"type":"reviewSubmissions","id":sid,"attributes":{"submitted":True}}})
+          print("SUBMIT",r.status_code,r.text[:400]); r.raise_for_status()
+          print("RESULT submitted for review; release is MANUAL (waits for Josh)")
+          PY
