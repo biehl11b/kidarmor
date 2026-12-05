@@ -20,6 +20,8 @@ function patchIOS() {
   add("NSPhotoLibraryUsageDescription", str("Choose photos and documents, like IEP and 504 plan pages, to keep with your records. KidArmor reads the words on your phone; the pictures aren't sent to us."));
   add("NSPhotoLibraryAddUsageDescription", str("Save files you choose to share from KidArmor."));
   add("ITSAppUsesNonExemptEncryption", "<false/>");
+  add("CFBundleDevelopmentRegion", `<string>en</string>`);
+  add("CFBundleLocalizations", `<array><string>en</string><string>es</string></array>`);
   add("CFBundleURLTypes", `<array><dict><key>CFBundleURLName</key><string>com.coastlinecode.kidarmor</string><key>CFBundleURLSchemes</key><array><string>kidarmor</string></array></dict></array>`);
   // Portrait only on iPhone. KidArmor is iPhone-only, so an iPad runs it in an iPhone-size window; with the
   // iPad held sideways that window flipped between portrait and landscape whenever the keyboard came up.
