@@ -1,0 +1,18 @@
+Store version on Android API 34 (2560x1600): 12 passed, 0 failed
+info phone  → Android API 34, x86_64, screen 2560x1600, WebView 113.0.5672.136
+info first frame on screen (Android's launch time)  → 4039 ms
+info app in front  → topResumedActivity=ActivityRecord{2da8467 u0 com.coastlinecode.kidarmor/.MainActivity t8}
+ok   Welcome screen shows (agree box on screen)  → after 17.4 s from tapping the icon (test phones are slower than real ones)
+ok   loads in a reasonable time  → 17.4 s
+info screen start-ups during first open  → web viewer ready before the first screen / onCreate restored=false / page check: url=https://localhost/ progress=100 size=2560x1432 shown=true attached=true parent=true content= / page check result: "ok"
+ok   checking the box turns on Continue  → enabled
+ok   Continue opens the app  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1 | Add your child and school, and set a 
+ok   'Show me how it works' starts the tour  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   the tour's Next button works  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   skipping the tour goes to setup  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1
+ok   app still running  → pid 4456
+ok   first open after a fresh install, 3 more times  → 7.0s, 6.3s, 10.4s
+ok   opens every time (5 more cold starts)  → 4.8s, 5.1s, 4.2s, 4.3s, 4.1s
+info cold start, slowest / typical  → 5.1 s / 4.3 s
+ok   no crashes
+ok   no script errors
