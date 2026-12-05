@@ -3,6 +3,7 @@
 ## To do in the next update (noted Nov 30, 2026)
 - Wording (Dec 3, 2026): the "tell your parent center" email no longer says "school issues"; it now says "keep my child's school records, meetings and plans organized." Josh doesn't want "school issue(s)" used when KidArmor is shared. Already changed in dec-update; ships with the next build.
 - Rating request (Dec 4, 2026): after 2+ good moments (meeting saved with summary, meeting plan saved), 3+ days after first use, KidArmor asks for a store rating on a later unlock, at most every 120 days and 3 times total, never in the example family or a shared case. Uses the in-app-review plugin already installed (window.KA_RATE). Test: tests/test_rating.js. Check on a real iPhone (TestFlight shows the box but cannot submit) and Android internal testing.
+- Apple keywords (Dec 4, 2026): when submitting the next iOS version, set the Keywords field to: bullying,special education,special needs,accommodations,advocate,parent,meeting,log,tracker,ADHD (unless Josh already set it).
 - App Store "Languages" shows only English. Add Spanish to the iOS build (CFBundleLocalizations / es.lproj) so the store lists English and Spanish.
 - App Store "Accessibility" says "not yet indicated." Fill in App Accessibility in App Store Connect (VoiceOver, Larger Text, Reduced Motion, Sufficient Contrast). No build needed.
 - Google Play: turn on code shrinking/obfuscation (R8) before Feb 2027 (Play Console "DEX code optimization" warning).
