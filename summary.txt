@@ -1,0 +1,27 @@
+Store version on Android API 24 (1080x1920): 3 passed, 3 failed
+info phone  → Android API 24, x86_64, screen 1080x1920, WebView ?
+info first frame on screen (Android's launch time)  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity }
+Error type 3
+Error: Activity class {com.coastlinecode.kidarmor/c
+info app in front  → mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4}
+info home screen was in front; reopening KidArmor  → ResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4}
+info home screen was in front; reopening KidArmor  → ResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4}
+info home screen was in front; reopening KidArmor  → ResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4}
+FAIL Welcome screen shows (agree box on screen)  → Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Phone Phone | Messenger Messenger | Apps | Chrome Chrome | Camera Camera
+info first open, 20 s later  → Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Sea
+info screen start-ups during first open  → none logged
+FAIL app still running  → not running
+info cold start 1: open command didn't start the app; sending it again  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity } Error type 3 Error: Acti
+info cold start 1 screen  → in front: mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4} | pid none | text: Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Pho
+info cold start 2: open command didn't start the app; sending it again  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity } Error type 3 Error: Acti
+info cold start 2 screen  → in front: mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4} | pid none | text: Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Pho
+info cold start 3: open command didn't start the app; sending it again  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity } Error type 3 Error: Acti
+info cold start 3 screen  → in front: mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4} | pid none | text: Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Pho
+info cold start 4: open command didn't start the app; sending it again  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity } Error type 3 Error: Acti
+info cold start 4 screen  → in front: mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4} | pid none | text: Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Pho
+info cold start 5: open command didn't start the app; sending it again  → Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.coastlinecode.kidarmor/.MainActivity } Error type 3 Error: Acti
+info cold start 5 screen  → in front: mResumedActivity: ActivityRecord{25b05db u0 com.android.launcher3/.Launcher t4} | pid none | text: Welcome | Wallpapers, widgets, & settings | Touch & hold background to customize | GOT IT | Gmail Gmail | Google App | Google Search | Google Search | Voice Search | Home screen 1 of 1, Settings | Pho
+ok   first open after a fresh install, 3 more times  → 3.6s, 3.6s, 1.9s
+FAIL opens every time (5 more cold starts)  → BLANK, BLANK, BLANK, BLANK, BLANK
+ok   no crashes
+ok   no script errors

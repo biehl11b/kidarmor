@@ -1,0 +1,25 @@
+12-05 04:06:28.112  7883  7883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 04:06:28.113  7883  7883 D AndroidRuntime: CheckJNI is OFF
+12-05 04:06:28.132  7883  7883 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-05 04:06:28.134  1625  1912 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000 on display 0
+12-05 04:06:28.136  7883  7883 D AndroidRuntime: Shutting down VM
+12-05 04:06:28.156  1625  2091 I ActivityManager: Start proc 7893:com.coastlinecode.kidarmor/u0a80 for activity com.coastlinecode.kidarmor/.MainActivity
+12-05 04:06:28.185  7893  7893 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-05 04:06:28.210  7893  7893 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-05 04:06:28.210  7893  7893 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-05 04:06:28.210  7893  7893 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-05 04:06:28.210  7893  7893 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-05 04:06:28.210  7893  7893 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-05 04:06:28.210  7893  7893 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-05 04:06:28.231  7893  7893 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-05 04:06:28.232  7893  7914 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new (No such file or directory)
+12-05 04:06:28.232  7893  7914 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed (No such file or directory)
+12-05 04:06:28.235  7893  7893 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-05 04:06:28.296  7893  7893 D Capacitor: Starting BridgeActivity
+12-05 04:06:28.389  7908  7908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 04:06:28.390  7908  7908 D AndroidRuntime: CheckJNI is OFF
+12-05 04:06:28.438  7908  7908 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 04:06:28.565  7893  7911 W cr_CrashFileManager: /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crash Reports does not exist or is not a directory
+12-05 04:06:29.134  1625  1646 I ActivityManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +998ms
+12-05 04:06:29.164  1625  1646 I WindowManager: Destroying surface Surface(name=Starting com.coastlinecode.kidarmor) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-05 04:06:29.943  7908  7908 D AndroidRuntime: Shutting down VM

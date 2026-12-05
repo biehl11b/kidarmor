@@ -1,0 +1,46 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/home/runner/work/kidarmor/kidarmor/bundletool.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+The APKs have been extracted in the directory: /tmp/14448123616788015067
+04:00:01 E/1448844421: null
+com.android.ddmlib.ShellCommandUnresponsiveException
+	at com.android.ddmlib.internal.DeviceImpl.lambda$executeRemoteCommand$20(DeviceImpl.java:892)
+	at com.android.ddmlib.internal.DeviceImpl.logRun1(DeviceImpl.java:1794)
+	at com.android.ddmlib.internal.DeviceImpl.executeRemoteCommand(DeviceImpl.java:756)
+	at com.android.ddmlib.internal.DeviceImpl.lambda$executeRemoteCommand$19(DeviceImpl.java:710)
+	at com.android.ddmlib.internal.DeviceImpl.logRun1(DeviceImpl.java:1794)
+	at com.android.ddmlib.internal.DeviceImpl.executeRemoteCommand(DeviceImpl.java:707)
+	at com.android.ddmlib.SplitApkInstaller.uploadApk(SplitApkInstaller.java:130)
+	at com.android.ddmlib.SplitApkInstaller.install(SplitApkInstaller.java:76)
+	at com.android.ddmlib.IDeviceSharedImpl.installPackages(IDeviceSharedImpl.java:395)
+	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$34(DeviceImpl.java:1484)
+	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1826)
+	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1481)
+	at com.android.tools.build.bundletool.device.DdmlibDevice.installApks(DdmlibDevice.java:180)
+	at com.android.tools.build.bundletool.commands.InstallApksCommand.lambda$execute$1(InstallApksCommand.java:234)
+	at com.android.tools.build.bundletool.device.AdbRunner.run(AdbRunner.java:81)
+	at com.android.tools.build.bundletool.device.AdbRunner.run(AdbRunner.java:61)
+	at com.android.tools.build.bundletool.commands.InstallApksCommand.execute(InstallApksCommand.java:233)
+	at com.android.tools.build.bundletool.BundleToolMain.main(BundleToolMain.java:118)
+	at com.android.tools.build.bundletool.BundleToolMain.main(BundleToolMain.java:56)
+
+[BT:1.18.1] Error: Installation of the app failed.
+com.android.tools.build.bundletool.model.exceptions.CommandExecutionException: Installation of the app failed.
+	at com.android.tools.build.bundletool.model.exceptions.InternalExceptionBuilder.build(InternalExceptionBuilder.java:57)
+	at com.android.tools.build.bundletool.device.DdmlibDevice.installApks(DdmlibDevice.java:196)
+	at com.android.tools.build.bundletool.commands.InstallApksCommand.lambda$execute$1(InstallApksCommand.java:234)
+	at com.android.tools.build.bundletool.device.AdbRunner.run(AdbRunner.java:81)
+	at com.android.tools.build.bundletool.device.AdbRunner.run(AdbRunner.java:61)
+	at com.android.tools.build.bundletool.commands.InstallApksCommand.execute(InstallApksCommand.java:233)
+	at com.android.tools.build.bundletool.BundleToolMain.main(BundleToolMain.java:118)
+	at com.android.tools.build.bundletool.BundleToolMain.main(BundleToolMain.java:56)
+Caused by: com.android.ddmlib.InstallException: Failed to install-write all apks
+	at com.android.ddmlib.SplitApkInstaller.install(SplitApkInstaller.java:83)
+	at com.android.ddmlib.IDeviceSharedImpl.installPackages(IDeviceSharedImpl.java:395)
+	at com.android.ddmlib.internal.DeviceImpl.lambda$installPackages$34(DeviceImpl.java:1484)
+	at com.android.ddmlib.internal.DeviceImpl.logRun3(DeviceImpl.java:1826)
+	at com.android.ddmlib.internal.DeviceImpl.installPackages(DeviceImpl.java:1481)
+	at com.android.tools.build.bundletool.device.DdmlibDevice.installApks(DdmlibDevice.java:180)
+	... 6 more
+NOT INSTALLED
