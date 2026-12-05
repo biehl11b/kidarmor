@@ -1,0 +1,50 @@
+name: App Store keywords
+on:
+  workflow_dispatch:
+  push:
+    branches: [dec-update]
+    paths: [".github/workflows/asc-keywords.yml"]
+jobs:
+  keywords:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set App Store keywords (no submission)
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          pip install -q pyjwt cryptography requests
+          python3 - <<'PY'
+          import os,time,jwt,requests
+          import re
+          raw=os.environ["ASC_KEY_P8"]
+          body=re.sub(r"(BEGIN|END)\s*(EC\s*)?PRIVATE\s*KEY","",raw); body=re.sub(r"[^A-Za-z0-9+/=]","",body)
+          key="-----BEGIN PRIVATE KEY-----\n"+"\n".join(body[i:i+64] for i in range(0,len(body),64))+"\n-----END PRIVATE KEY-----\n"
+          tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":int(time.time()),"exp":int(time.time())+600,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"]})
+          h["Content-Type"]="application/json"
+          API="https://api.appstoreconnect.apple.com/v1"
+          APP="6840180711"
+          KW="bullying,special education,special needs,accommodations,advocate,parent,meeting,log,tracker,ADHD"
+          assert len(KW)<=100, len(KW)
+          vs=requests.get(f"{API}/apps/{APP}/appStoreVersions",headers=h,params={"filter[platform]":"IOS","fields[appStoreVersions]":"versionString,appStoreState"}).json()["data"]
+          for v in vs: print("VERSION",v["attributes"])
+          editable=[v for v in vs if v["attributes"]["appStoreState"] in ("PREPARE_FOR_SUBMISSION","DEVELOPER_REJECTED","REJECTED","METADATA_REJECTED")]
+          def set_kw(vid):
+              locs=requests.get(f"{API}/appStoreVersions/{vid}/appStoreVersionLocalizations",headers=h).json()["data"]
+              for l in locs:
+                  print("LOCALE",l["attributes"]["locale"],"old keywords:",l["attributes"].get("keywords"))
+                  if l["attributes"]["locale"].startswith("en"):
+                      r=requests.patch(f"{API}/appStoreVersionLocalizations/{l['id']}",headers=h,json={"data":{"type":"appStoreVersionLocalizations","id":l["id"],"attributes":{"keywords":KW}}})
+                      print("PATCH",l["attributes"]["locale"],r.status_code,r.text[:300])
+                      return r.ok
+              return False
+          if editable:
+              vid=editable[0]["id"]; print("Using editable version",editable[0]["attributes"])
+          else:
+              r=requests.post(f"{API}/appStoreVersions",headers=h,json={"data":{"type":"appStoreVersions","attributes":{"platform":"IOS","versionString":"1.0.1","releaseType":"MANUAL"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+              print("CREATE 1.0.1",r.status_code,r.text[:300])
+              r.raise_for_status(); vid=r.json()["data"]["id"]
+          ok=set_kw(vid)
+          print("RESULT", "keywords saved on version" if ok else "keywords NOT saved")
+          PY
