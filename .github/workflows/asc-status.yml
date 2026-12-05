@@ -28,4 +28,8 @@ jobs:
           for v in r.json().get("data",[]): print("VERSION",v["attributes"])
           r=requests.get("https://api.appstoreconnect.apple.com/v1/apps/6840180711/reviewSubmissions",headers=h,params={"filter[platform]":"IOS"})
           for s in r.json().get("data",[]): print("SUBMISSION",s["attributes"])
+          r=requests.get("https://api.appstoreconnect.apple.com/v1/builds",headers=h,params={"filter[app]":"6840180711","sort":"-uploadedDate","limit":"3","include":"buildBetaDetail,betaGroups","fields[builds]":"version,processingState,uploadedDate,expired,buildBetaDetail,betaGroups"})
+          j=r.json()
+          for b in j.get("data",[]): print("BUILD",b["attributes"],"groups:",[g["id"] for g in b.get("relationships",{}).get("betaGroups",{}).get("data",[]) or []])
+          for inc in j.get("included",[]): print("INCLUDED",inc["type"],inc.get("attributes"))
           PY
