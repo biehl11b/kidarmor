@@ -1,0 +1,246 @@
+{
+ "api": 36,
+ "results": [
+  {
+   "name": "app opens and connects",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "web view version",
+   "pass": true,
+   "detail": "Chrome/133.0.6943.137"
+  },
+  {
+   "name": "phone features load (native mode)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "child added",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "home: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "add: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "plan: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "letters: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "reports: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "res: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "me: starts below the KidArmor bar and fits the screen",
+   "pass": true,
+   "detail": "{\"gap\":20,\"wide\":0,\"headTop\":0}"
+  },
+  {
+   "name": "recording notice letter opens from the meeting",
+   "pass": true,
+   "detail": "recnotice|true|true"
+  },
+  {
+   "name": "microphone permission prompt appears",
+   "pass": true,
+   "detail": "While using the app"
+  },
+  {
+   "name": "recording timer runs",
+   "pass": true,
+   "detail": "00:17"
+  },
+  {
+   "name": "recording saved on the phone",
+   "pass": true,
+   "detail": "{\"type\":\"audio/webm\",\"size\":10437,\"secs\":18,\"id\":\"f1796600208068us1xg\"}"
+  },
+  {
+   "name": "spoken test recording ready",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "transcript writer available on this Android",
+   "pass": true,
+   "detail": "{\"google\":true,\"supported\":true,\"api\":36,\"service\":true,\"onDevice\":true}"
+  },
+  {
+   "name": "meeting saved from the recording",
+   "pass": true,
+   "detail": "\"1796600225762\""
+  },
+  {
+   "name": "Write the transcript button shows for it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "transcript written from the recording (speech service)",
+   "pass": true,
+   "detail": "[Recording started 12/6/2026, 11:36:00 PM; I announced the recording]\n[00:00] Thank you for meeting with us today the school agree to provide speech therapy two times a week the teacher will send a progress report every "
+  },
+  {
+   "name": "transcript written from the recording (on this phone only)",
+   "pass": true,
+   "detail": "[Recording started 12/6/2026, 11:36:00 PM; I announced the recording]\n[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every"
+  },
+  {
+   "name": "meeting notes made from it",
+   "pass": true,
+   "detail": "{\"overview\":\"Meeting on Dec 6, 2026 at 11:36 PM, about 1 minute. Talked about speech therapy. Everyone was told it was being recorded.\",\"problems\":[],\"agreed\":[{\"text\":\"The school agreed to provide speech therapy two times a week.\",\"t\":\"00:00\"},{\"text\":\"The teacher will send a progress report every "
+  },
+  {
+   "name": "Android file picker opens and shows the photo",
+   "pass": true,
+   "detail": "com.coastlinecode.kidarmor"
+  },
+  {
+   "name": "photo saved with the case",
+   "pass": true,
+   "detail": "{\"name\":\"Report card\",\"type\":\"image/png\",\"size\":7965,\"pickedSize\":7965,\"readBytes\":7965,\"err\":\"\"}"
+  },
+  {
+   "name": "plan page: accommodations read on this phone",
+   "pass": true,
+   "detail": "{\"secs\":3,\"rows\":[\"Extended time (1.5x) on tests and quizzes\",\"Preferential seating near the teacher\",\"Short breaks during long assignments\",\"Copy of class notes provided\",\"Tests read aloud on request\",\"Each test\",\"Use of a calculator for math\"]}"
+  },
+  {
+   "name": "staff page: contacts read on this phone",
+   "pass": true,
+   "detail": "{\"secs\":1,\"rows\":[\"x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org\",\"x Marcus Hill/Assistant Principal/mhill@coastalschools.org\",\"x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org\",\"x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org\",\"x Renee Ortiz/Special Ed"
+  },
+  {
+   "name": "schedule reader works on this phone",
+   "pass": true,
+   "detail": "{\"secs\":3,\"rows\":[\"Homeroom/Mrs. Ladner\",\"Reading/Mrs. Ladner\",\"Math/Mr. Cuevas\",\"Writing/Mrs. Ladner\",\"Science/Ms. Taylor\",\"Social Studies/Ms. Taylor\",\"Art Music/Mrs. Fields\",\"PE/Coach Peterson\"]}"
+  },
+  {
+   "name": "schedule photo is read on the phone",
+   "pass": true,
+   "detail": "3 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Mrs. Fields; PE/Coach Peterson  | Your schedule picture. Tap to open it.\n\nFound 8 classes. Check the list, fix anything that's off, then tap \"Save schedule\"."
+  },
+  {
+   "name": "reading the schedule takes under 2 minutes",
+   "pass": true,
+   "detail": "3 s"
+  },
+  {
+   "name": "classes show up in the forms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "QR code library loads",
+   "pass": true,
+   "detail": "ok"
+  },
+  {
+   "name": "PDF preview library loads",
+   "pass": true,
+   "detail": "pdf viewer loaded"
+  },
+  {
+   "name": "PDF binder is made and shows",
+   "pass": true,
+   "detail": "no viewer"
+  },
+  {
+   "name": "PDF file written for sharing",
+   "pass": true,
+   "detail": "-rw------- 1 u0_a216 u0_a216_cache 10657 2026-12-06 23:38 Case Binder - Ava Test - 2026-12-06.pdf"
+  },
+  {
+   "name": "Android share sheet opens",
+   "pass": true,
+   "detail": "com.android.intentresolver"
+  },
+  {
+   "name": "notification permission prompt appears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "notifications allowed",
+   "pass": true,
+   "detail": "granted"
+  },
+  {
+   "name": "app stays on screen while scheduling reminders",
+   "pass": true,
+   "detail": "com.coastlinecode.kidarmor :: KidArmor | KidArmor home | Only on this phone | Ava's case file | Everything that's happened with the school, newest first. | Log something new | Record a meeting | Schedule a meeting | Save an email | Write or say a note | Get updates from teachers | TAP A CATEGORY TO "
+  },
+  {
+   "name": "meeting reminders scheduled with Android",
+   "pass": true,
+   "detail": "pending: 2"
+  },
+  {
+   "name": "a reminder notification shows on the phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "app reopens after being closed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "records still there after reopening",
+   "pass": true,
+   "detail": "{\"entries\":2,\"docs\":1,\"name\":\"Ava Test\"} → {\"entries\":2,\"docs\":1,\"name\":\"Ava Test\"}"
+  },
+  {
+   "name": "recording still plays-ready after reopening",
+   "pass": true,
+   "detail": "10437 bytes"
+  },
+  {
+   "name": "back button returns to Home from another screen",
+   "pass": true,
+   "detail": "add → home"
+  },
+  {
+   "name": "back button closes an open file",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "back button on Home puts the app away without crashing",
+   "pass": true,
+   "detail": "pid 7889, on screen: com.google.android.apps.nexuslauncher"
+  },
+  {
+   "name": "no app crashes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no script errors in the app",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "jsErrors": []
+}

@@ -1,0 +1,79 @@
+12-06 23:38:12.158  4157  4157 I AssistStructure: Flattened final assist data: 39944 bytes, containing 1 windows, 48 views
+12-06 23:38:13.453  4157  4157 W Capacitor/Console: File: https://localhost/vendor/pdf.min.mjs - Line 25 - Msg: Warning: Cannot load system font: Helvetica-Bold, installing it could help to improve PDF rendering.
+12-06 23:38:13.453  4157  4157 W Capacitor/Console: File: https://localhost/vendor/pdf.min.mjs - Line 25 - Msg: Warning: Cannot load system font: Helvetica, installing it could help to improve PDF rendering.
+12-06 23:38:14.190  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:14.256  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373074, pluginId: Filesystem, methodName: rmdir
+12-06 23:38:14.256  4157  4157 V Capacitor: callback: 38373074, pluginId: Filesystem, methodName: rmdir, methodData: {"path":"kidarmor-out","directory":"CACHE","recursive":true}
+12-06 23:38:14.409  4157  4157 D Capacitor: Sending plugin error: {"save":false,"callbackId":"38373074","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+12-06 23:38:14.414  4157  4157 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-06 23:38:14.418  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:14.419  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373075, pluginId: Filesystem, methodName: writeFile
+12-06 23:38:14.423  4157  4157 V Capacitor: callback: 38373075, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"kidarmor-out\/Case Binder - Ava Test - 2026-12-06.pdf","data":"JVBERi0xLjcKJYGBgYEKCjcgMCBvYmoKPDwKL0ZpbHRlciAvRmxhdGVEZWNvZGUKL0xlbmd0aCA2MjEKPj4Kc3RyZWFtCnicnVRNixsxDL37V\/hc2FSS9WFDKTTJDD30Uphb6aHsRz\/IUraU9u9XcrJJNpukZAnjcTS2n957lh4SzJAyzIr5wJJ\/fU2Q\/6ZPnzPkm4Q+Qo5RmfL1\/V4AjvyNV4wokFdJ\/eDdLN7f0l36mB7SfPKd8XO01+9vV39uf3+\/\/nI1\/7m6uTJolStYbRkxT3eJOE8ftkjC2YjydJ\/e8JwbM6MQL3kUIiCYW4xcPFpYfEa+ZvBVIvQ2Tz\/S9CoN03+TaMaklURrLnA0Ca2wTgJNnR4Iq1gxfg7i2mpoizHoMTQCgArSqmaEmRzFE2kz0Q4pYORgoBhvNwaUrB0DhuaYWGKwA+BmAqyNwE5g+uH7oPxORytaX8LPxEiKbz7Hj3kGJ\/mNOlzIr7IAVsDz\/Hag7P5p8WepAe6XqSgtfKQSj76Ed1X31LBaPcOb6s5XXShezFQqsSqVcgqlM93B8BByqryEEXppermhyRlGWLZOUhd1dB\/ZivsYcw15w9cLeVqttSH6Ied47sDXjh766BeedfTGcOJrNJDi7vvXwdgTbVHXmzhG3Kpf5Oa3xJuElQtVbNYKc6OW21HxEGWdfOkmqQPxOhWfoS5o6K3GE+h6RnpDrIgLq32Pr8SIxneLSmrRoDzq3bCv1u7Hssda7PA4+kmjl2nUWpBc9pW+LvA4uiGY+Y7HM591ny5rDYxogiaPWZOt92xWDx1BfT7qkvpJT+7HPE6+uImSQcXWml\/wE6oCzaR2YYP2XrIhwbJLM3oNhevoCdXus24S3kqwER0PCK0p7lGJG9Xliz0Lj1u3LmRmC0u9z9DTMv8HxXugGwplbmRzdHJlYW0KZW5kb2JqCgo5IDAgb2JqCjw8Ci9GaWx0ZXIgL0ZsYXRlRGVjb2RlCi9MZW5ndGggMTgzOQo+PgpzdHJlYW0KeJy9WUuPI0UMvudX9Blpmyrb5aqSENJmksCBCzA3xAHtg4d2hEAI\/j6f3d1Jp1OdmczObqLpJP1wuezP9mfPX5vt\/Sb0kbrQc8ZBUvf3r5svv3334d93\/\/z+5pdX2z8\/vH2lObAWUpUupu7+\/Yaku\/9uE7uAd+ySdDlyd\/+w+SpxTrrDO2bK9evu\/o\/N\/Reb\/f3m+81fy4V++GYT+9T9t\/npZ4h5uzExQbuH2ZdU\/NuHzY+jgJLwbDEB1Z8\/PT1TRkW7Nw\/HM3a8\/GkfdkwB4iPNvtjnb8cVM8WkRSlLCrUEwdKUpIZYNeQiHH07cfg2XYlmxdBWrtLTlZNRJTlT7b2r5p4L1RZnO+SW5zKnpFVgMTx94TilTlXdcRwWznLxrOaqaAddiC\/YfIgpx9iVtuRELlkIkLjTu1y16l7zBSge92ks9LJOTRJjVskhlUKczH5s3uV69LbtXM\/cTGnFq67eZ3VrVS3MLJWbfo01PN+xlEKBUiItv7rkybFVUgoU6EABNgwsFBCtdxp1TwGuPmScgR4Hcz9+ZU0qz3A\/x\/Cy7r+IVpiBE9UZKsz2F6Hfdr+r91ndHxFSTFSYmu7nWJ7v\/pwpAF5UU8v\/Lnr0fxJ4+k635lV4PmtF1BR8wxH32GfCHWy\/MgEJBztm9jMHQ8UzsCBcXhYLdMwCg\/9L104Pi9cKFly9z4oFSQhYFFttY0FgqyMW6EYsoHZwSayhiQUXPeWCHXyd4PFWin9sH1KQaHOoqXYRxm8SDCXjCr7UIesAqCPQAugGW7JhpCOgI+aaGYmpAGymENtdYnDEWVa6w5HY\/oBz+yUVzxU8p3YnJBx0IDJJ9w7jUXaGpXGNAHtctTUasJ8BnF8PiRB\/ifa+Th7XQOjgzsONpsowUiokqDjrpgq5D9FtZWlXs+bTDqDbwfeEwMyy2AH7ebxcv70\/Y4F75lw8s79Rawcq2Yq1MvhSjCuqp8L9hCjklVwnhc2FMP0+c2tpsaCNhmMQzCW2SGoNRGsGU2QGTb0O4KoGlIhNkm15AoCZSdVdvzs5egVQC3OdgIWqmL0iDrL3x70pHED+lF2tdiWbBvUkA+QJEp9n+FRQvwQSwhXDC5sBx\/gKo3rVsb9rG\/0aSlMlsEMse8XolHqqR6Mjy6QBcYo06OZnmM0Qe2dbN028iOhYRm50gsUazqYhd8AYQ0wOzuGz6I327ERgcPcK3h9rmlIGiwB31LWeCewNFpi90sSXyQvn1vIQonO5+uNtFBLqUvLD+nk0WY0LU8\/1JIipRrQCBW3ielqCKfvc2O4iuVjKbBeqK0qADQNzwbrQ9fWTk\/zl+mlMfzB1yhP8xuhz+O\/ncHTt4nPgoCASgkwMyr6GB4KAOFNQJppVHc13bqJ0OxoiL+U+rJ83NFxeOEPDR1Cmi6KARiYSMm7tSjNRSMdVWmaRnST0H4IuZC9NxnGF2MRYNETza1cbxCZLL7K+8krKobDNdsQvoBh\/+pxsXchSEoWAghXbBsmlqdZhyGH51uBB\/uOQAhdZy9ZYU6lXnq05jXvggR3eEel8Oe55bF2KEZZEh1WurMuM0jxbt5EzrLOwKF0tBdGpYcTbvYJiE2Rn9yDJ0hT3HL1oQKL9HunaRblAOp7KhXW1MhTJ03mv7VPJGbIGypUOFPLW6q1AqapwWC2jMFCQXvOFgfZW7ZDAyHicMVJPaOFMVU9ouCe5ouIbRo5xFjikPRmkjJVxvp3J8HGq2Tg3yC6DuY+riEk0Ng25vG6GK8GqxUtLRWtVV6xApaKpX1ohXWhs6VsimL39Nj5gJDMMpMzI5llHQQP5sz7CmbODgypvx30bP0gDNfW9ywrDGOxx5BfGsXH9chDysp1oMqvkPs2wgcb6yX0p6nmfJZxeGTWA105fdK0vWCJq4qJGJ8tqiUAVWW7040sERzXWzHKtRKyt\/ElLhLGkGMGa61qJIHCdllrPLREZLQSFIrDXaiYiln4egkVfoETgGURMlCsZEOm8r7NyWFq88tPViPMp2PxuKB680+PTeMASMhJOvaW63FrOK6UIteK6yWKNvcz4fhkYxCcpYsgAkhihf0UdkAsE6Umdcb44G6S4ZaeufEy2\/PpGVdCPCRJQKVfQFCX3dUY4iqtCO3f0xXynpdY0JYJzq9nsESBYBc5jnXWe7x7wJsSf2TrItgAqmg87pt2twQvY2gx7fQSCbYNnYf1r215Mc21sZHN9N8i8dR9GZG4UK\/kDhLJPf73QHlGPCLCZSh0Gdh+9TaAMhSIrr\/WAtk2wJSnLbYItGcOQ5dTgZoBJBsBIQrpiaTCVWZKcGVosbZDPHZraeDLg80TmIyo6TkaqamMEvz8OlcazeMbieT\/KfZLhr\/3HgNCNMLqp0JoSE0VQs45kmurB3xJ93uWDHKehPqBVcoXGQc9UKsVmZ9FxmIYh73QlefDZkz6kPNjYks+z5f+Yp46QCmVuZHN0cmVhbQplbmRvYmoKCjExIDAgb2JqCjw8Ci9GaWx0ZXIgL0ZsYXRlRGVjb2RlCi9MZW5ndGggMTExOQo+PgpzdHJlYW0KeJy9Vk2P5EQMvedX5Iy0oVx2uaqkFdJk0oEDF6BviAPaXRBoRmgRgr\/Psyvd093p9ExzYKJJV+rz+dl+5c\/duO\/CEGofBmJ75f7PX7svv\/n09Penv3778PO7mEg0Vg25pzCkfv9LF6Xff9tRH\/BQr9Jn4iFQv3\/u3sukpKIpBqWcsuis6MFvVcbIoz7mijHN0UZiwEix2VnQQ7rLrIxWzejBvFl3y5yaGa2AFvqwAv1pWZtG33\/SlDnZnmyzckYr2wzsZ3gS9seI70I5
+12-06 23:38:14.485  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.coastlinecode.kidarmor/cache/kidarmor-out/Case%20Binder%20-%20Ava%20Test%20-%202026-12-06.pdf"}
+12-06 23:38:14.486  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:14.488  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373076, pluginId: Share, methodName: share
+12-06 23:38:14.488  4157  4157 V Capacitor: callback: 38373076, pluginId: Share, methodName: share, methodData: {"title":"Case Binder - Ava Test - 2026-12-06.pdf","files":["file:\/\/\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/Case%20Binder%20-%20Ava%20Test%20-%202026-12-06.pdf"]}
+12-06 23:38:14.510  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-06 23:38:14.510  4157  4157 D Capacitor/AppPlugin: No listeners found for event pause
+12-06 23:38:14.510  4157  4157 D Capacitor: App paused
+12-06 23:38:20.510  4157  4157 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 1464285827
+12-06 23:38:20.510  4157  4157 D Capacitor: Sending plugin error: {"save":false,"callbackId":"38373076","pluginId":"Share","methodName":"share","success":false,"error":{"message":"Share canceled"}}
+12-06 23:38:20.511  4157  4157 D Capacitor/AppPlugin: Firing change: true
+12-06 23:38:20.511  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-06 23:38:20.511  4157  4157 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-06 23:38:20.511  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-06 23:38:20.511  4157  4157 D Capacitor/AppPlugin: No listeners found for event resume
+12-06 23:38:20.514  4157  4157 V Capacitor/NativeBiometric: Notifying listeners for event biometryChange
+12-06 23:38:20.514  4157  4157 D Capacitor/NativeBiometric: No listeners found for event biometryChange
+12-06 23:38:20.514  4157  4157 D Capacitor: App resumed
+12-06 23:38:20.515  4157  4157 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-06 23:38:20.545  4157  4157 D InsetsController: hide(ime(), fromIme=false)
+12-06 23:38:20.545  4157  4157 I ImeTracker: com.coastlinecode.kidarmor:51e7fa10: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 23:38:26.506  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:26.507  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373077, pluginId: LocalNotifications, methodName: requestPermissions
+12-06 23:38:26.507  4157  4157 V Capacitor: callback: 38373077, pluginId: LocalNotifications, methodName: requestPermissions, methodData: {}
+12-06 23:38:26.544  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-06 23:38:26.544  4157  4157 D Capacitor/AppPlugin: No listeners found for event pause
+12-06 23:38:26.544  4157  4157 D Capacitor: App paused
+12-06 23:38:26.574  4157  4162 I necode.kidarmor: Background concurrent mark compact GC freed 4340KB AllocSpace bytes, 7(116KB) LOS objects, 49% free, 4892KB/9784KB, paused 367us,11.888ms total 66.601ms
+12-06 23:38:30.516  4157  4157 I KA_LIFE : page check: url=https://localhost/ progress=100 size=1080x2209 shown=true attached=true parent=true content=1
+12-06 23:38:30.516  4157  4157 I KA_LIFE : page check result: "ok"
+12-06 23:38:33.048  4157  4157 D Capacitor: Unable to find a Capacitor plugin to handle permission requestCode, trying Cordova plugins 2011824298
+12-06 23:38:33.072  4157  4157 D Capacitor/AppPlugin: Firing change: true
+12-06 23:38:33.072  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-06 23:38:33.073  4157  4157 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-06 23:38:33.073  4157  4157 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-06 23:38:33.073  4157  4157 D Capacitor/AppPlugin: No listeners found for event resume
+12-06 23:38:33.092  4157  4157 V Capacitor/NativeBiometric: Notifying listeners for event biometryChange
+12-06 23:38:33.092  4157  4157 D Capacitor/NativeBiometric: No listeners found for event biometryChange
+12-06 23:38:33.092  4157  4157 D Capacitor: App resumed
+12-06 23:38:33.094  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"display":"granted"}
+12-06 23:38:33.094  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:33.099  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373078, pluginId: LocalNotifications, methodName: checkPermissions
+12-06 23:38:33.099  4157  4157 V Capacitor: callback: 38373078, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-06 23:38:33.099  4157  4157 D InsetsController: hide(ime(), fromIme=false)
+12-06 23:38:33.099  4157  4157 I ImeTracker: com.coastlinecode.kidarmor:8ab1e474: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 23:38:33.122  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"display":"granted"}
+12-06 23:38:33.122  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:33.123  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373079, pluginId: LocalNotifications, methodName: getPending
+12-06 23:38:33.123  4157  4157 V Capacitor: callback: 38373079, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:38:33.134  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"notifications":[]}
+12-06 23:38:37.451  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:37.452  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373080, pluginId: LocalNotifications, methodName: checkPermissions
+12-06 23:38:37.452  4157  4157 V Capacitor: callback: 38373080, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-06 23:38:37.453  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"display":"granted"}
+12-06 23:38:37.453  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:37.453  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373081, pluginId: LocalNotifications, methodName: getPending
+12-06 23:38:37.453  4157  4157 V Capacitor: callback: 38373081, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:38:37.455  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"notifications":[]}
+12-06 23:38:37.456  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:37.456  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373082, pluginId: LocalNotifications, methodName: schedule
+12-06 23:38:37.456  4157  4157 V Capacitor: callback: 38373082, pluginId: LocalNotifications, methodName: schedule, methodData: {"notifications":[{"id":1000,"title":"IEP meeting in 1 day","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"2026-12-08T10:00:00.000Z","allowWhileIdle":true},"isExactNotification":false},{"id":1001,"title":"IEP meeting in 1 hour","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"2026-12-09T09:00:00.000Z","allowWhileIdle":true},"isExactNotification":false}]}
+12-06 23:38:37.479  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"notifications":[{"id":1000},{"id":1001}]}
+12-06 23:38:43.093  4157  4157 I KA_LIFE : page check: url=https://localhost/ progress=100 size=1080x2209 shown=true attached=true parent=true content=1
+12-06 23:38:43.096  4157  4157 I KA_LIFE : page check result: "ok"
+12-06 23:38:45.117  4157  4157 W Capacitor/Console: File: https://localhost/vendor/capacitor.js - Line 2 - Msg: Capacitor plugin "LocalNotifications" already registered. Cannot register plugins twice.
+12-06 23:38:45.118  4157  4157 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-06 23:38:45.118  4157  4157 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 38373083, pluginId: LocalNotifications, methodName: getPending
+12-06 23:38:45.118  4157  4157 V Capacitor: callback: 38373083, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:38:45.133  4157  4157 I Capacitor/Console: File:  - Line 333 - Msg: {"notifications":[{"id":1000,"title":"IEP meeting in 1 day","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"Tue Dec 08 10:00:00 UTC 2026","count":1,"repeats":false},"isExactNotification":false,"isExactMandatory":false},{"id":1001,"title":"IEP meeting in 1 hour","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"Wed Dec 09 09:00:00 UTC 2026","count":1,"repeats":false},"isExactNotification":false,"isExactMandatory":false}]}

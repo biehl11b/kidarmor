@@ -1,0 +1,53 @@
+Android API 36: 48 passed, 0 failed
+ok   app opens and connects
+ok   web view version  → Chrome/133.0.6943.137
+ok   phone features load (native mode)
+ok   child added
+ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   recording notice letter opens from the meeting  → recnotice|true|true
+ok   microphone permission prompt appears  → While using the app
+ok   recording timer runs  → 00:17
+ok   recording saved on the phone  → {"type":"audio/webm","size":10437,"secs":18,"id":"f1796600208068us1xg"}
+ok   spoken test recording ready
+ok   transcript writer available on this Android  → {"google":true,"supported":true,"api":36,"service":true,"onDevice":true}
+ok   meeting saved from the recording  → "1796600225762"
+ok   Write the transcript button shows for it
+ok   transcript written from the recording (speech service)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agree to provide speech therapy two times a week the teacher will send a progress report every 
+ok   transcript written from the recording (on this phone only)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+ok   meeting notes made from it  → {"overview":"Meeting on Dec 6, 2026 at 11:36 PM, about 1 minute. Talked about speech therapy. Everyone was told it was being recorded.","problems":[],"agreed":[{"text":"The school agreed to provide speech therapy two times a week.","t":"00:00"},{"text":"The teacher will send a progress report every 
+ok   Android file picker opens and shows the photo  → com.coastlinecode.kidarmor
+ok   photo saved with the case  → {"name":"Report card","type":"image/png","size":7965,"pickedSize":7965,"readBytes":7965,"err":""}
+ok   plan page: accommodations read on this phone  → {"secs":3,"rows":["Extended time (1.5x) on tests and quizzes","Preferential seating near the teacher","Short breaks during long assignments","Copy of class notes provided","Tests read aloud on request","Each test","Use of a calculator for math"]}
+ok   staff page: contacts read on this phone  → {"secs":1,"rows":["x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org","x Marcus Hill/Assistant Principal/mhill@coastalschools.org","x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org","x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org","x Renee Ortiz/Special Ed
+ok   schedule reader works on this phone  → {"secs":3,"rows":["Homeroom/Mrs. Ladner","Reading/Mrs. Ladner","Math/Mr. Cuevas","Writing/Mrs. Ladner","Science/Ms. Taylor","Social Studies/Ms. Taylor","Art Music/Mrs. Fields","PE/Coach Peterson"]}
+ok   schedule photo is read on the phone  → 3 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Mrs. Fields; PE/Coach Peterson  | Your schedule picture. Tap to open it.
+
+Found 8 classes. Check the list, fix anything that's off, then tap "Save schedule".
+ok   reading the schedule takes under 2 minutes  → 3 s
+ok   classes show up in the forms
+ok   QR code library loads  → ok
+ok   PDF preview library loads  → pdf viewer loaded
+ok   PDF binder is made and shows  → no viewer
+ok   PDF file written for sharing  → -rw------- 1 u0_a216 u0_a216_cache 10657 2026-12-06 23:38 Case Binder - Ava Test - 2026-12-06.pdf
+ok   Android share sheet opens  → com.android.intentresolver
+ok   notification permission prompt appears
+ok   notifications allowed  → granted
+ok   app stays on screen while scheduling reminders  → com.coastlinecode.kidarmor :: KidArmor | KidArmor home | Only on this phone | Ava's case file | Everything that's happened with the school, newest first. | Log something new | Record a meeting | Schedule a meeting | Save an email | Write or say a note | Get updates from teachers | TAP A CATEGORY TO 
+ok   meeting reminders scheduled with Android  → pending: 2
+ok   a reminder notification shows on the phone
+ok   app reopens after being closed
+ok   records still there after reopening  → {"entries":2,"docs":1,"name":"Ava Test"} → {"entries":2,"docs":1,"name":"Ava Test"}
+ok   recording still plays-ready after reopening  → 10437 bytes
+ok   back button returns to Home from another screen  → add → home
+ok   back button closes an open file
+ok   back button on Home puts the app away without crashing  → pid 7889, on screen: com.google.android.apps.nexuslauncher
+ok   no app crashes
+ok   no script errors in the app
