@@ -1,4 +1,4 @@
-name: App Store submit 1.0.1
+name: App Store submit 1.0.2
 on:
   workflow_dispatch:
   push:
@@ -8,7 +8,7 @@ jobs:
   submit:
     runs-on: ubuntu-latest
     steps:
-      - name: Attach build and submit 1.0.1 for review
+      - name: Attach build and submit 1.0.2 for review
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
@@ -23,10 +23,10 @@ jobs:
           key="-----BEGIN PRIVATE KEY-----\n"+"\n".join(body[i:i+64] for i in range(0,len(body),64))+"\n-----END PRIVATE KEY-----\n"
           tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":int(time.time()),"exp":int(time.time())+600,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"]})
           h={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
-          API="https://api.appstoreconnect.apple.com/v1"; APP="6840180711"; BUILD="204"
-          WHATS_NEW={"en":"Small improvements and clearer wording. Spanish is now listed for iPhone.","es":"Pequeñas mejoras y textos más claros. Ahora el español aparece en la lista para iPhone."}
+          API="https://api.appstoreconnect.apple.com/v1"; APP="6840180711"; BUILD="205"
+          WHATS_NEW={"en":"KidArmor is now easier to find. Search KidArmor or Kid Armor in the App Store.","es":"Ahora es más fácil encontrar KidArmor. Busca KidArmor o Kid Armor en el App Store."}
           vs=requests.get(f"{API}/apps/{APP}/appStoreVersions",headers=h,params={"filter[platform]":"IOS","fields[appStoreVersions]":"versionString,appStoreState,releaseType"}).json()["data"]
-          v=[x for x in vs if x["attributes"]["versionString"]=="1.0.1"][0]; vid=v["id"]; print("VERSION",v["attributes"])
+          v=[x for x in vs if x["attributes"]["versionString"]=="1.0.2"][0]; vid=v["id"]; print("VERSION",v["attributes"])
           assert v["attributes"]["appStoreState"]=="PREPARE_FOR_SUBMISSION", "not editable"
           if v["attributes"].get("releaseType")!="MANUAL":
               r=requests.patch(f"{API}/appStoreVersions/{vid}",headers=h,json={"data":{"type":"appStoreVersions","id":vid,"attributes":{"releaseType":"MANUAL"}}}); print("RELEASE TYPE",r.status_code)
