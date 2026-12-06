@@ -1,0 +1,20 @@
+info phone  → Android API 36, x86_64, screen 1080x2400, WebView 133.0.6943.137
+info first frame on screen (Android's launch time)  → 4730 ms
+info app in front  → topResumedActivity=ActivityRecord{145398864 u0 com.coastlinecode.kidarmor/.MainActivity t8}
+ok   Welcome screen shows (agree box on screen)  → after 14.9 s from tapping the icon (test phones are slower than real ones)
+ok   loads in a reasonable time  → 14.9 s
+info screen start-ups during first open  → web viewer ready before the first screen / onCreate restored=false / page check: url=https://localhost/ progress=100 size=1080x2209 shown=true attached=true parent=true content= / page check result: "ok"
+/home/runner/work/kidarmor/kidarmor/tests/android/store-check.py:147: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  go = next((nd for nd in nodes(root) if nd.get("resource-id") == "agGo"), None) or find(root, r"^Continue")
+ok   checking the box turns on Continue  → enabled
+ok   Continue opens the app  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1 | Add your child and school, and set a 
+ok   'Show me how it works' starts the tour  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   the tour's Next button works  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   skipping the tour goes to setup  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1
+ok   app still running  → pid 3169
+ok   first open after a fresh install, 3 more times  → 7.2s, 7.6s, 6.7s
+ok   opens every time (5 more cold starts)  → 11.3s, 4.3s, 3.5s, 3.8s, 3.4s
+info cold start, slowest / typical  → 11.3 s / 3.8 s
+ok   no crashes
+ok   no script errors
+Store version on Android API 36 (1080x2400): 12 passed, 0 failed

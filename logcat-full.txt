@@ -1,0 +1,1240 @@
+--------- beginning of system
+12-06 23:35:40.397   621  1879 W ActivityTaskManager: callingPackage for (uid=2000, pid=6577) has no WPC
+--------- beginning of main
+12-06 23:35:40.399   621  1879 I system_server: AssetManager2(0x7f1147039d98) locale list changing from [] to [en-US]
+12-06 23:35:40.399   621  1879 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10219, packageName = null, attributionTag = null, token = android.os.Binder@b0b0942, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-06 23:35:40.399   621  1879 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-06 23:35:40.399   621  1879 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-06 23:35:40.400   621  1879 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-06 23:35:40.400   621  1879 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-06 23:35:40.402   530   553 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-06 23:35:40.402   621  1879 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-06 23:35:40.409  1033  1161 I ndroid.systemui: AssetManager2(0x7f1147066938) locale list changing from [] to [en-US]
+12-06 23:35:40.409   621  1832 D CompatChangeReporter: Compat change id reported: 377864165; UID 10219; state: ENABLED
+12-06 23:35:40.416  1033  1163 W HWUI    : Image decoding logging dropped!
+12-06 23:35:40.417   599  3925 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:40.417  1033  1163 W HWUI    : Image decoding logging dropped!
+12-06 23:35:40.419  1033  1103 V WindowManagerShell: Transition requested (#26): android.os.BinderProxy@70b2cd2 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 effectiveUid=10219 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity } baseActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} topActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} origActivity=null realActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} numActivities=1 lastActiveTime=221085 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3d641a3} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{14bcca0 com.coastlinecode.kidarmor.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 692 - 804, 1772) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 26 }
+12-06 23:35:40.419  1033  1103 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+12-06 23:35:40.419   621  1879 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 xflg=0x4 cmp=com.coastlinecode.kidarmor/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-06 23:35:40.421   621   689 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10219, packageName = null, attributionTag = null, token = android.os.Binder@b0b0942, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-06 23:35:40.427  1322  1322 W SplitSelectStateCtor: Missing session instanceIds
+12-06 23:35:40.428   453   485 I netd    : tetherGetStats() -> {[]} <0.48ms>
+12-06 23:35:40.429  1322  1322 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-06 23:35:40.433  1033  1163 D SplashScreenView: Build android.window.SplashScreenView{e3842a V.E...... ......ID 0,0-0,0}
+12-06 23:35:40.433  1033  1163 D SplashScreenView: Icon: view: android.widget.ImageView{5a0421b V.ED..... ......I. 0,0-0,0 #1020542 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@5428fb8 size: 420
+12-06 23:35:40.433  1033  1163 D SplashScreenView: Branding: view: android.view.View{5717191 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 23:35:40.434   621  1879 I AppsFilter: interaction: PackageSetting{76cc497 com.android.microdroid.empty_payload/10205} -> PackageSetting{dc7e967 com.coastlinecode.kidarmor/10219} BLOCKED
+12-06 23:35:40.436   530   530 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-06 23:35:40.437  1033  1103 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=527
+12-06 23:35:40.440   621   793 I system_server: AssetManager2(0x7f1147034c58) locale list changing from [] to [en-US]
+12-06 23:35:40.448   621   793 I system_server: AssetManager2(0x7f11470549b8) locale list changing from [] to [en-US]
+12-06 23:35:40.453   621   976 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-06 23:35:40.453   621   976 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10219 package com.coastlinecode.kidarmor isStopped false
+12-06 23:35:40.458   456   456 D Zygote  : Forked child process 6581
+12-06 23:35:40.459   621   696 I ActivityManager: Start proc 6581:com.coastlinecode.kidarmor/u0a219 for next-top-activity {com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}
+12-06 23:35:40.459   621   696 I ActivityManager: ProcessObserver broadcast disabled
+12-06 23:35:40.469   621   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:40.470  6581  6581 I necode.kidarmor: Using CollectorTypeCMC GC.
+12-06 23:35:40.471  6581  6581 W necode.kidarmor: Unexpected CPU variant for x86: x86_64.
+12-06 23:35:40.471  6581  6581 W necode.kidarmor: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 23:35:40.472  6581  6581 E necode.kidarmor: Not starting debugger since process cannot load the jdwp agent.
+12-06 23:35:40.554   621   941 D WifiClientModeImpl[41936:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-06 23:35:40.555   621   941 D WifiDataStall: tx tput in kbps: 37000
+12-06 23:35:40.555   621   941 D WifiDataStall: rx tput in kbps: 37000
+12-06 23:35:40.555   621   941 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:40.555   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:40.555   621   941 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1224219782 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-06 23:35:40.555   621   941 D WifiScoreCard: txRate: 2 txSpeed: 6
+12-06 23:35:40.555   621   941 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 397663538 RSSI -50 txSpeed -1
+12-06 23:35:40.555   621   941 D WifiClientModeImpl[41936:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=1.3, 0.0, 0.0 rx=1.1 bcn=0 [on:0 tx:0 rx:0 period:3044] from screen [on:0 period:1303810827] score=60
+12-06 23:35:40.556   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:40.560  6519  6519 I AidlLazyServiceRegistrar: Process has 0 (of 2 available) client(s) in use after notification android.system.virtualizationmaintenance has clients: 0
+12-06 23:35:40.560  6519  6519 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+--------- beginning of kernel
+12-06 23:35:40.714     0     0 I servicemanager: Notifying android.system.virtualizationmaintenance they don't (previously: do) have clients when we now have no record of a client
+12-06 23:35:40.733     0     0 I servicemanager: Caller(pid=6519,uid=1000,sid=u:r:virtualizationservice:s0) Unregistering android.system.virtualizationmaintenance
+12-06 23:35:40.747     0     0 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 23:35:40.582  6581  6581 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 23:35:40.674  1033  1103 W Looper  : Slow delivery took 36ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$$ExternalSyntheticLambda3@21a7658 m=0
+12-06 23:35:40.798     0     0 I servicemanager: Caller(pid=6519,uid=1000,sid=u:r:virtualizationservice:s0) Unregistering android.system.virtualizationservice
+12-06 23:35:40.844     0     0 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 23:35:40.733  6519  6519 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-06 23:35:40.909     0     0 I init    : Service 'virtualizationservice' (pid 6519) exited with status 0 oneshot service took 4.642000 seconds in background
+12-06 23:35:40.916     0     0 I init    : Sending signal 9 to service 'virtualizationservice' (pid 6519) process group...
+12-06 23:35:40.753  1033  1507 V WindowManagerShell: onTransitionReady(transaction=2667174692208)
+12-06 23:35:40.930     0     0 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_6519
+12-06 23:35:40.785   621   686 V WindowManager: Sent Transition (#26) createdAt=12-06 23:35:40.400 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 effectiveUid=10219 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity } baseActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} topActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} origActivity=null realActivity=ComponentInfo{com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity} numActivities=1 lastActiveTime=221085 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f027bae Task{41ec495 #16 type=standard A=10219:com.coastlinecode.kidarmor}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c51dd4f com.coastlinecode.kidarmor.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 692 - 804, 1772) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 26 }
+12-06 23:35:40.786   621   686 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-06 23:35:40.786   621   686 V WindowManager:     info={id=26 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-06 23:35:40.786   621   686 V WindowManager:         {WCT{RemoteToken{f027bae Task{41ec495 #16 type=standard A=10219:com.coastlinecode.kidarmor}}} m=OPEN f=NONE leash=Surface(name=Task=16)/@0x64a47d6 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-06 23:35:40.786   621   686 V WindowManager:         {WCT{RemoteToken{612cef8 Task{8dc7d1a #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x7c0f699 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-06 23:35:40.786   621   686 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{5d3826e showWhenLocked=false})/@0x5748fc7 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+12-06 23:35:40.786   621   686 V WindowManager:     ]}
+12-06 23:35:40.787  6580  6580 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:35:40.796  6580  6580 I AndroidRuntime: Using default boot image
+12-06 23:35:40.797  6580  6580 I AndroidRuntime: Leaving lock profiling enabled
+12-06 23:35:40.802  6581  6581 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 23:35:40.802  6581  6581 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 23:35:40.804  6581  6581 W necode.kidarmor: Failed to find entry 'classes.dex': Entry not found
+12-06 23:35:40.804  6580  6580 I app_process: Core platform API reporting enabled, enforcing=false
+12-06 23:35:40.805  6580  6580 I app_process: Using CollectorTypeCMC GC.
+12-06 23:35:40.808  6581  6581 W necode.kidarmor: Failed to find entry 'classes.dex': Entry not found
+12-06 23:35:40.809  6581  6581 W necode.kidarmor: Failed to find entry 'classes.dex': Entry not found
+12-06 23:35:40.814  6581  6581 D nativeloader: Configuring clns-9 for other apk /data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/base.apk:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.en.apk:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.x86_64.apk:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/lib/x86_64:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/base.apk!/lib/x86_64:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.en.apk!/lib/x86_64:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastl
+12-06 23:35:40.816  6581  6581 I necode.kidarmor: AssetManager2(0x7f1147020d98) locale list changing from [] to [en-US]
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment: Currently set values for:
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment: com.coastlinecode.kidarmor is not listed in per-application setting
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment: com.coastlinecode.kidarmor is not listed in ANGLE allowlist or settings, returning default
+12-06 23:35:40.826  6581  6581 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 23:35:40.829   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:40.831   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:40.832  1033  1103 W Looper  : Drained
+12-06 23:35:40.847  6581  6581 I necode.kidarmor: AssetManager2(0x7f1147021d38) locale list changing from [] to [en-US]
+12-06 23:35:40.849  6581  6581 I WebViewFactory: Loading com.google.android.webview version 133.0.6943.137 (code 694313738)
+12-06 23:35:40.851  6581  6581 I necode.kidarmor: AssetManager2(0x7f114701b618) locale list changing from [] to [en-US]
+12-06 23:35:40.852  6581  6581 I necode.kidarmor: AssetManager2(0x7f11470261f8) locale list changing from [] to [en-US]
+12-06 23:35:40.854  6581  6581 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=2fba7704 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk,/data/app/~~4JHXjsdsWnjyy-dZArtH_Q==/com.google.android.trichromelibrary_694313738-3oYJxF3QWejdpe-dxzihbg==/TrichromeLibrary.apk] mDisplayId=0 mOverrideConfig=v36 mCompatInfo={420dpi always-compat} mLoaders=[]}
+12-06 23:35:40.859  6581  6581 W necode.kidarmor: Failed to find entry 'classes.dex': Entry not found
+12-06 23:35:40.860  6581  6581 D nativeloader: Configuring clns-10 for other apk /data/app/~~4JHXjsdsWnjyy-dZArtH_Q==/com.google.android.trichromelibrary_694313738-3oYJxF3QWejdpe-dxzihbg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/lib/x86_64:/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~4JHXjsdsWnjyy-dZArtH_Q==/com.google.android.trichromelibrary_694313738-3oYJxF3QWejdpe-dxzihbg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-06 23:35:40.860  6581  6581 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 23:35:40.866  6581  6581 D nativeloader: Configuring clns-11 for other apk /data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/lib/x86_64:/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~4JHXjsdsWnjyy-dZArtH_Q==/com.google.android.trichromelibrary_694313738-3oYJxF3QWejdpe-dxzihbg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-06 23:35:40.879  1033  1103 W Looper  : Slow dispatch took 92ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.common.ShellExecutor$$ExternalSyntheticLambda1@4097c32 m=0
+12-06 23:35:40.879  1033  1103 V WindowManagerShell: onTransitionReady (#26) android.os.BinderProxy@70b2cd2: {id=26 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-06 23:35:40.879  1033  1103 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=16)/@0xfd4bda sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-06 23:35:40.879  1033  1103 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xd91e80b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-06 23:35:40.879  1033  1103 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{5d3826e showWhenLocked=false})/@0xf5556e8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+12-06 23:35:40.879  1033  1103 V WindowManagerShell:     ]}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell: Playing animation for (#26) android.os.BinderProxy@70b2cd2@0
+12-06 23:35:40.880  1033  1103 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-06 23:35:40.880  1033  1103 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=26 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=16)/@0xfd4bda sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xd91e80b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{5d3826e showWhenLocked=false})/@0xf5556e8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@ebf20f5 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5e9de8a, appThread = android.app.IApplicationThread$Stub$Proxy@f1dfcfb, debugName = overlayBackTransition }}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7fb6118, appThread = android.app.IApplicationThread$Stub$Proxy@e2dd771, debugName = LauncherToDream }}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@38f5956, appThread = android.app.IApplicationThread$Stub$Proxy@fc56dd7, debugName = QuickstepLaunchHome }}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell:  Delegate animation for (#26) to null
+12-06 23:35:40.880  1033  1103 V WindowManagerShell: start default transition animation, info = {id=26 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=16)/@0xfd4bda sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xd91e80b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{5d3826e showWhenLocked=false})/@0xf5556e8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+12-06 23:35:40.880  1033  1103 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c8d4d83 animAttr=0x13 type=OPEN isEntrance=false
+12-06 23:35:40.880  1033  1103 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c1a1b00 animAttr=0x12 type=OPEN isEntrance=true
+12-06 23:35:40.881  1033  1103 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@98be125
+12-06 23:35:40.881  1033  1103 W Looper  : Slow delivery took 126ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@d57af39 m=0
+12-06 23:35:40.886   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:40.887   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:40.887   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10161} in 1ms
+12-06 23:35:40.887   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:40.887   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:40.887   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={20161} in 0ms
+12-06 23:35:40.932  1033  1103 W Looper  : Drained
+12-06 23:35:40.934  1033  1135 W Looper  : Slow delivery took 47ms wmshell.anim app=com.android.systemui main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@8ccee10 m=0
+12-06 23:35:40.934  1033  1103 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#26) android.os.BinderProxy@70b2cd2@0
+12-06 23:35:40.939  6580  6580 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-06 23:35:40.951  6581  6581 I cr_WVCFactoryProvider: version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=true multiprocess=true packageId=2
+12-06 23:35:40.953  6581  6581 I necode.kidarmor: AssetManager2(0x7f11470248f8) locale list changing from [] to [en-US]
+12-06 23:35:40.956  6580  6580 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:40.956  6580  6580 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 23:35:40.957  6580  6580 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 23:35:40.957  6580  6580 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:40.958  6580  6580 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:40.960  6581  6581 D nativeloader: Load /data/app/~~4JHXjsdsWnjyy-dZArtH_Q==/com.google.android.trichromelibrary_694313738-3oYJxF3QWejdpe-dxzihbg==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-11 (caller=/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk): ok
+12-06 23:35:40.962  6580  6580 W app_process: Unexpected CPU variant for x86: x86_64.
+12-06 23:35:40.962  6580  6580 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 23:35:40.964  6580  6580 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-06 23:35:40.964  6580  6580 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-06 23:35:40.970  6581  6581 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-11 (caller=/data/app/~~rY2kRPu1jOO2EbHdkqNWKA==/com.google.android.webview-UjHZr-HHV70lVDhUE7xS9A==/WebViewGoogle.apk): ok
+12-06 23:35:40.982  6581  6607 I chromium: [1206/233540.981862:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-06 23:35:40.982  6581  6607 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new"
+12-06 23:35:40.982  6581  6607 I chromium: [1206/233540.982231:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-06 23:35:40.982  6581  6607 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed"
+12-06 23:35:40.982  6581  6607 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-06 23:35:40.983   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:40.998  6580  6580 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 23:35:40.998   621   686 V WindowManager: Finish Transition (#26): created at 12-06 23:35:40.400 collect-started=0.023ms request-sent=15.11ms started=26.212ms ready=337.813ms sent=350.684ms commit=135.341ms finished=598.028ms
+12-06 23:35:40.999  1033  1103 V WindowManagerShell: Track 0 became idle
+12-06 23:35:40.999  1033  1103 V WindowManagerShell: All active transition animations finished
+12-06 23:35:41.000  1322  1322 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-06 23:35:41.002   621  1879 D ActivityManager: sync unfroze 3214 com.google.android.webview:webview_service for 6
+12-06 23:35:41.003   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.004   621  1879 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.005  1033  1103 W Looper  : Slow dispatch took 65ms wmshell.main app=com.android.systemui main=false group=TOP_APP h=android.os.Handler c=com.android.wm.shell.transition.DefaultSurfaceAnimator$$ExternalSyntheticLambda0@985e72c m=0
+12-06 23:35:41.005  6580  6580 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:35:41.008  6581  6581 I cr_LibraryLoader: Successfully loaded native library
+12-06 23:35:41.010  6580  6580 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-06 23:35:41.011  6581  6581 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-06 23:35:41.011  6580  6580 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-06 23:35:41.012  6580  6580 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-06 23:35:41.012  6580  6580 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-06 23:35:41.012  6580  6580 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-06 23:35:41.014  6580  6580 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-06 23:35:41.014  6580  6580 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-06 23:35:41.014  6580  6580 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.app.admin.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.database.sqlite is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.companion is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.service.controls.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.text.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.intentresolver is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.server.dreams is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.hardware.input is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.sdk is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.input.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.tracing is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.app.job is mapped to system
+12-06 23:35:41.015  6580  6580 I AconfigPackage: android.content.res is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.net.platform.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.server.app is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.speech.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.stats is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.car.feature is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.adpf is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.location.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.app.assist.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.net is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.internal.jank is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.providers.settings is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.multiuser is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.media.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.shell.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.hardware.radio is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: suspend_service.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.media.midi is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.service.notification is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.app.jank is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.app.wearable is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.media.audio is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.service.chooser is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.compat is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.server.alarm is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: com.android.apex.flags is mapped to system
+12-06 23:35:41.016  6580  6580 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.app.usage is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.utils is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.chre.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.content.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.media.codec is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.internal.os is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.app is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.security.keystore2 is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.hardware.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.policy is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.egg.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.security is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.service.autofill is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.view.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.systemui is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.widget.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.nfc is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.permission.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.service.voice.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.content.pm is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.os is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.service.dreams is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-06 23:35:41.017  6580  6580 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.provider is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.job is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.webkit is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.credentials.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.notification is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.appwidget.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.window.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.adaptiveauth is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.media.tv.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.os.vibrator is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.usage is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.server is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.wm.shell is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.view.inputmethod is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.backup is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.view.accessibility is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: android.media.audio is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.server.am is mapped to system
+12-06 23:35:41.018  6580  6580 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-06 23:35:41.019  6580  6580 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-06 23:35:41.019  6580  6580 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-06 23:35:41.019  6580  6580 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-06 23:35:41.019  6580  6580 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-06 23:35:41.020  6580  6580 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-06 23:35:41.020  6580  6580 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-06 23:35:41.020  6580  6580 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-06 23:35:41.020  6580  6580 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-06 23:35:41.020  6580  6580 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-06 23:35:41.021  6580  6580 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-06 23:35:41.021  6580  6580 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-06 23:35:41.021  6580  6580 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-06 23:35:41.021  6580  6580 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-06 23:35:41.021  6580  6580 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-06 23:35:41.022  6580  6580 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-06 23:35:41.022  6580  6580 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-06 23:35:41.022  6580  6580 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-06 23:35:41.023  6581  6581 I cr_CombinedPProvider: #registerProvider() provider:WV.C8@9a6aceb isPolicyCacheEnabled:false policyProvidersSize:0
+12-06 23:35:41.023  1322  1322 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-06 23:35:41.023  6580  6580 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-06 23:35:41.023  6580  6580 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-06 23:35:41.023  6580  6580 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-06 23:35:41.023  6580  6580 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-06 23:35:41.024  6580  6580 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-06 23:35:41.024  6580  6580 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-06 23:35:41.024  6580  6580 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-06 23:35:41.025  6580  6580 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-06 23:35:41.025  6580  6580 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-06 23:35:41.025  6580  6580 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-06 23:35:41.028  6581  6581 I cr_PolicyProvider: #setManagerAndSource() 0
+12-06 23:35:41.028  6580  6580 D UiAutomationConnection: Created on user UserHandle{0}
+12-06 23:35:41.029  6580  6580 I UiAutomation: Initialized for user 0 on display 0
+12-06 23:35:41.029  6580  6580 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-06 23:35:41.033   621  1832 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-06 23:35:41.033   621  1832 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-06 23:35:41.033   621  1832 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:41.035  1921  2565 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:41.035   621  1832 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:41.056   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.057   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.057   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.057   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.057   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.057  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:41.058   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.058   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.058   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.058   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.058   621   621 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-06 23:35:41.059  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:41.059  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:41.059  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:41.059  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:41.060  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:41.060  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:41.060  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:41.060  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:41.060  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:41.060  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:41.061  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:41.061  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:41.074  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:41.074  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.074  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.074  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.074  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:41.075   621  1218 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 99009, packageName = null, attributionTag = null, token = android.os.Binder@b0b0942, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-06 23:35:41.081  1121  1121 D Zygote  : Forked child process 6614
+12-06 23:35:41.085  6614  6614 I ocessService0:0: Using CollectorTypeCMC GC.
+12-06 23:35:41.087  6614  6614 W ocessService0:0: Unexpected CPU variant for x86: x86_64.
+12-06 23:35:41.087  6614  6614 W ocessService0:0: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 23:35:41.088  6614  6614 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-06 23:35:41.091  5809  5835 I alhi    : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-06 23:35:41.091  5809  5835 I alhi    : (REDACTED) Nga state changed to %s
+12-06 23:35:41.091  5809  5835 I alhi    : (REDACTED) isTngActive=%s
+12-06 23:35:41.093  6581  6581 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-06 23:35:41.097  6581  6581 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-06 23:35:41.097  6581  6581 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-06 23:35:41.097  6581  6581 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-06 23:35:41.097  6581  6581 I cr_CombinedPProvider: #flushPolicies()
+12-06 23:35:41.100  6580  6613 V UiAutomation: Init UiAutomation@b360080[id=24, displayId=0, flags=0]
+12-06 23:35:41.101   621  1308 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:41.102  1657  2152 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:41.102  1657  2152 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:41.102   621  1308 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:41.106  6614  6614 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 23:35:41.119   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.119   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.119   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.130   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.130   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.131   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.135   621   696 W ActivityManager: Slow operation: 60ms so far, now at startProcess: returned from zygote!
+12-06 23:35:41.135   621   696 W ActivityManager: Slow operation: 60ms so far, now at startProcess: done updating battery stats
+12-06 23:35:41.135   621   696 W ActivityManager: Slow operation: 60ms so far, now at startProcess: building log message
+12-06 23:35:41.135   621   696 I ActivityManager: Start proc 6614:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i9 for  {com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0:0}
+12-06 23:35:41.135   621   696 W ActivityManager: Slow operation: 60ms so far, now at startProcess: starting to update pids map
+12-06 23:35:41.135   621   696 I ActivityManager: ProcessObserver broadcast disabled
+12-06 23:35:41.135   621   696 W ActivityManager: Slow operation: 60ms so far, now at startProcess: done updating pids map
+12-06 23:35:41.139  1921  2565 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:41.143  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:41.143  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:41.143  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:41.143  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:41.143  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:41.143  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:41.144  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:41.144  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:41.144  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:41.144  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:41.159  1034  1290 D AccessibilitySourceService: enabled a11y services count 0
+12-06 23:35:41.159  1034  1290 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-06 23:35:41.160   621  1835 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-06 23:35:41.160  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:41.160  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:41.163  6614  6614 D CompatChangeReporter: Compat change id reported: 242716250; UID 99009; state: ENABLED
+12-06 23:35:41.170  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:41.175  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:41.175  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.175  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.175  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:41.175  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:41.179  6614  6614 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 23:35:41.180  6614  6614 I ocessService0:0: AssetManager2(0x7f11470210b8) locale list changing from [] to [en-US]
+12-06 23:35:41.344     0     0 W servicemanager: Isolated app with UID 99009 requested 'network_management', but the service is not allowed for isolated apps.
+12-06 23:35:41.187  6581  6581 I necode.kidarmor: AssetManager2(0x7f11470290d8) locale list changing from [] to [en-US]
+12-06 23:35:41.193  6581  6581 I necode.kidarmor: AssetManager2(0x7f1147023318) locale list changing from [] to [en-US]
+12-06 23:35:41.361     0     0 W servicemanager: Isolated app with UID 99009 requested 'connectivity', but the service is not allowed for isolated apps.
+12-06 23:35:41.194  6614  6614 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-06 23:35:41.195  6614  6614 I cr_WebViewApkApp: version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-06 23:35:41.198  6581  6623 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-06 23:35:41.199   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.371     0     0 W servicemanager: Isolated app with UID 99009 requested 'content_capture', but the service is not allowed for isolated apps.
+12-06 23:35:41.206  6614  6614 I cr_ChildProcessService: Creating new ChildProcessService pid=6614
+12-06 23:35:41.209  6581  6581 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 23:35:41.209  6581  6581 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 23:35:41.209  6581  6581 I DisplayManager: Implicitly registering for refresh rate
+12-06 23:35:41.211   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.215   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.225   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.228   621  1879 W ProcessStats: Tracking association SourceState{fe5df59 com.coastlinecode.kidarmor/10219 BTop #6555} whose proc state 2 is better than process ProcessState{7729dc8 com.google.android.webview:webview_service/10165 pkg=com.google.android.webview} proc state 14 (187 skipped)
+12-06 23:35:41.229  6581  6581 I KA_LIFE : web viewer ready before the first screen
+12-06 23:35:41.233   621  1308 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-06 23:35:41.236   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.237   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:41.245  6581  6644 I CameraManagerGlobal: Connecting to camera service
+12-06 23:35:41.247   599   683 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 0): Permission hard denied for client attribution [uid 10219, pid 6581, packageName "<unknown>"]
+12-06 23:35:41.251  3214  3366 I cr_VariationsUtils: Throttling seed download job
+12-06 23:35:41.252  3214  3366 I cr_VariationsUtils: Writing new seed to app's data directory
+12-06 23:35:41.255  6581  6581 I necode.kidarmor: AssetManager2(0x7f1147027e18) locale list changing from [] to [en-US]
+12-06 23:35:41.259  6581  6581 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-06 23:35:41.259  6581  6581 I necode.kidarmor: AssetManager2(0x7f1147022cd8) locale list changing from [] to [en-US]
+12-06 23:35:41.263  6581  6581 I KA_LIFE : onCreate restored=false
+12-06 23:35:41.284  6581  6581 D CompatChangeReporter: Compat change id reported: 377864165; UID 10219; state: ENABLED
+12-06 23:35:41.285  6581  6646 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 23:35:41.288  6581  6646 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 23:35:41.300  6581  6646 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 23:35:41.316  6581  6581 D Capacitor: Starting BridgeActivity
+12-06 23:35:41.339  6581  6632 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-06 23:35:41.339  6581  6632 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+12-06 23:35:41.339  6581  6632 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-06 23:35:41.344  6581  6650 W libc    : Access denied finding property "vendor.mesa.log"
+12-06 23:35:41.344  6581  6650 W libc    : Access denied finding property "vendor.mesa.log.file"
+12-06 23:35:41.344  6581  6650 E MESA    : Failed to open rendernode: No such file or directory
+12-06 23:35:41.349  6581  6650 D vulkan  : searching for layers in '/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/lib/x86_64'
+12-06 23:35:41.349  6581  6650 D vulkan  : searching for layers in '/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/base.apk!/lib/x86_64'
+12-06 23:35:41.349  6581  6650 D vulkan  : searching for layers in '/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.en.apk!/lib/x86_64'
+12-06 23:35:41.349  6581  6650 D vulkan  : searching for layers in '/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.x86_64.apk!/lib/x86_64'
+12-06 23:35:41.349  6581  6650 D vulkan  : searching for layers in '/data/app/~~BQkXWq6MZ20Nc6ScfcPx9g==/com.coastlinecode.kidarmor-vE7zJDjC6UcC_Q-wX0OpEQ==/split_config.xxhdpi.apk!/lib/x86_64'
+12-06 23:35:41.352   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.352   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.352   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 1ms
+12-06 23:35:41.352   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={20168} in 1ms
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10160} in 0ms
+12-06 23:35:41.353  6614  6635 I cr_LibraryLoader: Successfully loaded native library
+12-06 23:35:41.353   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.353  6614  6635 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-06 23:35:41.354  6581  6650 W libc    : Access denied finding property "vendor.mesa.vk.trace.per.submit"
+12-06 23:35:41.354  6581  6650 W libc    : Access denied finding property "vendor.mesa.gallium.print.optio"
+12-06 23:35:41.354  6581  6650 W libc    : Access denied finding property "vendor.mesa.vk.trace.frame"
+12-06 23:35:41.356   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.356   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={20160} in 3ms
+12-06 23:35:41.356   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.356   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.357   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10137} in 0ms
+12-06 23:35:41.357   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:41.357   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:41.357   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={20137} in 1ms
+12-06 23:35:41.358  6581  6650 W libc    : Access denied finding property "vendor.mesa.vk.wsi.headless.swa"
+12-06 23:35:41.361  6614  6635 W SystemServiceRegistry: No service published for: uimode
+12-06 23:35:41.529     0     0 W servicemanager: Isolated app with UID 99009 requested 'uimode', but the service is not allowed for isolated apps.
+12-06 23:35:41.365   621  1879 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=15
+12-06 23:35:41.366   621  1879 D BiometricService/PreAuthInfo: Package: com.coastlinecode.kidarmor Sensor ID: 0 Modality: 2 User id: 0 Status: 7
+12-06 23:35:41.366   621  1879 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 2 AuthenticatorStatus: 7
+12-06 23:35:41.366   621  1879 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 15, result: 11
+12-06 23:35:41.367  6614  6635 W chromium: [WARNING:runtime_features.cc(560)] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-06 23:35:41.368   621  1879 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=255
+12-06 23:35:41.368   621  1879 D BiometricService/PreAuthInfo: Package: com.coastlinecode.kidarmor Sensor ID: 0 Modality: 2 User id: 0 Status: 7
+12-06 23:35:41.368   621  1879 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 2 AuthenticatorStatus: 7
+12-06 23:35:41.368   621  1879 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 255, result: 11
+12-06 23:35:41.372  6614  6635 W chromium: [WARNING:runtime_features.cc(585)] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-06 23:35:41.372  6614  6635 W chromium: [WARNING:runtime_features.cc(606)] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-06 23:35:41.373  6581  6650 W chromium: [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+12-06 23:35:41.379  6581  6581 W HWUI    : Unknown dataspace 0
+12-06 23:35:41.384   621   694 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:41.552     0     0 I servicemanager: Caller(pid=6581,uid=10219,sid=u:r:untrusted_app:s0:c219,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-06 23:35:41.556     0     0 I servicemanager: Caller(pid=6581,uid=10219,sid=u:r:untrusted_app:s0:c219,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-06 23:35:41.399  2523  2591 I FontLog : Received query name=Google Sans&weight=700&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:41.562     0     0 I servicemanager: Caller(pid=6581,uid=10219,sid=u:r:untrusted_app:s0:c219,c256,c512,c768) Found mapper/ranchu in device VINTF manifest.
+12-06 23:35:41.407  2523  2591 I FontLog : Query [name=Google Sans&weight=700&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 700, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.417  2523  2591 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 700, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.418  2523  2591 I FontLog : Fetch {Google Sans, wdth 100.0, wght 700, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:41.420  2523  2620 I FontLog : Pulling font file for id = 62, cache size = 46 [CONTEXT service_id=132 ]
+12-06 23:35:41.424   621  1218 D CoreBackPreview: Window{77071d7 u0 com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7fb448, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-06 23:35:41.424   621  1218 D CoreBackPreview: Window{77071d7 u0 com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6fde2e1, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-06 23:35:41.443   530   551 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10219 pid=6581
+12-06 23:35:41.443   530   551 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10219 => denied (180 us)
+12-06 23:35:41.443   530   551 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10219 pid=6581
+12-06 23:35:41.443   530   880 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10219 pid=0
+12-06 23:35:41.443   530   551 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10219 => denied (223 us)
+12-06 23:35:41.443   530   880 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10219 => denied (526 us)
+12-06 23:35:41.443   530   880 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10219 pid=0
+12-06 23:35:41.443   530   880 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10219 => denied (61 us)
+12-06 23:35:41.443   530   551 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10219 pid=6581
+12-06 23:35:41.443   530   551 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10219 => denied (200 us)
+12-06 23:35:41.450  2523  2591 I FontLog : Received query name=Noto Color Emoji Compat&weight=400&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:41.450  2523  2591 I FontLog : Query [name=Noto Color Emoji Compat&weight=400&besteffort=false] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.451  2523  2591 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:41.455   453   485 I netd    : tetherGetStats() -> {[]} <0.64ms>
+12-06 23:35:41.458  2523  2591 I FontLog : Pulling font file for id = 63, cache size = 44 [CONTEXT service_id=132 ]
+12-06 23:35:41.463  2523  2591 I FontLog : Received query name=Google Sans Flex&weight=400&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:41.464  2523  2591 I FontLog : Query [name=Google Sans Flex&weight=400&besteffort=false] resolved to {Google Sans Flex, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.467  2523  2591 I FontLog : Font PFD returned from cache for {Google Sans Flex, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.467  2523  2591 I FontLog : Fetch {Google Sans Flex, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:41.494  2523  2609 I FontLog : Pulling font file for id = 64, cache size = 45 [CONTEXT service_id=132 ]
+12-06 23:35:41.495  2523  2609 I FontLog : Received query name=Google Sans&weight=400&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:41.496  2523  2609 I FontLog : Query [name=Google Sans&weight=400&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.496  2523  2609 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.496  2523  2609 I FontLog : Fetch {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:41.497  2523  2609 I FontLog : Pulling font file for id = 65, cache size = 46 [CONTEXT service_id=132 ]
+12-06 23:35:41.498  2523  2609 I FontLog : Received query name=Google Sans&weight=500&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:41.498  2523  2609 I FontLog : Query [name=Google Sans&weight=500&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.499  2523  2609 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:41.499  2523  2609 I FontLog : Fetch {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:41.510  2523  2609 I FontLog : Pulling font file for id = 66, cache size = 47 [CONTEXT service_id=132 ]
+12-06 23:35:41.524  1033  1161 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-06 23:35:41.572  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.572  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.630  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.630  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.635  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.636  6614  6663 E chromium: [ERROR:tile_manager.cc(937)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:35:41.747   621   705 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-06 23:35:41.792   621  1879 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10219 pid=0
+12-06 23:35:41.792   621  1879 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10219 => denied (143 us)
+12-06 23:35:41.792   621  1879 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10219 pid=0
+12-06 23:35:41.792   621  1879 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10219 => denied (58 us)
+12-06 23:35:41.792   621  1879 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10219 pid=0
+12-06 23:35:41.793   621  1879 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10219 => denied (171 us)
+12-06 23:35:41.796   621   686 I ActivityTaskManager: Displayed com.coastlinecode.kidarmor/.MainActivity for user 0: +1s397ms
+12-06 23:35:41.799   453  6669 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10219 0}
+12-06 23:35:41.800   453  6670 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 23:35:41.800   453  6671 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 23:35:41.800   453  6671 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ff24a756350
+12-06 23:35:41.800   453  6671 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-06 23:35:41.800   453  6670 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ff1ea75d490
+12-06 23:35:41.800   453  6670 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-06 23:35:41.820  1322  1322 D BaseDepthController: setSurface:
+12-06 23:35:41.820  1322  1322 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-06 23:35:41.820  1322  1322 D BaseDepthController: 	mBaseSurface: null
+12-06 23:35:41.820  1322  1322 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-06 23:35:41.820  1322  1322 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-06 23:35:41.820  1322  1322 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-06 23:35:41.820  1322  1322 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-06 23:35:41.820  1322  1322 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-06 23:35:41.820  1322  1322 D StatsLog: LAUNCHER_ONSTOP
+12-06 23:35:41.822  1322  1322 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-06 23:35:41.825   621  1835 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-06 23:35:41.830  6581  6581 D SplashScreenView: Building from parcel drawable: android.graphics.drawable.BitmapDrawable@c80e86
+12-06 23:35:41.831  6581  6581 D SplashScreenView: Build android.window.SplashScreenView{b72a774 V.E...... ......ID 0,0-0,0}
+12-06 23:35:41.831  6581  6581 D SplashScreenView: Icon: view: androidx.appcompat.widget.AppCompatImageView{68ed49d V.ED..... ......I. 0,0-0,0 #1020542 android:id/splashscreen_icon_view} drawable: android.graphics.drawable.BitmapDrawable@c80e86 size: 420
+12-06 23:35:41.831  6581  6581 D SplashScreenView: Branding: view: android.view.View{e068d12 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 23:35:41.846   621   991 D BackgroundInstallControlService: Package event received: 0
+12-06 23:35:42.968   621   694 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:42.968   621   694 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.092  5809  5824 I aetz    : (REDACTED) Assistant special experience changed to %s.
+12-06 23:35:43.421   621  3004 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-06 23:35:43.429  2523  2609 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:35:43.429  2523  2609 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} [CONTEXT service_id=132 ]
+12-06 23:35:43.431  2523  2609 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:35:43.436  2523  2591 I FontLog : Pulling font file for id = 67, cache size = 47 [CONTEXT service_id=132 ]
+12-06 23:35:43.453   453  6673 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10219 0}
+12-06 23:35:43.454   453  6674 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 23:35:43.454   453  6674 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ff24a758450
+12-06 23:35:43.454   453  6674 I resolv  : doQuery: rcode=0, ancount=5, return value=188
+12-06 23:35:43.454   453  6675 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 23:35:43.454   453  6675 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7ff19a763790
+12-06 23:35:43.454   453  6675 I resolv  : doQuery: rcode=0, ancount=5, return value=140
+12-06 23:35:43.461  6581  6581 I cr_A11yState: Enabled accessibility services list updated. []
+12-06 23:35:43.461  6581  6581 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-06 23:35:43.462  6581  6581 I cr_A11yState: Informing listeners of changes.
+12-06 23:35:43.462  6581  6581 I cr_A11yState: New AccessibilityState: State{isScreenReaderEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isSpokenFeedbackServicePresent=false, isTextShowPasswordEnabled=true, isOnlyPasswordManagersEnabled=false}
+12-06 23:35:43.465  2523  2591 I FontLog : Pulling font file for id = 67, cache size = 47 [CONTEXT service_id=132 ]
+12-06 23:35:43.474   621   792 I ImeTracker: com.coastlinecode.kidarmor:1f631758: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-06 23:35:43.480  6581  6592 I HWUI    : Davey! duration=1766ms; Flags=0, FrameTimelineVsyncId=17718, IntendedVsync=222339123629, Vsync=222455790291, InputEventId=0, HandleInputStart=222467992313, AnimationStart=222467992663, PerformTraversalsStart=222468607600, DrawStart=222468625293, FrameDeadline=222505790289, FrameStartTime=222467863292, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=222469660093, SyncStart=222469676323, IssueDrawCommandsStart=222469695149, SwapBuffers=224078926622, FrameCompleted=224106043521, DequeueBufferDuration=2374, QueueBufferDuration=123520, GpuCompleted=224106043521, SwapBuffersCompleted=224091732714, DisplayPresentTime=0, CommandSubmissionCompleted=224078926622, 
+12-06 23:35:43.486  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+12-06 23:35:43.487   621  1218 I ImeTracker: system_server:5d901ec9: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-06 23:35:43.487  1530  1530 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-06 23:35:43.489  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.coastlinecode.kidarmor, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-06 23:35:43.492  1530  1530 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-06 23:35:43.492   621   689 I ImeTracker: system_server:5d901ec9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at asx.p(PG:6)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at axb.b(PG:13)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at jnr.b(PG:2)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at jnr.c(PG:4)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at jnr.f(PG:3)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at jnx.c(PG:3)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at kif.cz(PG:47)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at lhl.run(PG:1025)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at jaf.execute(PG:12)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at nco.v(PG:13)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at lhn.m(PG:96)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at lhn.k(PG:25)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-06 23:35:43.493  1530  1530 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-06 23:35:43.494   621  1218 W PackageConfigPersister: App-specific configuration not found for packageName: com.coastlinecode.kidarmor and userId: 0
+12-06 23:35:43.542  6581  6581 D InsetsController: hide(ime(), fromIme=false)
+12-06 23:35:43.542  6581  6581 I ImeTracker: com.coastlinecode.kidarmor:1f631758: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 23:35:43.582   621   941 D WifiClientModeImpl[41936:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-06 23:35:43.582   621   941 D WifiDataStall: tx tput in kbps: 37000
+12-06 23:35:43.583   621   941 D WifiDataStall: rx tput in kbps: 37000
+12-06 23:35:43.583   621   941 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-06 23:35:43.583   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:43.583   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:43.583   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:43.586   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:43.586   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:43.587   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:43.587   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:43.587   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:43.587   621   941 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1224219782 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-06 23:35:43.587   621   941 D WifiScoreCard: txRate: 8 txSpeed: 6
+12-06 23:35:43.587   621   941 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 397663538 RSSI -50 txSpeed 6
+12-06 23:35:43.587   621   941 D WifiClientModeImpl[41936:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=7.6, 0.0, 0.0 rx=6.9 bcn=0 [on:0 tx:0 rx:0 period:3032] from screen [on:0 period:1303813859] score=60
+12-06 23:35:43.604  6581  6581 D SplashScreenView: remove starting view
+12-06 23:35:43.638  6580  6580 W AccessibilityNodeInfoDumper: Fetch time: 205ms
+12-06 23:35:43.639   621  1308 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:43.643  1921  2565 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:43.644   621  1308 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:43.644   621  1308 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-06 23:35:43.644   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.644   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.644   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.645   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.645   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.646  5809  5834 I alhi    : NGA enabled in interactor.
+12-06 23:35:43.646  5809  5834 I alhi    : (REDACTED) Nga state changed to %s
+12-06 23:35:43.646  5809  5834 I alhi    : (REDACTED) isTngActive=%s
+12-06 23:35:43.647   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.647   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.647   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.647   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.667  1657  3821 I sww     : Initializing all components
+12-06 23:35:43.667  1657  2089 I wxp     : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.668  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 I xlz     : (REDACTED) Setting session to type: %s
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.671  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.672  1657  2089 I xnl     : (REDACTED) setNavBarVisible: %s
+12-06 23:35:43.672  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:43.673  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:43.673  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:43.673  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:43.673  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:43.673  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:43.673  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:43.673  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:43.673  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:43.673  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:43.674  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.678  1657  2152 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:43.678  1657  2152 I vlu     : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-06 23:35:43.678  1657  2152 I vrs     : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-06 23:35:43.679  1657  2152 I xik     : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-06 23:35:43.679  1657  2152 I vhj     : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-06 23:35:43.679  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.679  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.685  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:43.685  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:43.685  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:43.685  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:43.685  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:43.685  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:43.686  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.686  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.686  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:43.697  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:43.697  1657  2152 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:43.698   621   621 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-06 23:35:43.699  6580  6580 D AndroidRuntime: Shutting down VM
+12-06 23:35:43.699  6580  6609 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:43.703  6580  6610 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:43.703  6580  6676 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:43.707  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:43.713  1657  2089 I wqn     : (REDACTED) stopListening(%s, %s)
+12-06 23:35:43.714  1657  2152 I thn     : Initialize
+12-06 23:35:43.719   621  1784 D OomAdjuster: Not killing cached processes
+12-06 23:35:43.741  1657  2089 I egel    : showGestureNav
+12-06 23:35:43.741   599   683 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:43.748  1657  2089 I egej    : (REDACTED) setUiHints(hints = %s)
+12-06 23:35:43.751  1657  2152 I sww     : Successfully initialized all components
+12-06 23:35:43.762  1657  2152 I egej    : setUiHints: finished successfully
+12-06 23:35:43.765  1657  2152 I ypk     : Ignoring as prefetch was recently called
+12-06 23:35:43.786  1657  1765 I hbox:interactor: Waiting for a blocking GC ProfileSaver
+12-06 23:35:43.787  1657  2089 I tuc     : (REDACTED) on opa visibility changed %s
+12-06 23:35:43.788  1657  2089 I tuc     : (REDACTED) on opa visibility changed %s
+12-06 23:35:43.789  1657  2089 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:43.818   453   485 I netd    : tetherGetStats() -> {[]} <0.73ms>
+12-06 23:35:43.917  1657  1765 I hbox:interactor: WaitForGcToComplete blocked ProfileSaver on Background for 130.699ms
+12-06 23:35:44.068   621   694 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.127     0     0 I logd    : start watching /data/system/packages.list ...
+12-06 23:35:45.130     0     0 I logd    : ReadPackageList, total packages: 224
+12-06 23:35:45.116  6683  6683 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:35:45.119  6683  6683 I AndroidRuntime: Using default boot image
+12-06 23:35:45.120  6683  6683 I AndroidRuntime: Leaving lock profiling enabled
+12-06 23:35:45.121  6683  6683 I app_process: Core platform API reporting enabled, enforcing=false
+12-06 23:35:45.122  6683  6683 I app_process: Using CollectorTypeCMC GC.
+12-06 23:35:45.176  6683  6683 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-06 23:35:45.184  6683  6683 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:45.184  6683  6683 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 23:35:45.184  6683  6683 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 23:35:45.185  6683  6683 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:45.186  6683  6683 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-06 23:35:45.187  6683  6683 W app_process: Unexpected CPU variant for x86: x86_64.
+12-06 23:35:45.187  6683  6683 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 23:35:45.188  6683  6683 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-06 23:35:45.189  6683  6683 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-06 23:35:45.204  6683  6683 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 23:35:45.204  6683  6683 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:35:45.206  6683  6683 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-06 23:35:45.207  6683  6683 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.admin.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.database.sqlite is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.companion is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.controls.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.text.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.intentresolver is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.dreams is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.hardware.input is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.sdk is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.input.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.tracing is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.job is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.content.res is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.net.platform.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.server.app is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.speech.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.stats is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.car.feature is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.adpf is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.location.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.assist.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.net is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.internal.jank is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.providers.settings is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.multiuser is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.shell.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.hardware.radio is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: suspend_service.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.media.midi is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.notification is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.jank is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.wearable is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.audio is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.chooser is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.compat is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.alarm is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.apex.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.usage is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.utils is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.chre.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.content.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.media.codec is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.internal.os is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.app is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.security.keystore2 is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.hardware.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.policy is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.egg.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.security is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.autofill is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.view.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.systemui is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.widget.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.nfc is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.permission.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.voice.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.content.pm is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.os is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.service.dreams is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: android.provider is mapped to system
+12-06 23:35:45.208  6683  6683 I AconfigPackage: com.android.server.job is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.webkit is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.credentials.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.notification is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.appwidget.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.window.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.adaptiveauth is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.media.tv.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.os.vibrator is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.usage is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.server is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.wm.shell is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.view.inputmethod is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.backup is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.view.accessibility is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: android.media.audio is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.server.am is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-06 23:35:45.209  6683  6683 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-06 23:35:45.209  6683  6683 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-06 23:35:45.210  6683  6683 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-06 23:35:45.210  6683  6683 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-06 23:35:45.210  6683  6683 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-06 23:35:45.210  6683  6683 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-06 23:35:45.210  6683  6683 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-06 23:35:45.211  6683  6683 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-06 23:35:45.211  6683  6683 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-06 23:35:45.212  6683  6683 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-06 23:35:45.212  6683  6683 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-06 23:35:45.213  6683  6683 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-06 23:35:45.213  6683  6683 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-06 23:35:45.213  6683  6683 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-06 23:35:45.214  6683  6683 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-06 23:35:45.214  6683  6683 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-06 23:35:45.214  6683  6683 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-06 23:35:45.214  6683  6683 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-06 23:35:45.214  6683  6683 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-06 23:35:45.215  6683  6683 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-06 23:35:45.215  6683  6683 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-06 23:35:45.216  6683  6683 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-06 23:35:45.219  6683  6683 D UiAutomationConnection: Created on user UserHandle{0}
+12-06 23:35:45.219  6683  6683 I UiAutomation: Initialized for user 0 on display 0
+12-06 23:35:45.220  6683  6683 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-06 23:35:45.221   621   934 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-06 23:35:45.222   621   934 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-06 23:35:45.223   621   934 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:45.224   621   934 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:45.225  1921  2732 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:45.225   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.225   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.226   621   621 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-06 23:35:45.227  6683  6695 V UiAutomation: Init UiAutomation@3dbbf0e[id=25, displayId=0, flags=0]
+12-06 23:35:45.228   621  1879 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:45.229   621  1879 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:45.229   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.229   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.229   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.230   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.230   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.230   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.232  5809  5832 I alhi    : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-06 23:35:45.232  5809  5832 I alhi    : (REDACTED) Nga state changed to %s
+12-06 23:35:45.232  5809  5832 I alhi    : (REDACTED) isTngActive=%s
+12-06 23:35:45.233  1034  1290 D AccessibilitySourceService: enabled a11y services count 0
+12-06 23:35:45.234  1034  1290 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-06 23:35:45.234   621  1879 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-06 23:35:45.240  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:45.241  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:45.241  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:45.241  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:45.241  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:45.241  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:45.241  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:45.241  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:45.241  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:45.241  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:45.241  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:45.241  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:45.242  1921  3342 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:45.243  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:45.243  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:45.243  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:45.243  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:45.243  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:45.243  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:45.243  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:45.243  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:45.243  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:45.243  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:45.244  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:45.244  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:45.244  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:45.248  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:45.249  1657  2089 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:45.249  1657  2089 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:45.259  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:45.259  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.259  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.259  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.259  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:45.260  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:45.260  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.260  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.260  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:45.260  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:45.283  2523  2523 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.instantapps.START xflg=0x4 pkg=com.google.android.gms }
+12-06 23:35:45.283  2523  2523 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.trustagent.BridgeApi.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalApiService }
+12-06 23:35:45.456   621  1020 W FileUtils: Failed to chmod(AtomicFile[/data/system_de/0/system/game-manager-service.xml]): android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-06 23:35:45.727   621   774 D ActivityManager: freezing 2937 com.google.android.documentsui
+12-06 23:35:45.728   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:45.728   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:45.728   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10103} in 1ms
+12-06 23:35:45.851   621   694 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:45.876   621   774 D ActivityManager: freezing 3822 com.android.chrome
+12-06 23:35:45.877   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:45.877   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:45.877   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10161} in 0ms
+12-06 23:35:45.939   621   774 D ActivityManager: freezing 1644 android.process.media
+12-06 23:35:45.940   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:45.941   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:45.941   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10105} in 1ms
+12-06 23:35:46.255  6683  6683 W AccessibilityNodeInfoDumper: Fetch time: 22ms
+12-06 23:35:46.256   621   754 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-06 23:35:46.256   621   754 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-06 23:35:46.256   621   754 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.257   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258   621   621 W IPCThreadState: Sending oneway calls to frozen process.
+12-06 23:35:46.258  6683  6683 D AndroidRuntime: Shutting down VM
+12-06 23:35:46.258  6683  6692 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:46.258  6683  6693 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:46.258  6683  6696 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-06 23:35:46.259   621   621 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-06 23:35:46.260  1921  2565 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-06 23:35:46.260  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:46.260  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:46.260  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:46.260  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:46.260  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:46.260  1921  2146 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-06 23:35:46.260  1921  2146 I AiAiEcho: EchoTargets: 
+12-06 23:35:46.260  1921  2146 I AiAiEcho: Filtered by AiAi flag check: 
+12-06 23:35:46.260  1921  2146 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-06 23:35:46.260  1921  2146 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-06 23:35:46.261  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 23:35:46.261  1921  2146 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 23:35:46.262  1322  1322 D SsBaseTemplateCard: No text view can be set up
+12-06 23:35:46.262  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:46.262  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:46.262  1322  1322 D SsBaseTemplateCard: Passed-in item info is null
+12-06 23:35:46.262  1322  1322 I SsBaseTemplateCard: Secondary card pane is null
+12-06 23:35:46.262  1033  1033 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 23:35:46.263  5809  5834 I alhi    : NGA enabled in interactor.
+12-06 23:35:46.263  5809  5834 I alhi    : (REDACTED) Nga state changed to %s
+12-06 23:35:46.263  5809  5834 I alhi    : (REDACTED) isTngActive=%s
+12-06 23:35:46.279  1657  2089 I tuc     : (REDACTED) on opa visibility changed %s
+12-06 23:35:46.279  1657  2089 I tuc     : (REDACTED) on opa visibility changed %s
+12-06 23:35:46.280  1657  1717 I sww     : Initializing all components
+12-06 23:35:46.280  1657  2089 I wxp     : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-06 23:35:46.280  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.280  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 I xlz     : (REDACTED) Setting session to type: %s
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.281  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.282  1657  2152 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:46.283  1657  2152 I vlu     : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-06 23:35:46.283  1657  2152 I vrs     : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-06 23:35:46.283  1657  2152 I xik     : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-06 23:35:46.283  1657  2152 I vhj     : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.287  1657  2089 I xnl     : (REDACTED) setNavBarVisible: %s
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.287  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.288  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.288  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.288  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.288  1657  2089 W zdf     : Disposing empty manager. Did you forgot to subscribe observables?
+12-06 23:35:46.288  1657  2089 I tkr     : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-06 23:35:46.290  1657  2089 I thn     : Initialize
+12-06 23:35:46.291  1657  2089 I wqn     : (REDACTED) stopListening(%s, %s)
+12-06 23:35:46.296  1657  2089 I egel    : showGestureNav
+12-06 23:35:46.296  1657  2089 I egej    : (REDACTED) setUiHints(hints = %s)
+12-06 23:35:46.301  1657  2089 I sww     : Successfully initialized all components
+12-06 23:35:46.307  1657  2089 I egej    : setUiHints: finished successfully
+12-06 23:35:46.349  6581  6697 D ProfileInstaller: Installing profile for com.coastlinecode.kidarmor
+12-06 23:35:46.352   621   774 D ActivityManager: freezing 2441 com.google.android.gms.ui
+12-06 23:35:46.353   621   774 D ActivityManager: freezing 2204 com.google.android.cellbroadcastreceiver
+12-06 23:35:46.353   621   774 D ActivityManager: freezing 3191 com.android.traceur
+12-06 23:35:46.353   621   774 D ActivityManager: freezing 3944 com.google.android.accessibility.switchaccess
+12-06 23:35:46.354   621   774 D ActivityManager: freezing 3969 com.google.android.marvin.talkback
+12-06 23:35:46.354   621   774 D ActivityManager: freezing 3960 com.google.android.healthconnect.controller
+12-06 23:35:46.354   621   774 D ActivityManager: freezing 3945 com.google.android.apps.messaging
+12-06 23:35:46.355   621   774 D ActivityManager: freezing 3955 com.google.android.apps.safetyhub
+12-06 23:35:46.387   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.387   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.387   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10202} in 1ms
+12-06 23:35:46.388   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.388   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.388   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10130} in 1ms
+12-06 23:35:46.388   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.389   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.389   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 1ms
+12-06 23:35:46.389   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.391   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.391   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10160} in 2ms
+12-06 23:35:46.391   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.392   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.392   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10209} in 1ms
+12-06 23:35:46.419   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.420   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.420   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10165} in 2ms
+12-06 23:35:46.420   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.421   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.421   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={20165} in 1ms
+12-06 23:35:46.423   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-06 23:35:46.423   621   947 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-06 23:35:46.423   621   947 D InetDiagMessage: Destroyed live tcp sockets for uids={10136} in 1ms
+12-06 23:35:46.591   621   941 D WifiClientModeImpl[41936:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-06 23:35:46.591   621   941 D WifiDataStall: tx tput in kbps: 37000
+12-06 23:35:46.591   621   941 D WifiDataStall: rx tput in kbps: 37000
+12-06 23:35:46.591   621   941 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-06 23:35:46.591   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:46.591   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:46.591   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:46.591   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:46.592   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:46.592   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:46.592   621   941 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-06 23:35:46.592   621   941 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-06 23:35:46.592   621   941 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1224219782 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-06 23:35:46.592   621   941 D WifiScoreCard: txRate: 13 txSpeed: 2
+12-06 23:35:46.592   621   941 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 397663538 RSSI -50 txSpeed 2
+12-06 23:35:46.592   621   941 D WifiClientModeImpl[41936:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=12.0, 0.0, 0.0 rx=12.3 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:1303816864] score=60
