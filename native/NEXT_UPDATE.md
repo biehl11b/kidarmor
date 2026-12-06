@@ -15,3 +15,7 @@
 - Plan: a small update every 2-3 months (fixes, feedback from parents), plus the two yearly store deadlines above.
 - State resources and paid listings update from the server without an app update.
 - Check after each new iOS/Android release in the fall that the app still works (recording, transcripts, photos, notifications).
+
+## 1.0.2 (Dec 6)
+- Apple keywords add kid, armor, armour so "Kid Armor" / "Kid Armour" searches find the app.
+- Google listing description mentions "Kid Armor".

@@ -25,7 +25,7 @@ jobs:
           h={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
           API="https://api.appstoreconnect.apple.com/v1"
           APP="6840180711"
-          KW="bullying,special education,special needs,accommodations,advocate,parent,meeting,log,tracker,ADHD"
+          KW="bullying,special education,special needs,accommodations,advocate,ADHD,kid,armor,armour,tracker"
           assert len(KW)<=100, len(KW)
           vs=requests.get(f"{API}/apps/{APP}/appStoreVersions",headers=h,params={"filter[platform]":"IOS","fields[appStoreVersions]":"versionString,appStoreState"}).json()["data"]
           for v in vs: print("VERSION",v["attributes"])
@@ -42,8 +42,8 @@ jobs:
           if editable:
               vid=editable[0]["id"]; print("Using editable version",editable[0]["attributes"])
           else:
-              r=requests.post(f"{API}/appStoreVersions",headers=h,json={"data":{"type":"appStoreVersions","attributes":{"platform":"IOS","versionString":"1.0.1","releaseType":"MANUAL"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
-              print("CREATE 1.0.1",r.status_code,r.text[:300])
+              r=requests.post(f"{API}/appStoreVersions",headers=h,json={"data":{"type":"appStoreVersions","attributes":{"platform":"IOS","versionString":"1.0.2","releaseType":"MANUAL"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+              print("CREATE 1.0.2",r.status_code,r.text[:300])
               r.raise_for_status(); vid=r.json()["data"]["id"]
           ok=set_kw(vid)
           print("RESULT", "keywords saved on version" if ok else "keywords NOT saved")
