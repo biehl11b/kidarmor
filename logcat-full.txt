@@ -1,0 +1,325 @@
+--------- beginning of system
+12-06 23:36:21.667   492  1517 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 265464455; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 265452344; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 266124927; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 265451093; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 265456536; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 255940284; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 236283604; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 263959004; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 264304459; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 264301586; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 254631730; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 273509367; UID 10177; state: DISABLED
+12-06 23:36:21.668   492  1517 D CompatibilityChangeReporter: Compat change id reported: 263259275; UID 10177; state: DISABLED
+12-06 23:36:21.669   492  1517 D CompatibilityChangeReporter: Compat change id reported: 194480991; UID 10177; state: ENABLED
+12-06 23:36:21.669   492  1517 D CompatibilityChangeReporter: Compat change id reported: 174042980; UID 10177; state: DISABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10177; state: DISABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10177; state: DISABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 181136395; UID 10177; state: DISABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 174042936; UID 10177; state: DISABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10177; state: ENABLED
+12-06 23:36:21.672   492  1517 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10177; state: ENABLED
+12-06 23:36:21.673   492  1517 D CompatibilityChangeReporter: Compat change id reported: 194833441; UID 10177; state: ENABLED
+12-06 23:36:21.674   492   516 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10177; state: DISABLED
+12-06 23:36:21.675   492   525 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10177; state: ENABLED
+--------- beginning of main
+12-06 23:36:21.679   289   289 D Zygote  : Forked child process 8955
+12-06 23:36:21.682  1059  1059 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+12-06 23:36:21.682   794   851 W Parcel  : Expecting binder but got null!
+12-06 23:36:21.686   492   525 I ActivityManager: Start proc 8955:com.coastlinecode.kidarmor/u0a177 for next-top-activity {com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}
+12-06 23:36:21.686   492  2644 D CoreBackPreview: Window{59cf49a u0 Splash Screen com.coastlinecode.kidarmor}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ac5c066, mPriority=0}
+12-06 23:36:21.694  8955  8955 I necode.kidarmor: Using CollectorTypeCC GC.
+12-06 23:36:21.695  8955  8955 W necode.kidarmor: Unexpected CPU variant for x86: x86_64.
+12-06 23:36:21.695  8955  8955 W necode.kidarmor: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-06 23:36:21.700   794   849 D SplashScreenView: Build android.window.SplashScreenView{9dd882f V.E...... ......ID 0,0-0,0}
+12-06 23:36:21.700   794   849 D SplashScreenView: Icon: view: android.widget.ImageView{62b7e3c V.ED..... ......I. 0,0-0,0 #10204dd android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@f6337c5 size: 420
+12-06 23:36:21.700   794   849 D SplashScreenView: Branding: view: android.view.View{f9af51a G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 23:36:21.704   492  2244 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-06 23:36:21.704   492  2244 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+12-06 23:36:21.704   492  2244 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+12-06 23:36:21.704   492  2244 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+12-06 23:36:21.704   492  2244 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+12-06 23:36:21.704   492  2244 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+12-06 23:36:21.704   492  2244 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-06 23:36:21.704   492  2244 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-06 23:36:21.800   402   409 I adbd    : jdwp connection from 8955
+12-06 23:36:21.804  1059  1939 D EGL_emulation: app_time_stats: avg=981.48ms min=133.77ms max=1829.20ms count=2
+12-06 23:36:21.851  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10177; state: ENABLED
+12-06 23:36:21.858  8955  8955 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/base.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.xxhdpi.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.coastlinecode.kidarmor
+12-06 23:36:21.864  8955  8955 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/base.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.xxhdpi.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.coastlinecode.kidarmor
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W necode.kidarmor: Entry not found
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W necode.kidarmor: Entry not found
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.xxhdpi.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W ziparchive: Unable to open '/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.xxhdpi.dm': No such file or directory
+12-06 23:36:21.865  8955  8955 W necode.kidarmor: Entry not found
+12-06 23:36:21.866  8955  8955 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/base.apk:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.apk:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.apk:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/base.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.en.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA5A==/com.coastlinecode.kidarmor-gswrbzcFedYwphWs96jVGQ==/split_config.x86_64.apk!/lib/x86_64:/data/app/~~pa8ZJGfmFT4whfNtMcOA
+12-06 23:36:21.869  8955  8955 W necode.kidarmor: JIT profile information will not be recorded: profile file does not exist.
+12-06 23:36:21.869  8955  8955 W necode.kidarmor: JIT profile information will not be recorded: profile file does not exist.
+12-06 23:36:21.869  8955  8955 W necode.kidarmor: JIT profile information will not be recorded: profile file does not exist.
+12-06 23:36:21.876  8955  8955 V GraphicsEnvironment: ANGLE Developer option for 'com.coastlinecode.kidarmor' set to: 'default'
+12-06 23:36:21.876  8955  8955 V GraphicsEnvironment: ANGLE GameManagerService for com.coastlinecode.kidarmor: false
+12-06 23:36:21.876  8955  8955 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 23:36:21.896  8955  8955 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-06 23:36:21.897  8955  8955 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-06 23:36:21.908   794   829 W Looper  : Slow dispatch took 32ms wmshell.main h=android.os.Handler c=com.android.keyguard.CarrierTextManager$$ExternalSyntheticLambda0@9448b41 m=0
+12-06 23:36:21.931  8955  8955 I WebViewFactory: Loading com.google.android.webview version 109.0.5414.123 (code 541412337)
+12-06 23:36:21.937  8955  8955 W ziparchive: Unable to open '/data/app/~~J8CXYRLec-JEqqj0O1zytQ==/com.google.android.trichromelibrary_541412337-w7OgIT7Ue8mcE0QXXwWn3Q==/TrichromeLibrary.dm': No such file or directory
+12-06 23:36:21.937  8955  8955 W ziparchive: Unable to open '/data/app/~~J8CXYRLec-JEqqj0O1zytQ==/com.google.android.trichromelibrary_541412337-w7OgIT7Ue8mcE0QXXwWn3Q==/TrichromeLibrary.dm': No such file or directory
+12-06 23:36:21.937  8955  8955 W necode.kidarmor: Entry not found
+12-06 23:36:21.951  8955  8955 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~J8CXYRLec-JEqqj0O1zytQ==/com.google.android.trichromelibrary_541412337-w7OgIT7Ue8mcE0QXXwWn3Q==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~0cdoQA3Hl6iUINstyhvoag==/com.google.android.webview-aeEMx_9KMetQ-YXKbWkpXw==/lib/x86_64:/data/app/~~0cdoQA3Hl6iUINstyhvoag==/com.google.android.webview-aeEMx_9KMetQ-YXKbWkpXw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~J8CXYRLec-JEqqj0O1zytQ==/com.google.android.trichromelibrary_541412337-w7OgIT7Ue8mcE0QXXwWn3Q==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-06 23:36:21.978  8955  8955 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~0cdoQA3Hl6iUINstyhvoag==/com.google.android.webview-aeEMx_9KMetQ-YXKbWkpXw==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~0cdoQA3Hl6iUINstyhvoag==/com.google.android.webview-aeEMx_9KMetQ-YXKbWkpXw==/lib/x86_64:/data/app/~~0cdoQA3Hl6iUINstyhvoag==/com.google.android.webview-aeEMx_9KMetQ-YXKbWkpXw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~J8CXYRLec-JEqqj0O1zytQ==/com.google.android.trichromelibrary_541412337-w7OgIT7Ue8mcE0QXXwWn3Q==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-06 23:36:21.979   794   851 D EGL_emulation: app_time_stats: avg=5084.30ms min=5084.30ms max=5084.30ms count=1
+12-06 23:36:22.059  8955  8955 I cr_WVCFactoryProvider: Loaded version=109.0.5414.123 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-06 23:36:22.067  1059  1059 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARING
+12-06 23:36:22.067  1059  1059 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARED
+12-06 23:36:22.072  8955  8979 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new"
+12-06 23:36:22.072  8955  8979 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed"
+12-06 23:36:22.072  8955  8979 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-06 23:36:22.074  8955  8955 I cr_LibraryLoader: Successfully loaded native library
+12-06 23:36:22.074  8955  8955 I cr_CachingUmaRecorder: Flushed 9 samples from 9 histograms.
+12-06 23:36:22.081   492  1111 D OomAdjuster: Not killing cached processes
+12-06 23:36:22.082   492   586 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10177; state: DISABLED
+12-06 23:36:22.083   492   857 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 99008; state: DISABLED
+12-06 23:36:22.084   492   525 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10177; state: ENABLED
+12-06 23:36:22.085   364   378 W TransactionTracing: Could not find layer handle 0x797157b20270
+12-06 23:36:22.093  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10177; state: ENABLED
+12-06 23:36:22.112   959   959 D Zygote  : Forked child process 8994
+12-06 23:36:22.113  8955  8984 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-06 23:36:22.116   492   525 I ActivityManager: Start proc 8994:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i8 for  {com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0:0}
+12-06 23:36:22.127  8994  8994 I ocessService0:0: Using CollectorTypeCC GC.
+12-06 23:36:22.128  8994  8994 W ocessService0:0: Unexpected CPU variant for x86: x86_64.
+12-06 23:36:22.128  8994  8994 W ocessService0:0: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-06 23:36:22.144  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 214741472; UID 10177; state: ENABLED
+12-06 23:36:22.144  8955  8955 I KA_LIFE : web viewer ready before the first screen
+12-06 23:36:22.151   402   409 I adbd    : jdwp connection from 8994
+12-06 23:36:22.154  8994  8994 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 99008; state: ENABLED
+12-06 23:36:22.157  8994  8994 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-06 23:36:22.163  8994  8994 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-06 23:36:22.164  8994  8994 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-06 23:36:22.164  8994  8994 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-06 23:36:22.165  8994  8994 I cr_ChildProcessService: Creating new ChildProcessService pid=8994
+12-06 23:36:22.172  8955  8955 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-06 23:36:22.174  8955  8955 I KA_LIFE : onCreate restored=false
+12-06 23:36:22.188  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10177; state: ENABLED
+12-06 23:36:22.192  8955  9020 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-06 23:36:22.193  8955  9020 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-06 23:36:22.195  8955  9020 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-06 23:36:22.242  8955  8955 D Capacitor: Starting BridgeActivity
+12-06 23:36:22.337  8994  9018 I cr_LibraryLoader: Successfully loaded native library
+12-06 23:36:22.337  8994  9018 I cr_CachingUmaRecorder: Flushed 3 samples from 3 histograms.
+12-06 23:36:22.351  8994  9018 W SystemServiceRegistry: No service published for: uimode
+12-06 23:36:22.383  8955  8989 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-06 23:36:22.402  8955  9026 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-06 23:36:22.403   364   378 W TransactionTracing: Could not find layer handle 0x797157b1f0d0
+12-06 23:36:22.418  8955  8955 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+12-06 23:36:22.418  8955  8955 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-06 23:36:22.418  8955  8989 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-06 23:36:22.436   492   857 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=15
+12-06 23:36:22.436   492   857 D BiometricService/PreAuthInfo: Package: com.coastlinecode.kidarmor Sensor ID: 0 Modality: 2 Status: 7
+12-06 23:36:22.437   492   857 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 2 AuthenticatorStatus: 7
+12-06 23:36:22.437   492   857 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 15, result: 11
+12-06 23:36:22.437   492  1469 D BiometricService: canAuthenticate: User=0, Caller=0, Authenticators=255
+12-06 23:36:22.437   492  1469 D BiometricService/PreAuthInfo: Package: com.coastlinecode.kidarmor Sensor ID: 0 Modality: 2 Status: 7
+12-06 23:36:22.444   492  1469 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 2 AuthenticatorStatus: 7
+12-06 23:36:22.444   492  1469 D AuthService: canAuthenticate, userId: 0, callingUserId: 0, authenticators: 255, result: 11
+12-06 23:36:22.455  8955  9026 D EGL_emulation: eglCreateContext: 0x7d7df09c63d0: maj 3 min 0 rcv 3
+12-06 23:36:22.456  8955  9026 D EGL_emulation: eglMakeCurrent: 0x7d7df09c63d0: ver 3 0 (tinfo 0x7d8008025080) (first time)
+12-06 23:36:22.464  6554  6571 I FontLog : Received query name=Google Sans&weight=700&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:36:22.465  6554  6571 I FontLog : Query [name=Google Sans&weight=700&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 700, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.466  6554  6571 I FontLog : Fetch {Google Sans, wdth 100.0, wght 700, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:36:22.471  8956  8956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:36:22.475  8956  8956 I AndroidRuntime: Using default boot image
+12-06 23:36:22.480  8956  8956 I AndroidRuntime: Leaving lock profiling enabled
+12-06 23:36:22.481  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10177; state: DISABLED
+12-06 23:36:22.482  8956  8956 I app_process: Core platform API reporting enabled, enforcing=false
+12-06 23:36:22.482  8956  8956 I app_process: Using CollectorTypeCC GC.
+12-06 23:36:22.483  6554  6571 I FontLog : Pulling font file for id = 36, cache size = 34 [CONTEXT service_id=132 ]
+12-06 23:36:22.489  6554  6571 I FontLog : Received query name=Noto Color Emoji Compat&weight=400&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:36:22.489  6554  6571 I FontLog : Query [name=Noto Color Emoji Compat&weight=400&besteffort=false] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.490  6554  6571 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:36:22.491  8955  9016 W Parcel  : Expecting binder but got null!
+12-06 23:36:22.493   492  2686 D CoreBackPreview: Window{7c4dcd1 u0 com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eb26237, mPriority=0}
+12-06 23:36:22.511  6554  6571 I FontLog : Pulling font file for id = 37, cache size = 31 [CONTEXT service_id=132 ]
+12-06 23:36:22.512  6554  6571 I FontLog : Received query name=Google Sans&weight=400&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:36:22.513  6554  6571 I FontLog : Query [name=Google Sans&weight=400&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.513  6554  6571 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.513  6554  6571 I FontLog : Fetch {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:36:22.519  6554  6571 I FontLog : Pulling font file for id = 38, cache size = 32 [CONTEXT service_id=132 ]
+12-06 23:36:22.527  8955  8955 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-06 23:36:22.535  8955  8955 D CompatibilityChangeReporter: Compat change id reported: 193247900; UID 10177; state: ENABLED
+12-06 23:36:22.543  8955  9026 D EGL_emulation: eglCreateContext: 0x7d7df09c63d0: maj 3 min 0 rcv 3
+12-06 23:36:22.544   364   400 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10177 pid=0
+12-06 23:36:22.544   364   400 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10177 => denied (115 us)
+12-06 23:36:22.545   364   400 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10177 pid=0
+12-06 23:36:22.545   364   400 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10177 => denied (277 us)
+12-06 23:36:22.545   364   400 W ServiceManager: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10177 pid=0
+12-06 23:36:22.545   364   400 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10177 => denied (49 us)
+12-06 23:36:22.554  8955  9016 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-06 23:36:22.570   794   851 D EGL_emulation: app_time_stats: avg=5805.57ms min=5805.57ms max=5805.57ms count=1
+12-06 23:36:22.575  8955  9016 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 23:36:22.576  8955  9016 D EGL_emulation: eglCreateContext: 0x7d7df09c5890: maj 3 min 0 rcv 3
+12-06 23:36:22.577  8955  9016 D EGL_emulation: eglMakeCurrent: 0x7d7df09c5890: ver 3 0 (tinfo 0x7d8008025100) (first time)
+12-06 23:36:22.588  2826  2983 I cr_VariationsUtils: Throttling seed download job
+12-06 23:36:22.588  2826  2983 I cr_VariationsUtils: Writing new seed to app's data directory
+12-06 23:36:22.588  6554  6571 I FontLog : Received query name=Google Sans&weight=500&besteffort=false, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:36:22.589  6554  6571 I FontLog : Query [name=Google Sans&weight=500&besteffort=false] resolved to {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.589  6554  6571 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:22.589  6554  6571 I FontLog : Fetch {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:36:22.591  6554  6571 I FontLog : Pulling font file for id = 39, cache size = 31 [CONTEXT service_id=132 ]
+12-06 23:36:22.608   129   129 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-06 23:36:22.608  8955  9016 I Gralloc4: mapper 4.x is not supported
+12-06 23:36:22.617  8956  8956 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-06 23:36:22.617  8956  8956 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+12-06 23:36:22.618   129   129 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+12-06 23:36:22.619   127   127 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-06 23:36:22.619  8955  9016 W Gralloc4: allocator 4.x is not supported
+12-06 23:36:22.626  8956  8956 W app_process: Unexpected CPU variant for x86: x86_64.
+12-06 23:36:22.626  8956  8956 W app_process: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-06 23:36:22.629  8956  8956 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
+12-06 23:36:22.632  8955  9016 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-06 23:36:22.655  8956  8956 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:36:22.660  8955  9026 D EGL_emulation: eglCreateContext: 0x7d7df09c6e50: maj 3 min 0 rcv 3
+12-06 23:36:22.674   492   492 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-06 23:36:22.677  1667  2380 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:22.679  1791  2194 I A       : NGA disabled due to not being eligible.
+12-06 23:36:22.680  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:22.680  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:22.680  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:22.680  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:22.681  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:22.681  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:22.682  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:22.682  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:22.683  8956  9054 V UiAutomation: Init UiAutomation@4078972[id=27, flags=0]
+12-06 23:36:22.686  1667  8332 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:22.688  5269  5269 V SafetyCenterAccessibilityListener: accessibility event occurred, safety center feature not enabled.
+12-06 23:36:22.688  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:22.688  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:22.689  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:22.689  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:22.689  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:22.689  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:22.692  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:22.692  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:22.754  8994  9034 E chromium: [ERROR:tile_manager.cc(826)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:36:22.754  8994  9034 E chromium: [ERROR:tile_manager.cc(826)] WARNING: tile memory limits exceeded, some content may not draw
+12-06 23:36:23.232   492   513 I ActivityTaskManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +1s557ms
+12-06 23:36:23.250  1059  2079 D OneSearchSuggestProvider: Shut down the binder channel
+12-06 23:36:23.251  1059  1072 I s.nexuslauncher: oneway function results for code 2 on binder at 0x7d7d80a30b60 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-06 23:36:23.255  1791  2321 I PBSessionCacheImpl: Deleted sessionId[7878697901412241] from persistence.
+12-06 23:36:23.255  1791  2270 W SearchServiceCore: Abort, client detached.
+12-06 23:36:23.255  1791  2270 W SearchServiceCore: Abort, client detached.
+12-06 23:36:23.255  1791  2270 W SearchServiceCore: Abort, client detached.
+12-06 23:36:23.255  1791  2270 W SearchServiceCore: Abort, client detached.
+12-06 23:36:23.256  1791  2270 W SearchServiceCore: Abort, client detached.
+12-06 23:36:23.258  8955  8955 D SplashScreenView: Building from parcel drawable: android.graphics.drawable.BitmapDrawable@ebebb8e
+12-06 23:36:23.261  8955  8955 D SplashScreenView: Build android.window.SplashScreenView{8c66fbc V.E...... ......ID 0,0-0,0}
+12-06 23:36:23.261  8955  8955 D SplashScreenView: Icon: view: androidx.appcompat.widget.AppCompatImageView{9f10b45 V.ED..... ......I. 0,0-0,0 #10204dd android:id/splashscreen_icon_view} drawable: android.graphics.drawable.BitmapDrawable@ebebb8e size: 420
+12-06 23:36:23.261  8955  8955 D SplashScreenView: Branding: view: android.view.View{96f029a G.ED..... ......I. 0,0-0,0 #10204dc android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 23:36:23.261   285  9057 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10177 0}
+12-06 23:36:23.266   285  9060 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 23:36:23.266   285  9060 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x733963055690
+12-06 23:36:23.266   285  9060 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-06 23:36:23.268   285  9059 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 23:36:23.268   285  9059 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x73397304d010
+12-06 23:36:23.268   285  9059 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-06 23:36:23.272  6554  6600 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-06 23:36:23.272  6554  6600 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-06 23:36:23.273   364   378 W TransactionTracing: Could not find layer handle 0x797157b1f310
+12-06 23:36:23.284  6554  6600 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-06 23:36:23.296   492  1111 D CompatibilityChangeReporter: Compat change id reported: 214016041; UID 10177; state: ENABLED
+12-06 23:36:23.304  1561  1561 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-06 23:36:23.310  6554  6600 I FontLog : Pulling font file for id = 40, cache size = 30 [CONTEXT service_id=132 ]
+12-06 23:36:23.311  1561  1561 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 23:36:23.311  1561  1561 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.coastlinecode.kidarmor fieldId=2131296765 fieldName=null extras=null}, false)
+12-06 23:36:23.311  1561  1561 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 23:36:23.313  6554  6600 I FontLog : Pulling font file for id = 40, cache size = 30 [CONTEXT service_id=132 ]
+12-06 23:36:23.314  1561  1561 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 23:36:24.294   285  9063 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10177 0}
+12-06 23:36:24.294   285  9065 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 23:36:24.294   285  9065 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7339530572f0
+12-06 23:36:24.294   285  9065 I resolv  : doQuery: rcode=0, ancount=5, return value=140
+12-06 23:36:24.295   285  9064 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 23:36:24.295   285  9064 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x733963053850
+12-06 23:36:24.295   285  9064 I resolv  : doQuery: rcode=0, ancount=5, return value=188
+12-06 23:36:24.952  8955  8955 I Choreographer: Skipped 89 frames!  The application may be doing too much work on its main thread.
+12-06 23:36:24.974  8955  8955 D SplashScreenView: remove starting view
+12-06 23:36:24.977  8956  8956 W AccessibilityNodeInfoDumper: Fetch time: 20ms
+12-06 23:36:24.995   492   492 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-06 23:36:24.996  1667  8332 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:24.996   492   857 D CoreBackPreview: Window{59cf49a u0 Splash Screen com.coastlinecode.kidarmor}: Setting back callback null
+12-06 23:36:24.998  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:24.998  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:24.998  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:24.998  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:24.999  1791  2194 I A       : NGA disabled due to not being eligible.
+12-06 23:36:24.999  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:25.000  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:25.000   492  1469 W InputManager-JNI: Input channel object '59cf49a Splash Screen com.coastlinecode.kidarmor (client)' was disposed without first being removed with the input manager!
+12-06 23:36:25.002  8956  8956 D AndroidRuntime: Shutting down VM
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1d150
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1e9b0
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1e9b0
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1e9b0
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1acf0
+12-06 23:36:25.009   364   378 W TransactionTracing: Could not find layer handle 0x797157b1d150
+12-06 23:36:25.010  8955  8970 I OpenGLRenderer: Davey! duration=2121ms; Flags=0, FrameTimelineVsyncId=19745, IntendedVsync=239641625775, Vsync=240058292425, InputEventId=0, HandleInputStart=240067380235, AnimationStart=240067380619, PerformTraversalsStart=240068129460, DrawStart=240068151914, FrameDeadline=240008292427, FrameInterval=240067378657, FrameStartTime=16666666, SyncQueued=240068683577, SyncStart=240077378741, IssueDrawCommandsStart=240077401505, SwapBuffers=241729323225, FrameCompleted=241771332892, DequeueBufferDuration=2749, QueueBufferDuration=147672, GpuCompleted=241771281748, SwapBuffersCompleted=241771332892, DisplayPresentTime=92303142158336, CommandSubmissionCompleted=241729323225, 
+12-06 23:36:25.010  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:25.025  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:25.084   794   851 D EGL_emulation: app_time_stats: avg=1256.63ms min=720.62ms max=1792.64ms count=2
+12-06 23:36:26.389  9071  9071 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:36:26.392  9071  9071 I AndroidRuntime: Using default boot image
+12-06 23:36:26.392  9071  9071 I AndroidRuntime: Leaving lock profiling enabled
+12-06 23:36:26.394  9071  9071 I app_process: Core platform API reporting enabled, enforcing=false
+12-06 23:36:26.394  9071  9071 I app_process: Using CollectorTypeCC GC.
+12-06 23:36:26.452  9071  9071 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-06 23:36:26.452  9071  9071 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+12-06 23:36:26.456  9071  9071 W app_process: Unexpected CPU variant for x86: x86_64.
+12-06 23:36:26.456  9071  9071 W app_process: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-06 23:36:26.458  9071  9071 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
+12-06 23:36:26.469  9071  9071 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:36:26.473   492   492 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-06 23:36:26.473  1667  2380 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:26.474  9071  9085 V UiAutomation: Init UiAutomation@888f021[id=28, flags=0]
+12-06 23:36:26.475  1791  2204 I A       : NGA disabled due to not being eligible.
+12-06 23:36:26.476  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:26.476  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:26.476  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:26.477  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:26.477  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:26.478  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:26.478  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:26.478  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:26.480  1667  8332 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:26.480  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:26.481  5269  5269 V SafetyCenterAccessibilityListener: accessibility event occurred, safety center feature not enabled.
+12-06 23:36:26.481  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:26.481  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:26.481  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:26.481  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:26.481  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:26.481  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:26.482  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+--------- beginning of kernel
+12-06 23:36:26.804     0     0 I logd    : start watching /data/system/packages.list ...
+12-06 23:36:26.807     0     0 I logd    : ReadPackageList, total packages: 182
+12-06 23:36:27.320   492  2244 D OomAdjuster: Not killing cached processes
+12-06 23:36:27.505  9071  9071 W AccessibilityNodeInfoDumper: Fetch time: 25ms
+12-06 23:36:27.510  1667  8332 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-06 23:36:27.512  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:27.512  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:27.512  1667  2141 I AiAiEcho: Predicting[0]: 
+12-06 23:36:27.512  1667  2141 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-06 23:36:27.514  1791  2194 I A       : NGA disabled due to not being eligible.
+12-06 23:36:27.514   492   492 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-06 23:36:27.514  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:27.514  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:27.515  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-06 23:36:27.515  1667  2141 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-06 23:36:27.516  9071  9071 D AndroidRuntime: Shutting down VM
