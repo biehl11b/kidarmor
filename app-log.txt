@@ -1,0 +1,47 @@
+12-06 23:33:55.116  5648  5648 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:33:55.117  5648  5648 D AndroidRuntime: CheckJNI is OFF
+12-06 23:33:55.137  5648  5648 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-06 23:33:55.138  1624  1636 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000 on display 0
+12-06 23:33:55.141  5648  5648 D AndroidRuntime: Shutting down VM
+12-06 23:33:55.153  1624  1635 I ActivityManager: Start proc 5658:com.coastlinecode.kidarmor/u0a80 for activity com.coastlinecode.kidarmor/.MainActivity
+12-06 23:33:55.204  5658  5658 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-06 23:33:55.218  5658  5658 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-06 23:33:55.218  5658  5658 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-06 23:33:55.218  5658  5658 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-06 23:33:55.218  5658  5658 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-06 23:33:55.218  5658  5658 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-06 23:33:55.218  5658  5658 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-06 23:33:55.224  5658  5658 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-06 23:33:55.225  5658  5679 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new (No such file or directory)
+12-06 23:33:55.225  5658  5679 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed (No such file or directory)
+12-06 23:33:55.228  5658  5658 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-06 23:33:55.314  5658  5658 D Capacitor: Starting BridgeActivity
+12-06 23:33:55.329  5663  5663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:33:55.330  5663  5663 D AndroidRuntime: CheckJNI is OFF
+12-06 23:33:55.416  5663  5663 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:33:55.505  5658  5676 W cr_CrashFileManager: /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crash Reports does not exist or is not a directory
+12-06 23:33:55.815  1624  1645 I ActivityManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +675ms
+12-06 23:33:55.835  1624  1645 I WindowManager: Destroying surface Surface(name=Starting com.coastlinecode.kidarmor) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-06 23:33:56.608  5663  5663 D AndroidRuntime: Shutting down VM
+12-06 23:33:57.288  5729  5729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:33:57.289  5729  5729 D AndroidRuntime: CheckJNI is OFF
+12-06 23:33:57.338  5729  5729 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-06 23:33:58.404  5729  5729 D AndroidRuntime: Shutting down VM
+12-06 23:33:58.422  1624  1638 I ActivityManager: Force stopping com.coastlinecode.kidarmor appid=10080 user=-1: deletePackageX
+12-06 23:33:58.423  1624  1638 I ActivityManager: Killing 5658:com.coastlinecode.kidarmor/u0a80 (adj 0): stop com.coastlinecode.kidarmor
+12-06 23:33:58.423  1624  1638 W ActivityManager: Force removing ActivityRecord{cf9fc94 u0 com.coastlinecode.kidarmor/.MainActivity t10}: app died, no saved state
+12-06 23:33:58.424  1624  1638 I WindowManager: Destroying surface Surface(name=com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.removeLocked:1456 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2484 com.android.server.wm.WindowManagerService.removeWindowLocked:2442 com.android.server.wm.WindowManagerService.removeWindowLocked:2311 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-06 23:33:58.426  1624  1652 I PackageManager: Removing old permission: com.coastlinecode.kidarmor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION from package com.coastlinecode.kidarmor
+12-06 23:33:58.478  1624  1652 I ActivityManager: Force stopping com.coastlinecode.kidarmor appid=10080 user=0: pkg removed
+12-06 23:33:58.488  1755  1755 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=com.coastlinecode.kidarmor]
+12-06 23:33:58.598  2391  5404 I Icing   : doRemovePackageData com.coastlinecode.kidarmor
+12-06 23:33:58.601  2698  5750 D VoicemailCleanupService: Cleaning up data for package: com.coastlinecode.kidarmor
+12-06 23:33:58.616  2245  5760 I UpdateIcingCorporaServi: Updating corpora: APPS=com.coastlinecode.kidarmor, CONTACTS=MAYBE
+12-06 23:33:59.073  5778  5778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:33:59.074  5778  5778 D AndroidRuntime: CheckJNI is OFF
+12-06 23:33:59.094  5778  5778 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-06 23:33:59.096  5778  5778 I AndroidRuntime: VM exiting with result code 0.
+12-06 23:33:59.248  5793  5793 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 23:33:59.249  5793  5793 D AndroidRuntime: CheckJNI is OFF
+12-06 23:33:59.269  5793  5793 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-06 23:33:59.270  5793  5793 D AndroidRuntime: Shutting down VM
