@@ -1,0 +1,215 @@
+Android API 31
+/tmp/report-card.png: 1 file pushed, 0 skipped. 96.3 MB/s (7965 bytes in 0.000s)
+/tmp/report-card.png: 1 file pushed, 0 skipped. 79.4 MB/s (7965 bytes in 0.000s)
+  ok   app opens and connects
+  ok   web view version  → Chrome/91.0.4472.114
+  ok   phone features load (native mode)
+  ok   child added
+  ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+  ok   recording notice letter opens from the meeting  → recnotice|true|true
+    chose on-phone
+  ok   microphone permission prompt appears  → While using the app
+  ok   recording timer runs  → 00:21
+    after Stop, on screen: com.coastlinecode.kidarmor :: 
+  ok   recording saved on the phone  → {"type":"audio/webm","size":86017,"secs":22,"id":"f1796600158091pmlmj"}
+  ok   spoken test recording ready
+speech.webm: 1 file pushed, 0 skipped. 292.5 MB/s (45251 bytes in 0.000s)
+  ok   transcript writer available on this Android  → {"google":false,"supported":true,"api":31,"service":true,"onDevice":true}
+  ok   meeting saved from the recording  → "1796600179312"
+  ok   Write the transcript button shows for it
+    app says: The phone is listening to the recording. It takes about as long as the recording itself, so keep KidArmor open.
+    service: 5s, Download tapped: false, Transcripts will be made on this phone only. | toasts:  | engine: kidarmor |  part0: 1 pieces, 10s; | phone engine error: none
+    heard: [00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every Friday our next meeting is on December fifth the ten in the morning.
+  ok   transcript written from the recording (speech service)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+    app says: The phone is listening to the recording. It takes about as long as the recording itself, so keep KidArmor open.
+    phone: 5s, Download tapped: false, Transcripts will be made on this phone only. | toasts:  | engine: kidarmor |  part0: 1 pieces, 10s; | phone engine error: none
+    heard: [00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every Friday our next meeting is on December fifth the ten in the morning.
+  ok   transcript written from the recording (on this phone only)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+  ok   meeting notes made from it  → {"overview":"Meeting on Dec 6, 2026 at 11:36 PM, about 1 minute. Talked about speech therapy. Everyone was told it was being recorded.","problems":[],"agreed":[{"text":"The school agreed to provide speech therapy two times a week.","t":"00:00"},{"text":"The teacher will send a progress report every Friday.","t":"00:00"}],"steps":[],"nextMeeting":{"text":"Our next meeting is on December fifth the t
+    picker: com.google.android.documentsui
+  ok   Android file picker opens and shows the photo
+  ok   photo saved with the case  → {"name":"Report card","type":"image/png","size":7965,"pickedSize":7965,"readBytes":7965,"err":""}
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+  ok   plan page: accommodations read on this phone  → {"secs":7,"rows":["Extended time (1.5x) on tests and quizzes","Preferential seating near the teacher","Short breaks during long assignments","Copy of class notes provided","Tests read aloud on request","Each test","Use of a calculator for math"]}
+  ok   staff page: contacts read on this phone  → {"secs":5,"rows":["x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org","x Marcus Hill/Assistant Principal/mhill@coastalschools.org","x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org","x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org","x Renee Ortiz/Special Ed
+  ok   schedule reader works on this phone  → {"secs":7,"rows":["Homeroom/Mrs. Ladner","Reading/Mrs. Ladner","Math/Mr. Cuevas","Writing/Mrs. Ladner","Science/Ms. Taylor","Social Studies/Ms. Taylor","Art Music/Ms. Fields","PE/Coach Peterson"]}
+  ok   schedule photo is read on the phone  → 7 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Ms. Fields; PE/Coach Peterson  | Your schedule picture. Tap to open it.
+
+Found 8 classes. Check the list, fix anything that's off, then tap "Save schedule".
+
+Take a new picture of the schedule
+
+  ok   reading the schedule takes under 2 minutes  → 7 s
+  ok   classes show up in the forms
+  ok   QR code library loads  → ok
+  FAIL PDF preview library loads  → pdf viewer failed: Unexpected token '{'
+  FAIL PDF binder is made and shows  → This phone can't show a preview of the PDF. Tap Download to save or share it.
+  ok   PDF file written for sharing  → -rw------- 1 u0_a145 u0_a145_cache 10667 2026-12-06 23:38 Case Binder - Ava Test - 2026-12-06.pdf
+  ok   Android share sheet opens  → android
+  ok   notification permission not needed on this Android
+  ok   notifications allowed  → granted
+    on screen after scheduling: com.coastlinecode.kidarmor :: KidArmor | Ava's case file | Everything that's happened with the school, newest first. | Log something new | Record a meeting | Schedule a meeting | Save an email | Write or say a note | Get updates from teachers | TAP A CATEGORY TO FILTER | 0 Bullying | 0 IEP / 504
+  ok   app stays on screen while scheduling reminders  → com.coastlinecode.kidarmor :: KidArmor | Ava's case file | Everything that's happened with the school, newest first. | Log something new | Record a meeting | Schedule a meeting | Save an email | Write or say a note | Get updates from teachers | TAP A CATEGORY TO FILTER | 0 Bullying | 0 IEP / 504
+  ok   meeting reminders scheduled with Android  → pending: 2
+---- phone log around reminders ----
+12-06 23:37:16.432  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:37:16.432  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082552, pluginId: NativeBiometric, methodName: isAvailable
+12-06 23:37:16.432  3681  3681 V Capacitor: callback: 49082552, pluginId: NativeBiometric, methodName: isAvailable, methodData: {}
+12-06 23:37:16.469  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"biometryType":3,"deviceIsSecure":false,"strongBiometryIsAvailable":false,"errorCode":3,"isAvailable":false,"authenticationStrength":0}
+12-06 23:37:16.472  3681  3681 I AssistStructure: Flattened final assist data: 9584 bytes, containing 1 windows, 17 views
+12-06 23:37:16.572  3681  3768 D EGL_emulation: app_time_stats: avg=8071.07ms min=24.20ms max=16117.94ms count=2
+12-06 23:37:17.499  3681  3681 E Capacitor/Console: File: https://localhost/ - Line 0 - Msg: The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''wasm-unsafe-eval''. It will be ignored.
+12-06 23:37:24.345  3681  3681 E Capacitor/Console: File: https://localhost/ - Line 0 - Msg: The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''wasm-unsafe-eval''. It will be ignored.
+12-06 23:37:24.372  3681  3768 D EGL_emulation: app_time_stats: avg=7799.93ms min=7799.93ms max=7799.93ms count=1
+12-06 23:37:25.815  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:37:25.815  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082553, pluginId: LocalNotifications, methodName: checkPermissions
+12-06 23:37:25.815  3681  3681 V Capacitor: callback: 49082553, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-06 23:37:25.822  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"display":"granted"}
+12-06 23:37:25.822  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:37:25.823  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082554, pluginId: LocalNotifications, methodName: getPending
+12-06 23:37:25.823  3681  3681 V Capacitor: callback: 49082554, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:37:25.824  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"notifications":[]}
+12-06 23:37:29.449  3681  3768 D EGL_emulation: app_time_stats: avg=5076.85ms min=5076.85ms max=5076.85ms count=1
+12-06 23:37:31.141  3681  3768 D EGL_emulation: app_time_stats: avg=1691.95ms min=1691.95ms max=1691.95ms count=1
+12-06 23:37:33.200  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:37:33.201  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082555, pluginId: LocalNotifications, methodName: checkPermissions
+12-06 23:37:33.201  3681  3681 V Capacitor: callback: 49082555, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-06 23:37:33.202  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"display":"granted"}
+12-06 23:37:33.203  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:37:33.204  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082556, pluginId: LocalNotifications, methodName: getPending
+12-06 23:37:33.204  3681  3681 V Capacitor: callback: 49082556, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:37:33.205  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"notifications":[]}
+12-06 23:37:34.342  3681  3768 D EGL_emulation: app_time_stats: avg=1600.67ms min=638.35ms max=2562.99ms count=2
+12-06 23:37:40.327  3681  3681 I AssistStructure: Flattened final assist data: 26272 bytes, containing 1 windows, 48 views
+12-06 23:37:40.437  3681  3768 D EGL_emulation: app_time_stats: avg=3047.09ms min=167.21ms max=5926.97ms count=2
+12-06 23:37:41.636  3681  3768 D EGL_emulation: app_time_stats: avg=399.69ms min=152.92ms max=706.29ms count=3
+12-06 23:37:43.914  3681  3768 D EGL_emulation: app_time_stats: avg=204.08ms min=28.01ms max=1639.73ms count=11
+12-06 23:38:26.689  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:26.690  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082557, pluginId: Filesystem, methodName: rmdir
+12-06 23:38:26.691  3681  3681 V Capacitor: callback: 49082557, pluginId: Filesystem, methodName: rmdir, methodData: {"path":"kidarmor-out","directory":"CACHE","recursive":true}
+12-06 23:38:26.693  3681  3681 D Capacitor: Sending plugin error: {"save":false,"callbackId":"49082557","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+12-06 23:38:26.694  3681  3681 E Capacitor/Console: File: https://localhost/ - Line 331 - Msg: [object Object]
+12-06 23:38:26.697  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:26.698  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082558, pluginId: Filesystem, methodName: writeFile
+12-06 23:38:26.698  3681  3681 V Capacitor: callback: 49082558, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"kidarmor-out\/Case Binder - Ava Test - 2026-12-06.pdf","data":"JVBERi0xLjcKJYGBgYEKCjcgMCBvYmoKPDwKL0ZpbHRlciAvRmxhdGVEZWNvZGUKL0xlbmd0aCA2MjEKPj4Kc3RyZWFtCnicnVRNixsxDL37V\/hc2FSS9WFDKTTJDD30Uphb6aHsRz\/IUraU9u9XcrJJNpukZAnjcTS2n957lh4SzJAyzIr5wJJ\/fU2Q\/6ZPnzPkm4Q+Qo5RmfL1\/V4AjvyNV4wokFdJ\/eDdLN7f0l36mB7SfPKd8XO01+9vV39uf3+\/\/nI1\/7m6uTJolStYbRkxT3eJOE8ftkjC2YjydJ\/e8JwbM6MQL3kUIiCYW4xcPFpYfEa+ZvBVIvQ2Tz\/S9CoN03+TaMaklURrLnA0Ca2wTgJNnR4Iq1gxfg7i2mpoizHoMTQCgArSqmaEmRzFE2kz0Q4pYORgoBhvNwaUrB0DhuaYWGKwA+BmAqyNwE5g+uH7oPxORytaX8LPxEiKbz7Hj3kGJ\/mNOlzIr7IAVsDz\/Hag7P5p8WepAe6XqSgtfKQSj76Ed1X31LBaPcOb6s5XXShezFQqsSqVcgqlM93B8BByqryEEXppermhyRlGWLZOUhd1dB\/ZivsYcw15w9cLeVqttSH6Ied47sDXjh766BeedfTGcOJrNJDi7vvXwdgTbVHXmzhG3Kpf5Oa3xJuElQtVbNYKc6OW21HxEGWdfOkmqQPxOhWfoS5o6K3GE+h6RnpDrIgLq32Pr8SIxneLSmrRoDzq3bCv1u7Hssda7PA4+kmjl2nUWpBc9pW+LvA4uiGY+Y7HM591ny5rDYxogiaPWZOt92xWDx1BfT7qkvpJT+7HPE6+uImSQcXWml\/wE6oCzaR2YYP2XrIhwbJLM3oNhevoCdXus24S3kqwER0PCK0p7lGJG9Xliz0Lj1u3LmRmC0u9z9DTMv8HxXugGwplbmRzdHJlYW0KZW5kb2JqCgo5IDAgb2JqCjw8Ci9GaWx0ZXIgL0ZsYXRlRGVjb2RlCi9MZW5ndGggMTg0Nwo+PgpzdHJlYW0KeJy9WUuPI0UMvudX9Blpmyrb5aqSENJmksCBCzA3xAHtg4d2hBYh+Pt8dncnnU51ZjI7bKLpJP1wuezP9mfPx832fhP6SF3oOeMgqfvr182X37778M+7v39\/88ur7Z8f3r7SHFgLqUoXU3f\/fkPS3X+3iV3AO3ZJuhy5u3\/YfJU4J93hHTPl+nV3\/8fm\/ovN\/n7z\/ebjcqEfvtnEPnX\/bn76GWLebkxM0O5h9iUV\/\/Zh8+MooCQ8W0xA9edPT8+UUdHuzcPxjB0vf9qHHVOA+EizL\/b523HFTDFpUcqSQi1BsDQlqSFWDbkIR99OHL5NV6JZMbSVq\/R05WRUSc5Ue++quedCtcXZDrnlucwpaRVYDE9fOE6pU1V3HIeFs1w8q7kq2kEX4gs2H2LKMXalLTmRSxYCJO70Lletutd8AYrHfRoLvaxTk8SYVXJIpRAnsx+bd7kevW071zM3U1rxqqv3Wd1aVQszS+WmX2MNz3cspVCglEjLry55cmyVlAIFOlCADQMLBUTrnUbdU4CrDxlnoMfB3I9fWZPKM9zPMbys+y+iFWbgRHWGCrP9Rei33e\/qfVb3R4QUExWmpvs5lue7P2cKgBfV1PK\/ix79nwSevtOteRWez1oRNQXfcMQ99plwB9uvTEDCwY6Z\/czBUPEMLAiXl8UCHbPA4P\/StdPD4rWCBVfvs2JBEgIWxVbbWBDY6ogFuhELqB1cEmtoYsFFT7lgB18neLyV4h\/bhxQk2hxqql2E8ZsEQ8m4gi91yDoA6gi0ALrBlmwY6QjoiLlmRmIqAJspxHaXGBxxlpXucCS2P+DcfknFcwXPqd0JCQcdiEzSvcN4lJ1haVwjwB5XbY0G7GcA59dDIsRfor2vk8c1EDq483CjqTKMlAoJKs66qULuQ3RbWdrVrPm0A+h28D0hMLMsdsB+Hi\/Xb+\/PWOCeORfP7G\/U2oFKtmKtDL4U44rqqXA\/IQp5JddJYXMhTL\/P3FpaLGij4RgEc4ktkloD0ZrBFJlBU68DuKoBJWKTZFueAGBmUnXX706OXgHUwlwnYKEqZq+Ig+z9cW8KB5A\/ZVerXcmmQT3JAHmCxOcZPhXUL4GEcMXwwmbAMb7CqF517O\/aRr+G0lQJ7BDLXjE6pZ7q0ejIMmlAnCINuvkZZjPE3tnWTRMvIjqWkRudYLGGs2nIHTDGEJODc\/gseqM9OxEY3L2C98eappTBIsAdda1nAnuDBWavNPFl8sK5tTyE6Fyu\/ngbhYS6lPywfh5NVuPC1HM9CWKqEa1AQZu4npZgyj43trtILpYy24XqihJgw8BcsC50ff3kJH+5fhrTH0yd8gS\/Mfoc\/vs5HF27+Bw4KIiEIBODsq\/hgSAgzhSUiWZVR\/OdmyjdjobIS7kP6+cNDZcXztDwCZTpoiigkYmEjFu70kwU0nGVlllkJwn9h6AL2UuTcVwhNjEWDdH82tUGscnSi6yvvJJyKGyzHfELKMbf0lVPCqVClpIoBBSs2DZILk21DkMOy7cGD\/IfhxS4yFq2xppKvfJszWncAw\/s8I5I58txz2PrUoywJDqscmVdZpTm2bqNnGGdhUXpaimITg0j3u4VFJsgO7sHSZamuOfoRQMS7fdI1y7KBdLxVC6sq5WhSJ7Oe22fSs6QNVCudKCQt1ZvBUpVhcNqGYWBgvSaLwy0t2qHBEbG44yRekILZ6p6QsM9yRUV3zByjLPAIe3JIGWsjPPtTIaPU83GuUF2Gcx9XEVMorFpyOV1M1wJVi1eWipaq7piBSoVTf3SCulCY0vfEsHs7bfxASOZYSBlRjbPOgoayJ\/1Ec6cHRxUeTvu2\/hBGqip711WGMZgjyO\/MI6N65eDkJftRJNZJfdphg001k\/uS1HP+yzh9MqoAbx2+qJrfcESURMXNTpZVksEqshyo59eIjiqsWaWayVibeWnlgh9TokwlhQjWHNdKxEErtNS67klIqOFoFAE9lrNRMTSz0Ow6AuUCDyDiIlyJQMinfd1Vg5Li1feWCP06TXifAo2vxuKB+\/0+DQesISMhFNvqS63lvNKKUKtuG6yWGMvM75fBgbxvxQxZABJjNC\/og7IBYL0pM44X5wNUtyyU1c+Jlt+faMq6McECaiUK2iKkvs6IxzFVaGdO\/pivtNSa5oSwbnVbPYIEKwC57HOOs93D3gT4s9sHWRbABXNhx3T7tbgBWxthr0+AsG2wbOw\/rVtL6a5Njayub4bZN66DyMyN4qV\/AFC2ae\/XmiPqEcE2EylDgO7T94mUIZCkZXXekDbJtiSlOU2wZaMYchyanAzwCQDYCQhXbE0mMosSc4MLZY2yOcOTW08GfB5IvMRFR0nI1W1MYLfH4dK41k8Y\/G8H+U+yfDX\/mNA6EYY3VRoTYmJIqhZRzJN9eBviT7v8kGO01Af0Cq5QuOgZyqVYrOz6DhMw5B3upI8+OxJH1IebGzJ59nyP385jo4KZW5kc3RyZWFtCmVuZG9iagoKMTEgMCBvYmoKPDwKL0ZpbHRlciAvRmxhdGVEZWNvZGUKL0xlbmd0aCAxMTE5Cj4+CnN0cmVhbQp4nL1WTY\/kRAy951fkjLShXHa5qqQV0mTSgQMXoG+IA9pdEGhGaBGCv8+zK93T3en0THNgoklX6vP52X7lz92478IQah8GYnvl\/s9fuy+\/+fT096e\/fvvw87uYSDRWDbmnMKR+\/0sXpd9\/21Ef8FCv0mfiIVC\/f+7ey6SkoikGpZyy6KzowW9VxsijPuaKMc3RRmLASLHZWdBDususjFbN6MG8WXfLnJoZrYAW+rAC\/WlZm0bff9KUOdmebLNyRivb
+12-06 23:38:26.701  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"uri":"file:///data/user/0/com.coastlinecode.kidarmor/cache/kidarmor-out/Case%20Binder%20-%20Ava%20Test%20-%202026-12-06.pdf"}
+12-06 23:38:26.703  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:26.704  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082559, pluginId: Share, methodName: share
+12-06 23:38:26.704  3681  3681 V Capacitor: callback: 49082559, pluginId: Share, methodName: share, methodData: {"title":"Case Binder - Ava Test - 2026-12-06.pdf","files":["file:\/\/\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/Case%20Binder%20-%20Ava%20Test%20-%202026-12-06.pdf"]}
+12-06 23:38:26.710  3681  3777 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10145; state: ENABLED
+12-06 23:38:26.717  3681  3681 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-06 23:38:26.717  3681  3681 D Capacitor/AppPlugin: No listeners found for event pause
+12-06 23:38:26.717  3681  3681 D Capacitor: App paused
+12-06 23:38:33.105  3681  3681 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 1356117287
+12-06 23:38:33.105  3681  3681 D Capacitor: Sending plugin error: {"save":false,"callbackId":"49082559","pluginId":"Share","methodName":"share","success":false,"error":{"message":"Share canceled"}}
+12-06 23:38:33.106  3681  3681 D Capacitor/AppPlugin: Firing change: true
+12-06 23:38:33.106  3681  3681 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-06 23:38:33.106  3681  3681 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-06 23:38:33.106  3681  3681 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-06 23:38:33.106  3681  3681 D Capacitor/AppPlugin: No listeners found for event resume
+12-06 23:38:33.175  3681  3681 V Capacitor/NativeBiometric: Notifying listeners for event biometryChange
+12-06 23:38:33.175  3681  3681 D Capacitor/NativeBiometric: No listeners found for event biometryChange
+12-06 23:38:33.175  3681  3681 D Capacitor: App resumed
+12-06 23:38:33.176  3681  3681 E Capacitor/Console: File: https://localhost/ - Line 331 - Msg: [object Object]
+12-06 23:38:34.665  3681  3768 D EGL_emulation: app_time_stats: avg=50750.26ms min=50750.26ms max=50750.26ms count=1
+12-06 23:38:43.180  3681  3681 I KA_LIFE : page check: url=https://localhost/ progress=100 size=1080x2211 shown=true attached=true parent=true content=1
+12-06 23:38:43.181  3681  3681 I KA_LIFE : page check result: "ok"
+12-06 23:38:44.744  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:44.745  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082560, pluginId: LocalNotifications, methodName: checkPermissions
+12-06 23:38:44.745  3681  3681 V Capacitor: callback: 49082560, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-06 23:38:44.747  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"display":"granted"}
+12-06 23:38:44.747  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:44.748  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082561, pluginId: LocalNotifications, methodName: getPending
+12-06 23:38:44.749  3681  3681 V Capacitor: callback: 49082561, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:38:44.750  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"notifications":[]}
+12-06 23:38:44.753  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:44.754  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082562, pluginId: LocalNotifications, methodName: schedule
+12-06 23:38:44.754  3681  3681 V Capacitor: callback: 49082562, pluginId: LocalNotifications, methodName: schedule, methodData: {"notifications":[{"id":1000,"title":"IEP meeting in 1 day","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"2026-12-08T10:00:00.000Z","allowWhileIdle":true},"isExactNotification":false},{"id":1001,"title":"IEP meeting in 1 hour","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"2026-12-09T09:00:00.000Z","allowWhileIdle":true},"isExactNotification":false}]}
+12-06 23:38:44.774  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"notifications":[{"id":1000},{"id":1001}]}
+12-06 23:38:52.421  3681  3681 W Capacitor/Console: File: https://localhost/vendor/capacitor.js - Line 2 - Msg: Capacitor plugin "LocalNotifications" already registered. Cannot register plugins twice.
+12-06 23:38:52.422  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 350 - Msg: [object Object]
+12-06 23:38:52.424  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 49082563, pluginId: LocalNotifications, methodName: getPending
+12-06 23:38:52.424  3681  3681 V Capacitor: callback: 49082563, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:38:52.435  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 334 - Msg: {"notifications":[{"id":1000,"title":"IEP meeting in 1 day","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"Tue Dec 08 10:00:00 UTC 2026","count":1,"repeats":false},"isExactNotification":false,"isExactMandatory":false},{"id":1001,"title":"IEP meeting in 1 hour","body":"Wed, Dec 9 at 10:00 AM","schedule":{"at":"Wed Dec 09 09:00:00 UTC 2026","count":1,"repeats":false},"isExactNotification":false,"isExactMandatory":false}]}
+
+---- end ----
+  ok   a reminder notification shows on the phone
+  ok   app reopens after being closed
+  ok   records still there after reopening  → {"entries":2,"docs":1,"name":"Ava Test"} → {"entries":2,"docs":1,"name":"Ava Test"}
+  ok   recording still plays-ready after reopening  → 86017 bytes
+  ok   back button returns to Home from another screen  → add → home
+  ok   back button closes an open file
+  ok   back button on Home puts the app away without crashing  → pid 9191, on screen: com.google.android.apps.nexuslauncher
+Warning: Activity not started, its current task has been brought to the front
+---- reminder lines from the phone log ----
+12-06 23:34:50.991  3681  3681 D Capacitor: Registering plugin instance: LocalNotifications
+12-06 23:34:51.762  3681  3681 I Capacitor/Console: File: https://localhost/ - Line 5609 - Msg: KA_NATIVE_OK {"registerPlugin":true,"plugins":["App","CapacitorCalendar","CapacitorCookies","CapacitorHttp","Filesystem","InAppReview","KaTranscribe","LocalNotifications","NativeBiometric","Share","SpeechRecognition","SplashScreen","StatusBar","SystemBars","WebView"]}
+12-06 23:34:55.706  3681  3681 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129737499, pluginId: LocalNotifications, methodName: getPending
+12-06 23:34:55.706  3681  3681 V Capacitor: callback: 129737499, pluginId: LocalNotifications, methodName: getPending, methodData: {}
+12-06 23:34:56.810  3681  3681 D Capacitor: Sending plugin error: {"save":false,"callbackId":"129737500","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+12-06 23:34:56.817  3681  3681 D Capacitor: Sending plugin error: {"save":false,"callbackId":"129737501","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-tx\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+  ok   no app crashes
+  ok   no script errors in the app
+Android API 31: 46 passed, 2 failed
+ok   app opens and connects
+ok   web view version  → Chrome/91.0.4472.114
+ok   phone features load (native mode)
+ok   child added
+ok   home: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   add: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   plan: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   letters: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   reports: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   res: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   me: starts below the KidArmor bar and fits the screen  → {"gap":20,"wide":0,"headTop":0}
+ok   recording notice letter opens from the meeting  → recnotice|true|true
+ok   microphone permission prompt appears  → While using the app
+ok   recording timer runs  → 00:21
+ok   recording saved on the phone  → {"type":"audio/webm","size":86017,"secs":22,"id":"f1796600158091pmlmj"}
+ok   spoken test recording ready
+ok   transcript writer available on this Android  → {"google":false,"supported":true,"api":31,"service":true,"onDevice":true}
+ok   meeting saved from the recording  → "1796600179312"
+ok   Write the transcript button shows for it
+ok   transcript written from the recording (speech service)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+ok   transcript written from the recording (on this phone only)  → [Recording started 12/6/2026, 11:36:00 PM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+ok   meeting notes made from it  → {"overview":"Meeting on Dec 6, 2026 at 11:36 PM, about 1 minute. Talked about speech therapy. Everyone was told it was being recorded.","problems":[],"agreed":[{"text":"The school agreed to provide speech therapy two times a week.","t":"00:00"},{"text":"The teacher will send a progress report every 
+ok   Android file picker opens and shows the photo
+ok   photo saved with the case  → {"name":"Report card","type":"image/png","size":7965,"pickedSize":7965,"readBytes":7965,"err":""}
+ok   plan page: accommodations read on this phone  → {"secs":7,"rows":["Extended time (1.5x) on tests and quizzes","Preferential seating near the teacher","Short breaks during long assignments","Copy of class notes provided","Tests read aloud on request","Each test","Use of a calculator for math"]}
+ok   staff page: contacts read on this phone  → {"secs":5,"rows":["x Dr. Karen Pruitt/Principal/kpruitt@coastalschools.org","x Marcus Hill/Assistant Principal/mhill@coastalschools.org","x Angela Fields/School Counselor (Grades 6-7)/afields@coastalschools.org","x Thomas Daniels/504 Coordinator/tdaniels@coastalschools.org","x Renee Ortiz/Special Ed
+ok   schedule reader works on this phone  → {"secs":7,"rows":["Homeroom/Mrs. Ladner","Reading/Mrs. Ladner","Math/Mr. Cuevas","Writing/Mrs. Ladner","Science/Ms. Taylor","Social Studies/Ms. Taylor","Art Music/Ms. Fields","PE/Coach Peterson"]}
+ok   schedule photo is read on the phone  → 7 s: Homeroom/Mrs. Ladner; Reading/Mrs. Ladner; Math/Mr. Cuevas; Writing/Mrs. Ladner; Science/Ms. Taylor; Social Studies/Ms. Taylor; Art Music/Ms. Fields; PE/Coach Peterson  | Your schedule picture. Tap to open it.
+
+Found 8 classes. Check the list, fix anything that's off, then tap "Save schedule".
+
+ok   reading the schedule takes under 2 minutes  → 7 s
+ok   classes show up in the forms
+ok   QR code library loads  → ok
+FAIL PDF preview library loads  → pdf viewer failed: Unexpected token '{'
+FAIL PDF binder is made and shows  → This phone can't show a preview of the PDF. Tap Download to save or share it.
+ok   PDF file written for sharing  → -rw------- 1 u0_a145 u0_a145_cache 10667 2026-12-06 23:38 Case Binder - Ava Test - 2026-12-06.pdf
+ok   Android share sheet opens  → android
+ok   notification permission not needed on this Android
+ok   notifications allowed  → granted
+ok   app stays on screen while scheduling reminders  → com.coastlinecode.kidarmor :: KidArmor | Ava's case file | Everything that's happened with the school, newest first. | Log something new | Record a meeting | Schedule a meeting | Save an email | Write or say a note | Get updates from teachers | TAP A CATEGORY TO FILTER | 0 Bullying | 0 IEP / 504
+ok   meeting reminders scheduled with Android  → pending: 2
+ok   a reminder notification shows on the phone
+ok   app reopens after being closed
+ok   records still there after reopening  → {"entries":2,"docs":1,"name":"Ava Test"} → {"entries":2,"docs":1,"name":"Ava Test"}
+ok   recording still plays-ready after reopening  → 86017 bytes
+ok   back button returns to Home from another screen  → add → home
+ok   back button closes an open file
+ok   back button on Home puts the app away without crashing  → pid 9191, on screen: com.google.android.apps.nexuslauncher
+ok   no app crashes
+ok   no script errors in the app
+
