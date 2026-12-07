@@ -33,3 +33,4 @@ jobs:
           for b in j.get("data",[]): print("BUILD",b["attributes"],"groups:",[g["id"] for g in b.get("relationships",{}).get("betaGroups",{}).get("data",[]) or []])
           for inc in j.get("included",[]): print("INCLUDED",inc["type"],inc.get("attributes"))
           PY
+# Mon Dec  7 19:26:24 UTC 2026
