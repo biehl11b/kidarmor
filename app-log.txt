@@ -1,0 +1,29 @@
+12-17 03:20:45.169  8265  8265 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:20:45.170  8265  8265 D AndroidRuntime: CheckJNI is OFF
+12-17 03:20:45.191  8265  8265 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-17 03:20:45.194  1641  1653 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000 on display 0
+12-17 03:20:45.197  8265  8265 D AndroidRuntime: Shutting down VM
+12-17 03:20:45.207  1641  5984 I ActivityManager: Start proc 8275:com.coastlinecode.kidarmor/u0a81 for activity com.coastlinecode.kidarmor/.MainActivity
+12-17 03:20:45.287  8275  8275 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-17 03:20:45.305  8275  8275 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-17 03:20:45.305  8275  8275 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-17 03:20:45.305  8275  8275 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-17 03:20:45.305  8275  8275 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-17 03:20:45.305  8275  8275 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-17 03:20:45.305  8275  8275 I art     :   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-17 03:20:45.349  8275  8275 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-17 03:20:45.353  8275  8296 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new (No such file or directory)
+12-17 03:20:45.353  8275  8296 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed (No such file or directory)
+12-17 03:20:45.367  8275  8275 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-17 03:20:45.433  8281  8281 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:20:45.434  8281  8281 D AndroidRuntime: CheckJNI is OFF
+12-17 03:20:45.470  8281  8281 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:20:45.486  8275  8275 D Capacitor: Starting BridgeActivity
+12-17 03:20:45.702  8275  8293 W cr_CrashFileManager: /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crash Reports does not exist or is not a directory
+12-17 03:20:46.242  1641  1662 I ActivityManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +1s45ms
+12-17 03:20:46.270  1641  1662 I WindowManager: Destroying surface Surface(name=Starting com.coastlinecode.kidarmor) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-17 03:20:46.882  8281  8281 D AndroidRuntime: Shutting down VM
+12-17 03:20:47.523  8344  8344 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:20:47.526  8344  8344 D AndroidRuntime: CheckJNI is OFF
+12-17 03:20:47.586  8344  8344 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:20:48.623  8344  8344 D AndroidRuntime: Shutting down VM
