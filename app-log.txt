@@ -1,0 +1,37 @@
+12-17 03:18:01.068  1800  2705 V installd: DexInv: --- END '/data/app/com.coastlinecode.kidarmor-3WX3bs8kzZfSUpySnPOk5Q==/base.apk' (success) ---
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-17 03:18:01.081  1912  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-17 03:18:01.138  2061  8491 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:18:01.149  2061  8491 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:18:01.154  2312  8546 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-17 03:18:01.571  2312  8546 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://YeVF6CJPJJWmjCiE831c6XKceX8XAY-AInz1hlIHUqhFfgc7KHx-bzqP6fPKFQUQyFCa-qmJsUNOZOUZSjfBOg==@com.coastlinecode.kidarmor/ was not found. Marking affiliation data as stale...
+12-17 03:18:03.147  1912  2363 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000
+12-17 03:18:03.192  1912  1945 I ActivityManager: Start proc 8573:com.coastlinecode.kidarmor/u0a149 for activity {com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}
+12-17 03:18:03.238  8573  8573 I chatty  : uid=10149(com.coastlinecode.kidarmor) identical 1 line
+12-17 03:18:03.307  8573  8573 I WebViewFactory: Loading com.google.android.webview version 74.0.3729.185 (code 373018568)
+12-17 03:18:03.358  8573  8573 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-17 03:18:03.391  8573  8573 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-17 03:18:03.483  1912  1945 I ActivityManager: Start proc 8602:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i8 for  {com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0}
+12-17 03:18:03.486  8573  8573 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crashpad: No such file or directory (2)
+12-17 03:18:03.486  8573  8573 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crashpad: No such file or directory (2)
+12-17 03:18:03.529  8592  8592 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:03.539  8592  8592 I AndroidRuntime: Using default boot image
+12-17 03:18:03.539  8592  8592 I AndroidRuntime: Leaving lock profiling enabled
+12-17 03:18:03.640  8573  8573 W RenderThread: type=1400 audit(0.0:243): avc: denied { write } for name="property_service" dev="tmpfs" ino=283 scontext=u:r:untrusted_app:s0:c149,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.coastlinecode.kidarmor
+12-17 03:18:03.714  8592  8592 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:03.720  8573  8573 D Capacitor: Starting BridgeActivity
+12-17 03:18:03.832  8602  8628 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-17 03:18:04.081  8573  8657 I chatty  : uid=10149(com.coastlinecode.kidarmor) Chrome_InProcGp identical 2 lines
+12-17 03:18:04.416  8573  8657 I chatty  : uid=10149(com.coastlinecode.kidarmor) Chrome_InProcGp identical 1 line
+12-17 03:18:04.428  1912  1943 I ActivityTaskManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +1s278ms
+12-17 03:18:05.159  8592  8592 D AndroidRuntime: Shutting down VM
+12-17 03:18:05.838  8677  8677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:05.848  8677  8677 I AndroidRuntime: Using default boot image
+12-17 03:18:05.848  8677  8677 I AndroidRuntime: Leaving lock profiling enabled
+12-17 03:18:05.939  8677  8677 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:07.832  8677  8677 D AndroidRuntime: Shutting down VM
