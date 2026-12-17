@@ -1,0 +1,173 @@
+info phone  → Android API 33, x86_64, screen 1080x2400, WebView 109.0.5414.123
+info first frame on screen (Android's launch time)  → 3316 ms
+info app in front  → topResumedActivity=ActivityRecord{d43c19b u0 com.coastlinecode.kidarmor/.MainActivity} t9}
+ok   Welcome screen shows (agree box on screen)  → after 17.7 s from tapping the icon (test phones are slower than real ones)
+ok   loads in a reasonable time  → 17.7 s
+info screen start-ups during first open  → web viewer ready before the first screen / onCreate restored=false / page check: url=https://localhost/ progress=100 size=1080x2209 shown=true attached=true parent=true content= / page check result: "ok"
+/home/runner/work/kidarmor/kidarmor/tests/android/store-check.py:147: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  go = next((nd for nd in nodes(root) if nd.get("resource-id") == "agGo"), None) or find(root, r"^Continue")
+ok   checking the box turns on Continue  → enabled
+ok   Continue opens the app  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1 | Add your child and school, and set a 
+ok   'Show me how it works' starts the tour  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   the tour's Next button works  → KidArmor | KidArmor home | Only on this phone | This is a made-up example family. | Look around as much as you like. Nothing here is real. | Leave the example |
+ok   skipping the tour goes to setup  → KidArmor | KidArmor home | Only on this phone | Welcome to KidArmor | A private, organized record of what happens at school. Everything stays on this phone. | 1
+ok   app still running  → pid 3771
+info cold start 5 screen  → in front: topResumedActivity=ActivityRecord{e7466cc u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity} t8} | pid none | text: Thu, Dec 17 Thu, Dec 17 | Gmail Gmail | Photos Photos | YouTube YouTube | Home | Phone Phone | Messages Messages | Chrome Chrome | KidArmor Predicted app: KidArmor | Search | Google app | Voice search
+---- cold start 5 stayed blank; phone log (filtered) ----
+12-17 03:17:37.297 W/ActivityManager(  483): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1346)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:4923)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActiveServices.killServicesLocked(ActiveServices.java:5441)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActivityManagerService.cleanUpApplicationRecordLocked(ActivityManagerService.java:12441)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActivityManagerService.handleAppDiedLocked(ActivityManagerService.java:3246)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActivityManagerService.appDiedLocked(ActivityManagerService.java:3353)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(ActivityManagerService.java:1478)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at android.os.IBinder$DeathRecipient.binderDied(IBinder.java:317)
+12-17 03:17:37.297 W/ActivityManager(  483): 	at android.os.BinderProxy.sendDeathNotice(BinderProxy.java:704)
+12-17 03:17:37.303 I/ActivityManager(  483): Killing 7299:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a174i5 (adj 900): isolated not needed
+12-17 03:17:37.306 W/ActivityTaskManager(  483): Force removing ActivityRecord{6252cc6 u0 com.coastlinecode.kidarmor/.MainActivity} t14}: app died, no saved state
+12-17 03:17:37.310 W/InputManager-JNI(  483): Input channel object '3a3f223 Splash Screen com.coastlinecode.kidarmor (client)' was disposed without first being removed with the input manager!
+12-17 03:17:37.313 D/AndroidRuntime( 7408): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:37.360 I/AndroidRuntime( 7408): Using default boot image
+12-17 03:17:37.360 I/AndroidRuntime( 7408): Leaving lock profiling enabled
+12-17 03:17:37.382 W/ActivityManager(  483): setHasOverlayUi called on unknown pid: 7275
+12-17 03:17:37.385 I/ActivityManager(  483): Process com.google.android.gms (pid 1230) has died: fg  BTOP
+12-17 03:17:37.398 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 1109714ms for connection
+12-17 03:17:37.399 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 1149714ms for connection
+12-17 03:17:37.399 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 1189714ms for start-requested
+12-17 03:17:37.399 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 1229714ms for connection
+12-17 03:17:37.399 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 1269713ms for start-requested
+12-17 03:17:37.399 W/ActivityManager(  483): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 1309713ms for connection
+12-17 03:17:37.414 V/ActivityManager(  483): Got obituary of 1052:com.google.android.gms.persistent
+12-17 03:17:37.414 W/ActivityManager(  483): Slow operation: 164ms so far, now at startProcess: asking zygote to start proc
+12-17 03:17:37.430 W/ActivityManager(  483): Slow operation: 180ms so far, now at startProcess: returned from zygote!
+12-17 03:17:37.430 W/ActivityManager(  483): Slow operation: 180ms so far, now at startProcess: done updating battery stats
+12-17 03:17:37.430 W/ActivityManager(  483): Slow operation: 180ms so far, now at startProcess: building log message
+12-17 03:17:37.430 I/ActivityManager(  483): Start proc 7421:com.google.android.gms.persistent/u0a119 for content provider {com.google.android.gms/com.google.android.gms.chimera.container.GmsModuleProvider}
+12-17 03:17:37.430 W/ActivityManager(  483): Slow operation: 180ms so far, now at startProcess: starting to update pids map
+12-17 03:17:37.430 W/ActivityManager(  483): Slow operation: 180ms so far, now at startProcess: done updating pids map
+12-17 03:17:37.785 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 29613ms for other
+12-17 03:17:37.795 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 69613ms for other
+12-17 03:17:37.795 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 109613ms for other
+12-17 03:17:37.795 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 149613ms for other
+12-17 03:17:37.795 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 189613ms for other
+12-17 03:17:37.795 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 229613ms for other
+12-17 03:17:38.107 D/AndroidRuntime( 7408): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:38.415 W/ActivityTaskManager(  483): Activity transferring splash screen timeout for ActivityRecord{6252cc6 u0 com.coastlinecode.kidarmor/.MainActivity} t-1 f}} state 0
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 8818ms for mem-pressure-event
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 28818ms for mem-pressure-event
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 48818ms for mem-pressure-event
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 68818ms for mem-pressure-event
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 88818ms for mem-pressure-event
+12-17 03:17:38.581 W/ActivityManager(  483): Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 108818ms for mem-pressure-event
+12-17 03:17:38.663 I/ActivityManager(  483): Start proc 7531:com.google.android.gms/u0a119 for service {com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}
+12-17 03:17:38.888 W/ActivityManager(  483): Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-17 03:17:38.893 W/ActivityManager(  483): Unbind failed: could not find connection for android.os.BinderProxy@5e7298
+12-17 03:17:39.149 D/AndroidRuntime( 7408): Shutting down VM
+12-17 03:17:39.932 I/cr_CronetLibraryLoader( 7421): Cronet version: 113.0.5672.51, arch: x86_64
+12-17 03:17:40.640 D/AndroidRuntime( 7678): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:40.649 I/AndroidRuntime( 7678): Using default boot image
+12-17 03:17:40.649 I/AndroidRuntime( 7678): Leaving lock profiling enabled
+12-17 03:17:40.781 D/AndroidRuntime( 7678): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:41.808 D/AndroidRuntime( 7678): Shutting down VM
+12-17 03:17:43.258 D/AndroidRuntime( 7707): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:43.265 I/AndroidRuntime( 7707): Using default boot image
+12-17 03:17:43.265 I/AndroidRuntime( 7707): Leaving lock profiling enabled
+12-17 03:17:43.375 D/AndroidRuntime( 7707): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:44.458 D/AndroidRuntime( 7707): Shutting down VM
+12-17 03:17:46.055 D/AndroidRuntime( 7856): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:46.063 I/AndroidRuntime( 7856): Using default boot image
+12-17 03:17:46.063 I/AndroidRuntime( 7856): Leaving lock profiling enabled
+12-17 03:17:46.202 D/AndroidRuntime( 7856): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:47.263 D/AndroidRuntime( 7856): Shutting down VM
+12-17 03:17:48.800 D/AndroidRuntime( 7904): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:48.804 I/AndroidRuntime( 7904): Using default boot image
+12-17 03:17:48.804 I/AndroidRuntime( 7904): Leaving lock profiling enabled
+12-17 03:17:48.846 W/ActivityManager(  483): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-17 03:17:48.885 D/AndroidRuntime( 7904): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:49.905 D/AndroidRuntime( 7904): Shutting down VM
+12-17 03:17:51.325 D/AndroidRuntime( 7935): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:51.329 I/AndroidRuntime( 7935): Using default boot image
+12-17 03:17:51.329 I/AndroidRuntime( 7935): Leaving lock profiling enabled
+12-17 03:17:51.432 D/AndroidRuntime( 7935): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:52.106 I/ActivityManager(  483): Start proc 7950:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:17:52.220 I/AndroidRuntime( 7950): VM exiting with result code 0, cleanup skipped.
+12-17 03:17:52.226 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 7950) has died: fg  RCVR
+12-17 03:17:52.335 I/ActivityManager(  483): Start proc 7971:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:17:52.526 D/AndroidRuntime( 7935): Shutting down VM
+12-17 03:17:52.529 I/AndroidRuntime( 7971): VM exiting with result code 0, cleanup skipped.
+12-17 03:17:52.536 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 7971) has died: fg  RCVR
+12-17 03:17:52.575 I/ActivityManager(  483): Start proc 7989:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:17:52.637 I/AndroidRuntime( 7989): VM exiting with result code 0, cleanup skipped.
+12-17 03:17:52.642 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 7989) has died: fg  RCVR
+12-17 03:17:52.650 I/ActivityManager(  483): Start proc 8009:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:17:52.682 I/AndroidRuntime( 8009): VM exiting with result code 0, cleanup skipped.
+12-17 03:17:52.688 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 8009) has died: fg  RCVR
+12-17 03:17:53.984 D/AndroidRuntime( 8036): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:53.991 I/AndroidRuntime( 8036): Using default boot image
+12-17 03:17:53.991 I/AndroidRuntime( 8036): Leaving lock profiling enabled
+12-17 03:17:54.146 D/AndroidRuntime( 8036): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:55.231 D/AndroidRuntime( 8036): Shutting down VM
+12-17 03:17:56.640 D/AndroidRuntime( 8057): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:56.645 I/AndroidRuntime( 8057): Using default boot image
+12-17 03:17:56.645 I/AndroidRuntime( 8057): Leaving lock profiling enabled
+12-17 03:17:56.740 D/AndroidRuntime( 8057): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:17:57.779 D/AndroidRuntime( 8057): Shutting down VM
+12-17 03:17:58.976 I/ActivityManager(  483): Start proc 8110:com.google.android.apps.messaging:rcs/u0a113 for service {com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService}
+12-17 03:17:59.249 D/AndroidRuntime( 8126): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:17:59.252 I/AndroidRuntime( 8126): Using default boot image
+12-17 03:17:59.252 I/AndroidRuntime( 8126): Leaving lock profiling enabled
+12-17 03:17:59.423 D/AndroidRuntime( 8126): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:00.480 D/AndroidRuntime( 8126): Shutting down VM
+12-17 03:18:01.902 D/AndroidRuntime( 8225): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:01.904 I/AndroidRuntime( 8225): Using default boot image
+12-17 03:18:01.905 I/AndroidRuntime( 8225): Leaving lock profiling enabled
+12-17 03:18:01.986 D/AndroidRuntime( 8225): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:03.010 D/AndroidRuntime( 8225): Shutting down VM
+12-17 03:18:04.431 D/AndroidRuntime( 8244): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:04.434 I/AndroidRuntime( 8244): Using default boot image
+12-17 03:18:04.434 I/AndroidRuntime( 8244): Leaving lock profiling enabled
+12-17 03:18:04.535 D/AndroidRuntime( 8244): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:05.576 D/AndroidRuntime( 8244): Shutting down VM
+12-17 03:18:06.259 I/ActivityManager(  483): Start proc 8262:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:18:06.423 I/AndroidRuntime( 8262): VM exiting with result code 0, cleanup skipped.
+12-17 03:18:06.437 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 8262) has died: fg  RCVR
+12-17 03:18:06.489 I/ActivityManager(  483): Start proc 8283:com.google.android.apps.maps:server_recovery_process/u0a143 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-17 03:18:06.578 I/AndroidRuntime( 8283): VM exiting with result code 0, cleanup skipped.
+12-17 03:18:06.583 I/ActivityManager(  483): Process com.google.android.apps.maps:server_recovery_process (pid 8283) has died: fg  RCVR
+12-17 03:18:07.081 D/AndroidRuntime( 8302): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:07.090 I/AndroidRuntime( 8302): Using default boot image
+12-17 03:18:07.090 I/AndroidRuntime( 8302): Leaving lock profiling enabled
+12-17 03:18:07.254 D/AndroidRuntime( 8302): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:08.306 D/AndroidRuntime( 8302): Shutting down VM
+12-17 03:18:09.751 D/AndroidRuntime( 8340): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:09.753 I/AndroidRuntime( 8340): Using default boot image
+12-17 03:18:09.753 I/AndroidRuntime( 8340): Leaving lock profiling enabled
+12-17 03:18:09.859 D/AndroidRuntime( 8340): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:10.890 D/AndroidRuntime( 8340): Shutting down VM
+12-17 03:18:12.275 D/AndroidRuntime( 8367): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:12.278 I/AndroidRuntime( 8367): Using default boot image
+12-17 03:18:12.278 I/AndroidRuntime( 8367): Leaving lock profiling enabled
+12-17 03:18:12.353 D/AndroidRuntime( 8367): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:13.369 D/AndroidRuntime( 8367): Shutting down VM
+12-17 03:18:14.765 D/AndroidRuntime( 8386): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:14.768 I/AndroidRuntime( 8386): Using default boot image
+12-17 03:18:14.768 I/AndroidRuntime( 8386): Leaving lock profiling enabled
+12-17 03:18:14.870 D/AndroidRuntime( 8386): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:15.926 D/AndroidRuntime( 8386): Shutting down VM
+12-17 03:18:17.361 D/AndroidRuntime( 8404): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:17.365 I/AndroidRuntime( 8404): Using default boot image
+12-17 03:18:17.365 I/AndroidRuntime( 8404): Leaving lock profiling enabled
+12-17 03:18:17.459 D/AndroidRuntime( 8404): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:18.505 D/AndroidRuntime( 8404): Shutting down VM
+12-17 03:18:21.006 D/AndroidRuntime( 8452): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 03:18:21.008 I/AndroidRuntime( 8452): Using default boot image
+12-17 03:18:21.008 I/AndroidRuntime( 8452): Leaving lock profiling enabled
+12-17 03:18:21.086 D/AndroidRuntime( 8452): Calling main entry com.android.commands.uiautomator.Launcher
+12-17 03:18:22.108 D/AndroidRuntime( 8452): Shutting down VM
+---- end ----
+ok   first open after a fresh install, 3 more times  → 10.8s, 9.8s, 5.2s
+FAIL opens every time (5 more cold starts)  → 7.7s, 5.1s, 5.3s, 7.2s, BLANK
+info cold start, slowest / typical  → 7.7 s / 7.2 s
+ok   no crashes
+ok   no script errors
+Store version on Android API 33 (1080x2400): 11 passed, 1 failed
