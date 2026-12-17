@@ -1190,7 +1190,7 @@ $("#entryForm").onsubmit=e=>{e.preventDefault();readFields();
   const entry={...vals,kind,id:was||String(Date.now())};
   const i=state.entries.findIndex(x=>x.id===entry.id);if(i>=0)state.entries[i]=entry;else state.entries.push(entry);
   removedFiles.forEach(delFile);pendingFiles=[];removedFiles=[];save();
-  toast(was?"Changes saved":"Saved to your case file");editing=null;filter="all";query="";$("#search").value="";resetForm();show("home")};
+  toast(was?"Changes saved":"Saved to your case file");editing=null;filter="all";query="";$("#search").value="";resetForm();show("home");if(!was){rateGood();setTimeout(maybeAskRating,2500)}};
 
 /* ---------- PLAN ---------- */
 function renderPlan(){renderDeadlines();try{renderAccScan()}catch(e){}const p=state.plan;$("#p-type").value=p.type||"";$("#p-start").value=p.start||"";$("#p-review").value=p.review||"";$("#p-reeval").value=p.reeval||"";$("#p-cm").value=p.cm||"";$("#p-cmemail").value=p.cmemail||"";
@@ -1557,7 +1557,7 @@ $("#l-cc").oninput=updateEmail;$("#l-bcc").onchange=updateEmail;
 $("#l-kind").onchange=()=>{$("#l-extra").value="";renderLetter();defaultCc();updateEmail()};$("#l-scope").onchange=renderLetter;
 $("#l-to").onchange=()=>{letterTo=$("#l-to").value;renderLetter();defaultCc();updateEmail()};$("#l-other").oninput=updateEmail;
 $("#copyAddr").onclick=()=>{const a=$("#l-toaddr").textContent;navigator.clipboard.writeText(a).then(()=>toast("Email address copied")).catch(()=>{const r=document.createRange();r.selectNodeContents($("#l-toaddr"));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Address selected. Use your phone's Copy button.")})};
-function letterSent(k){if(k==="records")setTimeout(()=>addDeadline("records"),2600);if(k==="eval")setTimeout(()=>addDeadline("evalreq"),2600)}
+function letterSent(k){rateGood();if(k==="records")setTimeout(()=>addDeadline("records"),2600);if(k==="eval")setTimeout(()=>addDeadline("evalreq"),2600)}
 $("#emailBtn").onclick=()=>{toast("Opening your email app…");const k=$("#l-kind").value;letterSent(k);if(k==="recnotice"&&!state.example&&!state.readOnly){const m=(state.upcoming||[]).find(x=>x.id===$("#l-meeting").value);if(m&&!m.noticeSent){m.noticeSent=new Date().toISOString();save()}}if(k==="recap"&&!state.example&&!state.readOnly){const m=state.entries.find(e=>e.id===$("#l-meeting").value);if(m&&!m.recapSent){m.recapSent=true;save()}}};$("#l-meeting").onchange=renderLetter;$("#l-days").onchange=renderLetter;$("#l-extra").oninput=renderLetter;
 $("#copyLetter").onclick=()=>{const t=$("#letter").textContent,k=$("#l-kind").value;
   navigator.clipboard.writeText(t).then(()=>{toast(k==="binder"||k==="analysis"?"Summary copied":"Copied. Paste it into an email to the school.");letterSent(k);
