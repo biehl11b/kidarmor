@@ -1,0 +1,88 @@
+12-17 03:12:45.877   518   548 I ActivityManager: Start proc 2795:com.google.android.webview:webview_service/u0a133 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-17 03:12:46.063   518   548 I ActivityManager: Start proc 2837:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0:0}
+12-17 03:12:46.221   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-17 03:12:46.221   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-17 03:12:46.221   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-17 03:12:46.252  2663  2818 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-17 03:12:46.598  2837  2837 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-17 03:12:46.864   518   548 I ActivityManager: Start proc 2964:com.android.chrome/u0a150 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-17 03:12:47.114  2663  2663 D Capacitor: Starting BridgeActivity
+12-17 03:12:47.203  2663  2663 D Capacitor: Registering plugin instance: CapacitorCookies
+12-17 03:12:47.209  2663  2663 D Capacitor: Registering plugin instance: WebView
+12-17 03:12:47.211  2663  2663 D Capacitor: Registering plugin instance: CapacitorHttp
+12-17 03:12:47.214  2663  2663 D Capacitor: Registering plugin instance: SystemBars
+12-17 03:12:47.220  2663  2663 D Capacitor: Registering plugin instance: KaTranscribe
+12-17 03:12:47.228  2663  2663 D Capacitor: Registering plugin instance: InAppReview
+12-17 03:12:47.235  2663  2663 D Capacitor: Registering plugin instance: SpeechRecognition
+12-17 03:12:47.237  2663  2663 D Capacitor: Registering plugin instance: App
+12-17 03:12:47.238  2663  2663 D Capacitor: Registering plugin instance: Filesystem
+12-17 03:12:47.240  2663  2663 D Capacitor: Registering plugin instance: LocalNotifications
+12-17 03:12:47.257  2663  2663 D Capacitor: Registering plugin instance: Share
+12-17 03:12:47.260  2663  2663 D Capacitor: Registering plugin instance: SplashScreen
+12-17 03:12:47.263  2663  2663 D Capacitor: Registering plugin instance: StatusBar
+12-17 03:12:47.276  2663  2663 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-17 03:12:47.276  2663  2663 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-17 03:12:47.279  2663  2663 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-17 03:12:47.279  2663  2663 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-17 03:12:47.279  2663  2663 D Capacitor: Registering plugin instance: NativeBiometric
+12-17 03:12:47.281  2663  2663 D Capacitor: Registering plugin instance: CapacitorCalendar
+12-17 03:12:47.413  2663  2663 W Capacitor: Unable to read file at path public/plugins
+12-17 03:12:47.428  2663  2663 D Capacitor: Loading app at https://localhost
+12-17 03:12:47.641  2663  2818 D Capacitor: Handling local request: https://localhost/
+12-17 03:12:47.656  2663  2663 D Capacitor: App started
+12-17 03:12:47.668  2663  2663 D Capacitor/AppPlugin: Firing change: true
+12-17 03:12:47.671  2663  2663 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-17 03:12:47.671  2663  2663 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-17 03:12:47.730  2663  2663 V Capacitor/NativeBiometric: Notifying listeners for event biometryChange
+12-17 03:12:47.730  2663  2663 D Capacitor/NativeBiometric: No listeners found for event biometryChange
+12-17 03:12:47.730  2663  2663 D Capacitor: App resumed
+12-17 03:12:48.036  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/capacitor.js
+12-17 03:12:48.091  2663  2663 I Capacitor/SpeechRecognition: Instantiated SpeechRecognizer in load()
+12-17 03:12:48.390  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/fonts.css
+12-17 03:12:48.918  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/source-sans-3-latin-400-normal.woff2
+12-17 03:12:48.924  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/source-sans-3-latin-600-normal.woff2
+12-17 03:12:48.932  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/bricolage-grotesque-latin-800-normal.woff2
+12-17 03:12:48.938  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/source-sans-3-latin-700-normal.woff2
+12-17 03:12:49.055  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:49.055  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:49.212  2663  2819 D Capacitor: Handling local request: https://localhost/vendor/fonts/bricolage-grotesque-latin-600-normal.woff2
+12-17 03:12:49.216  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:49.216  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:49.228  2663  2663 I Capacitor/Console: File: https://localhost/ - Line 3936 - Msg: KA_NATIVE_OK {"registerPlugin":true,"plugins":["App","CapacitorCalendar","CapacitorCookies","CapacitorHttp","Filesystem","InAppReview","KaTranscribe","LocalNotifications","NativeBiometric","Share","SpeechRecognition","SplashScreen","StatusBar","SystemBars","WebView"]}
+12-17 03:12:49.228  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:49.229  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400380, pluginId: SplashScreen, methodName: hide
+12-17 03:12:49.229  2663  2663 V Capacitor: callback: 69400380, pluginId: SplashScreen, methodName: hide, methodData: {}
+12-17 03:12:49.229  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:49.230  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400381, pluginId: LocalNotifications, methodName: checkPermissions
+12-17 03:12:49.230  2663  2663 V Capacitor: callback: 69400381, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-17 03:12:49.230  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:49.230  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400382, pluginId: KaTranscribe, methodName: available
+12-17 03:12:49.235  2663  2663 V Capacitor: callback: 69400382, pluginId: KaTranscribe, methodName: available, methodData: {}
+12-17 03:12:49.235  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:49.236  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400383, pluginId: App, methodName: addListener
+12-17 03:12:49.236  2663  2663 V Capacitor: callback: 69400383, pluginId: App, methodName: addListener, methodData: {"eventName":"appUrlOpen"}
+12-17 03:12:49.236  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:49.236  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400384, pluginId: App, methodName: addListener
+12-17 03:12:49.236  2663  2663 V Capacitor: callback: 69400384, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-17 03:12:49.240  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:49.241  2837  3172 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-17 03:12:50.095  2663  2819 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-17 03:12:50.096  2663  2663 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-17 03:12:50.100  2663  2663 I Capacitor/Console: File:  - Line 333 - Msg: {"display":"prompt"}
+12-17 03:12:50.110  2663  2663 I Capacitor/Console: File:  - Line 333 - Msg: {"google":true,"supported":true,"api":34,"service":true,"onDevice":true}
+12-17 03:12:51.777   518   548 I ActivityManager: Start proc 3451:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-17 03:12:52.228  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:52.229  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400385, pluginId: LocalNotifications, methodName: checkPermissions
+12-17 03:12:52.229  2663  2663 V Capacitor: callback: 69400385, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-17 03:12:52.245  2663  2663 I Capacitor/Console: File:  - Line 333 - Msg: {"display":"prompt"}
+12-17 03:12:53.745  3451  3587 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-17 03:12:54.234  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:54.236  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400386, pluginId: Filesystem, methodName: rmdir
+12-17 03:12:54.236  2663  2663 V Capacitor: callback: 69400386, pluginId: Filesystem, methodName: rmdir, methodData: {"path":"kidarmor-out","directory":"CACHE","recursive":true}
+12-17 03:12:54.236  2663  2663 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-17 03:12:54.241  2663  2663 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 69400387, pluginId: Filesystem, methodName: rmdir
+12-17 03:12:54.241  2663  2663 V Capacitor: callback: 69400387, pluginId: Filesystem, methodName: rmdir, methodData: {"path":"kidarmor-tx","directory":"CACHE","recursive":true}
+12-17 03:12:54.400  2663  2663 D Capacitor: Sending plugin error: {"save":false,"callbackId":"69400387","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-tx\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+12-17 03:12:54.427  2663  2663 D Capacitor: Sending plugin error: {"save":false,"callbackId":"69400386","pluginId":"Filesystem","methodName":"rmdir","success":false,"error":{"message":"'rmdir' failed because file at '\/data\/user\/0\/com.coastlinecode.kidarmor\/cache\/kidarmor-out\/' does not exist.","code":"OS-PLUG-FILE-0008"}}
+12-17 03:12:54.428  2663  2663 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-17 03:12:54.428  2663  2663 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
