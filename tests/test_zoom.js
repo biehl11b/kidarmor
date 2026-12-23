@@ -1,0 +1,35 @@
+// The phone app turns off page pinch zoom (user-scalable=no), so the photo/PDF viewer has its own zoom.
+// Opens the doctor report PDF on a touch phone screen and checks the + / - buttons, double-tap and two-finger pinch.
+const { chromium } = require("playwright");const fs=require("fs");
+const html=fs.readFileSync(process.env.KA_FILE||__dirname+"/../native/src/app.html","utf8");const pdflib=fs.readFileSync("/opt/npm-tools/node_modules/pdf-lib/dist/pdf-lib.min.js");
+const page_='<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><style>[hidden]{display:none!important}</style></head><body>'+html+"</body></html>";
+const ok=(n,c,x="")=>{console.log((c?"  ok   ":"  FAIL ")+n+(x?"  → "+x:""));if(!c)process.exitCode=1};
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});const p=await ctx.newPage();const errs=[];p.on("pageerror",e=>errs.push(e.message));
+await p.addInitScript(()=>{window.__kaSkipTerms=true;window.__kaSkipWizard=true});
+await p.route("https://fonts.googleapis.com/**",r=>r.fulfill({body:"",contentType:"text/css"}));await p.route("https://kidarmor.example/vendor/**",r=>r.fulfill({path:__dirname+"/../vendor/"+r.request().url().split("/vendor/")[1].split("?")[0],contentType:/\.m?js$/.test(r.request().url())?"application/javascript":undefined}));
+await p.route("https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/**",r=>r.fulfill({body:pdflib,contentType:"application/javascript"}));
+await p.route("https://kidarmor.example/",r=>r.fulfill({body:page_,contentType:"text/html"}));await p.goto("https://kidarmor.example/");
+await p.evaluate(()=>{state.child={name:"Libby Biehl",grade:"10",school:"PCHS",parent:"Tara Biehl"};state.entries.push({id:"i1",kind:"incident",date:daysAgo(20),desc:"Pushed on the bus.",files:[],parentNote:""});save()});
+await p.click('nav.tabs button[data-v="reports"]');
+await p.click("#hlAdd");await p.fill("#hlDate",await p.evaluate(()=>daysAgo(40)));await p.fill("#hlWhat","Started medication, 10 mg");await p.fill("#hlNote","More focused in the morning");await p.click("#hlSave");
+await p.click("#rpShare");await p.fill("#drName","Dr. Abaham");await p.selectOption("#drWho","Psychiatrist");await p.click("#drGo");
+await p.waitForSelector(".viewer canvas",{timeout:30000});await p.waitForSelector(".viewer .vzoom",{timeout:30000});
+const W=()=>p.evaluate(()=>document.querySelector(".viewer canvas").getBoundingClientRect().width);
+const w1=await W();ok("zoom buttons show on the PDF",await p.isVisible("#vzin")&&await p.isVisible("#vzout"));
+await p.screenshot({path:__dirname+"/zoom-1.png"});
+await p.tap("#vzin");const w2=await W();ok("+ makes the page bigger",w2>w1*1.4,w1.toFixed(0)+" → "+w2.toFixed(0));
+const sc=await p.evaluate(()=>{const b=document.querySelector(".viewer .vbody");b.scrollLeft=9999;return {l:b.scrollLeft,max:b.scrollWidth-b.clientWidth}});ok("can scroll side to side when zoomed",sc.l>50&&sc.max>50,JSON.stringify(sc));
+await p.evaluate(()=>{document.querySelector(".viewer .vbody").scrollLeft=0});const left=await p.evaluate(()=>document.querySelector(".viewer canvas").getBoundingClientRect().left);ok("left edge of the page isn't cut off",left>=0,left.toFixed(0));
+await p.tap("#vzin");await p.tap("#vzin");await p.tap("#vzin");const w3=await W();ok("zoom stops at 3x",Math.abs(w3-w1*3)<2,w3.toFixed(0));
+await p.tap("#vzout");await p.tap("#vzout");await p.tap("#vzout");await p.tap("#vzout");const w4=await W();ok("- goes back to fit the screen",Math.abs(w4-w1)<1,w4.toFixed(0));
+await p.screenshot({path:__dirname+"/zoom-0.png"});
+const cv=await p.evaluate(()=>{const r=document.querySelector(".viewer canvas").getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+150}});
+await p.touchscreen.tap(cv.x,cv.y);await p.waitForTimeout(80);await p.touchscreen.tap(cv.x,cv.y);await p.waitForTimeout(100);const w5=await W();ok("double-tap zooms in",w5>w1*1.8,w5.toFixed(0));
+await p.touchscreen.tap(cv.x,cv.y);await p.waitForTimeout(80);await p.touchscreen.tap(cv.x,cv.y);await p.waitForTimeout(100);ok("double-tap again zooms back out",Math.abs(await W()-w1)<1);
+const cdp=await ctx.newCDPSession(p);const T=(type,pts)=>cdp.send("Input.dispatchTouchEvent",{type,touchPoints:pts.map((q,i)=>({x:q[0],y:q[1],id:i}))});
+await T("touchStart",[[cv.x-40,cv.y],[cv.x+40,cv.y]]);for(let i=1;i<=8;i++)await T("touchMove",[[cv.x-40-i*10,cv.y],[cv.x+40+i*10,cv.y]]);await T("touchEnd",[]);
+const w6=await W();ok("two-finger pinch zooms in",w6>w1*1.8,w6.toFixed(0)+" (fit "+w1.toFixed(0)+")");
+await p.screenshot({path:__dirname+"/zoom-2.png"});
+const sharp=await p.evaluate(()=>{const c=document.querySelector(".viewer canvas");return c.width/c.getBoundingClientRect().width});ok("page drawn sharp enough to read when zoomed",sharp>=1,sharp.toFixed(2)+" pixels per point");
+await p.click("#vclose");ok("Close still works",!(await p.$(".viewer")));
+ok("no script errors",!errs.length,errs.join("|"));await b.close()})().catch(e=>{console.log("  FAIL",e.message);process.exit(1)});

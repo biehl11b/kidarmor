@@ -1,6 +1,7 @@
 # KidArmor: next update and upkeep
 
 ## To do in the next update (noted Nov 30, 2026)
+- Zoom in the photo/PDF viewer (Dec 23, 2026, from Tara: the doctor report wouldn't zoom). The phone app turns off page pinch zoom, so the viewer now has its own: pinch, double-tap, and - / + buttons (up to 3x). Short PDFs are drawn sharper so zoomed text stays readable. The viewer's top bar is now solid. Test: tests/test_zoom.js. Check on a real iPhone and Android after the build.
 - "Could my child qualify for an IEP?" (Dec 11, 2026, Josh): fold-out list on the Resources tab with the IDEA categories in plain words (plus developmental delay), "a diagnosis alone isn't enough," and a button to the evaluation letter. Says only the evaluation team decides; KidArmor never says a child qualifies. Spanish too. Test: tests/test_qualify.js. Next idea: scan an evaluation and point out terms to ask about (same rule: never say "qualifies").
 - Letter dropdown wording (Dec 11, 2026, from Tara): "Part of the plan wasn't provided" is now "Concerns Regarding Consistent Implementation of 504/IEP Accommodations" (Spanish too). In native/src/app.html; ships with the next build.
 - Log kinds (Dec 11, 2026, Josh): "IEP / 504 plan not followed" -> "IEP/504"; "Talked with the teacher or school" -> "Talk/Text". New kinds: Email or text, Physical communication, Notes for provider (doctor/therapist/counselor). Emails and papers count as contacts and get follow-up reminders. Test: tests/test_kinds.js.
