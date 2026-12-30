@@ -1,0 +1,59 @@
+12-30 02:42:34.371  1637  3346 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000
+12-30 02:42:34.403  1637  2392 I ActivityManager: Start proc 6504:com.coastlinecode.kidarmor/u0a80 for activity com.coastlinecode.kidarmor/.MainActivity
+12-30 02:42:34.463  6504  6504 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-30 02:42:34.475  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.475  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.475  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.475  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.476  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.476  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.476  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.476  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.476  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.476  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.476  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.477  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.477  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.477  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.477  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.477  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-30 02:42:34.477  6504  6504 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-30 02:42:34.477  6504  6504 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-30 02:42:34.477  6504  6504 I zygote64:   at void com.coastlinecode.kidarmor.KidArmorApp.onCreate() (KidArmorApp.java:21)
+12-30 02:42:34.506  1813  5800 W asset   : Asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk is neither a directory nor file (type=1).
+12-30 02:42:34.506  1813  5800 E ResourcesManager: failed to add asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk
+12-30 02:42:34.506  1813  5800 W PackageManager: Failure retrieving resources for com.coastlinecode.kidarmor
+12-30 02:42:34.506  1813  5800 W asset   : Asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk is neither a directory nor file (type=1).
+12-30 02:42:34.506  1813  5800 E ResourcesManager: failed to add asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk
+12-30 02:42:34.506  1813  5800 W PackageManager: Failure retrieving resources for com.coastlinecode.kidarmor
+12-30 02:42:34.507  1813  5800 W asset   : Asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk is neither a directory nor file (type=1).
+12-30 02:42:34.507  1813  5800 E ResourcesManager: failed to add asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk
+12-30 02:42:34.507  1813  5800 W PackageManager: Failure retrieving resources for com.coastlinecode.kidarmor
+12-30 02:42:34.507  1813  5800 W asset   : Asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk is neither a directory nor file (type=1).
+12-30 02:42:34.507  1813  5800 E ResourcesManager: failed to add asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk
+12-30 02:42:34.507  1813  5800 W PackageManager: Failure retrieving resources for com.coastlinecode.kidarmor
+12-30 02:42:34.507  1813  5800 W asset   : Asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk is neither a directory nor file (type=1).
+12-30 02:42:34.507  1813  5800 E ResourcesManager: failed to add asset path /data/app/com.coastlinecode.kidarmor-2U7UKf3CTb96oG8RyltRAw==/base.apk
+12-30 02:42:34.507  1813  5800 W PackageManager: Failure retrieving resources for com.coastlinecode.kidarmor
+12-30 02:42:34.510  6504  6527 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed_new (No such file or directory)
+12-30 02:42:34.510  6504  6527 E cr_VariationsUtils: Failed reading seed file "/data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed": /data/user/0/com.coastlinecode.kidarmor/app_webview/variations_seed (No such file or directory)
+12-30 02:42:34.511  6504  6504 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-30 02:42:34.523  6504  6504 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-30 02:42:34.536  1637  2397 I ActivityManager: Start proc 6530:com.android.chrome:sandboxed_process0/u0i8 for webview_service com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0
+12-30 02:42:34.596  6504  6504 I chatty  : uid=10080(u0_a80) com.coastlinecode.kidarmor identical 2 lines
+12-30 02:42:34.599  6504  6504 I chatty  : uid=10080(u0_a80) com.coastlinecode.kidarmor identical 2 lines
+12-30 02:42:34.602  6504  6504 I chatty  : uid=10080(u0_a80) com.coastlinecode.kidarmor identical 2 lines
+12-30 02:42:34.627  6504  6504 D Capacitor: Starting BridgeActivity
+12-30 02:42:34.648  6504  6504 I chatty  : uid=10080(u0_a80) com.coastlinecode.kidarmor identical 2 lines
+12-30 02:42:34.693  6509  6509 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 02:42:34.731  6530  6559 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-30 02:42:34.756  6509  6509 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 02:42:34.776  6504  6524 W cr_CrashFileManager: /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crash Reports does not exist or is not a directory
+12-30 02:42:35.663  1637  1674 I ActivityManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +1s271ms
+12-30 02:42:35.696  1399  1424 E SurfaceFlinger: Failed to find layer (Splash Screen com.coastlinecode.kidarmor#0) in layer parent (no-parent).
+12-30 02:42:37.564  6509  6509 D AndroidRuntime: Shutting down VM
