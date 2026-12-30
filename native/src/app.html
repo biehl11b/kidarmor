@@ -919,7 +919,7 @@ const SAMPLE={example:true,
   docs:[{id:"d1",name:"504 plan (signed)",date:daysAgo(160),files:[]},{id:"d2",name:"Doctor's letter",date:daysAgo(190),files:[]},{id:"d3",name:"1st quarter report card",date:daysAgo(9),files:[]}],
   entries:[
     {id:"e1",kind:"incident",date:daysAgo(30),time:"07:40",place:"School bus, route 14",types:["Verbal"],sev:"low",desc:"Two 8th graders called Jordan names the whole ride and told other kids not to sit with him.",involved:"Two 8th grade boys",witnesses:"Bus driver, several riders",injury:"None",reported:"",files:[]},
-    {id:"e2",kind:"missed",date:daysAgo(24),vtype:ACC,classname:"Math",accom:"a1",staff:"Mrs. Owens",desc:"Unit test was collected at the bell. Jordan was told extended time 'wasn't possible today.'",impact:"Scored 58%, couldn't finish the last page",reported:"Emailed Mrs. Owens",repdate:daysAgo(24),response:"",files:[]},
+    {id:"e2",kind:"missed",date:daysAgo(24),vtype:ACC,classname:"Math",accom:"a1",staff:"Mrs. Owens",desc:"Unit test was collected at the bell. Jordan was told extended time 'wasn't possible today.'",impact:"Scored 58%, couldn't finish the last page",reported:"Mrs. Owens, by email",repdate:daysAgo(24),response:"",files:[]},
     {id:"e3",kind:"incident",date:daysAgo(19),time:"21:15",place:"Group chat (Snapchat)",types:["Online / text","Threat"],sev:"med",desc:"Same students posted a photo of Jordan with a caption saying he'd 'get it' at lunch.",involved:"Same two students",witnesses:"About 20 kids in the chat",reported:"Mr. Daniels, counselor",repdate:daysAgo(18),response:"Said he would talk to the boys.",files:[]},
     {id:"e4",kind:"comm",date:daysAgo(18),method:"Phone call",withwho:"Mr. Daniels, counselor",direction:"I contacted the school",desc:"Reported the group chat threat. He said he'd meet with both students and call me back by Friday.",followup:daysAgo(14),resolved:false,files:[]},
     {id:"e5",kind:"missed",date:daysAgo(13),vtype:"Teacher didn't know about the plan",classname:"Science",staff:"Mr. Grant",desc:"Mr. Grant told Jordan he had never seen a 504 plan for him. Jordan was moved to the back row.",impact:"",reported:"",files:[]},
@@ -1319,14 +1319,18 @@ $("#docList").onclick=e=>{const o=e.target.closest("[data-doc]");if(o){const d=s
 /* ---------- LETTERS ---------- */
 let letterMeeting=null;
 const EXTRA={meet:["What do you want to discuss?","e.g. How the 504 plan is working in math and science, and a plan to stop the bullying."],eval:["What are you seeing?","Grades, behavior, attention, reading, what teachers or doctors have said."],records:["Anything specific you want? (optional)","e.g. The incident report from the cafeteria and staff emails about my child."]};
-function head(subject,cc){const c=state.child;return`${fmtLong(new Date())}
+function head(subject,cc){const c=state.child;let nm=c.to,ti=c.totitle||"Principal";const cmName=state.plan.cm?state.plan.cm.split(",")[0].trim():"";
+  try{const el=document.getElementById("l-to");if(el&&el.value){const r=currentRecipient();
+    if(r.id==="cm"&&cmName){nm=cmName;ti=(state.plan.cm.split(",")[1]||"Case manager / 504 coordinator").trim()}
+    else if(r.id.indexOf("c:")===0&&r.name){const x=contacts().find(y=>"c:"+y.id===r.id);nm=r.name;ti=x&&x.role?x.role.charAt(0).toUpperCase()+x.role.slice(1):""}}}catch(e){}
+  return`${fmtLong(new Date())}
 
-To: ${c.to||"[principal's name]"}, ${c.totitle||"Principal"}${cc&&state.plan.cm?"\nCc: "+state.plan.cm:""}
+To: ${nm||"[principal's name]"}${ti?", "+ti:""}${cc&&state.plan.cm&&nm!==cmName?"\nCc: "+state.plan.cm:""}
 ${c.school||"[school name]"}${c.district?"\n"+c.district:""}
 
 Re: ${subject} — ${c.name||"[child's name]"}${c.grade?", Grade "+c.grade:""}
 
-Dear ${c.to||"[principal's name]"},
+Dear ${nm||"[principal's name]"},
 `}
 const sign=()=>`
 Sincerely,
@@ -1478,7 +1482,7 @@ Please send me the written safety plan, or a time to meet about it, by ${due()}.
 I am following up because I have not received a response to the item${L.length+DLL.length===1?"":"s"} below.${L.length||DLL.length?"":" [Choose the items above, or describe what you're waiting on.]"}
 
 ${L.map((e,i)=>e.kind==="comm"?`${i+1}. On ${fmt(e.date)} I contacted ${e.withwho||"the school"}${e.method?" by "+e.method.toLowerCase():""}${e.subject?' ("'+e.subject+'")':""}. ${clip(e.desc,300)} I expected a reply by ${fmt(e.followup)}.`
-      :`${i+1}. On ${fmt(e.repdate||e.date)} I reported ${e.kind==="missed"?"that "+first()+"'s "+planName()+" was not followed":"a bullying incident"} (from ${fmt(e.date)}) to ${e.reported}. ${clip(e.desc,240)}`).concat(DLL.map(dlLine)).join("\n\n")}
+      :`${i+1}. On ${fmt(e.repdate||e.date)} I reported ${e.kind==="missed"?"that "+first()+"'s "+planName()+" was not followed":"a bullying incident"}${e.repdate&&e.repdate!==e.date?" (from "+fmt(e.date)+")":""} to ${e.reported}. ${clip(e.desc,240)}`).concat(DLL.map(dlLine)).join("\n\n")}
 
 Please reply in writing by ${due()} and let me know what has been done or what the next step is. If someone else should handle this, please let me know who.
 `+sign()},
@@ -1850,17 +1854,28 @@ function fxSplit(t){const out=[];t.replace(/\r/g,"").split(/\n+/).forEach(p=>{(p
 function fxTidy(s){let r=s.replace(/\s+([,.;:!?])/g,"$1").replace(/,\s*,+/g,",").replace(/\(\s*\)/g,"").replace(/\b(a|an|the)\s+(?=[,.;:!?]|$)/gi,"").replace(/\s{2,}/g," ").trim();
   r=r.replace(/\b(a|an) ([a-z])/gi,(m,art,ch)=>{const w=/[aeiou]/i.test(ch)?"an":"a";return(art[0]===art[0].toUpperCase()?w[0].toUpperCase()+w.slice(1):w)+" "+ch});
   if(r&&/^[a-z]/.test(r))r=r[0].toUpperCase()+r.slice(1);if(r&&!/[.?"')\]]$/.test(r))r+=".";return r}
+/* words someone said to the child are evidence, so they stay word for word: anything already in quotes,
+   and an insult right after "called him", "said he was", "yelled" and the like gets put in quotes */
+const FX_SAID=/\b((?:called|calling|calls|call)\s+(?:him|her|them|me|us|my (?:son|daughter|child|kid)|[A-Z][a-z]+)\s+(?:an?\s+)?|(?:said|says|told (?:him|her|them|me)|yelled|screamed|shouted)\s+(?:that\s+)?(?:he|she|they|i|you)\s+(?:was|is|were|are|'s|'re)\s+(?:an?\s+)?|(?:yelled|screamed|shouted|said)\s+)([a-z][a-z'-]*)/gi;
+function fxProtect(s,ch){const keep=[];const put=t=>"\u0002"+(keep.push(t)-1)+"\u0003";
+  s=s.replace(/"[^"]{1,200}"|\u201c[^\u201d]{1,200}\u201d/g,m=>put(m));
+  s=s.replace(FX_SAID,(m,lead,w)=>{FX_LOADED.lastIndex=0;FX_PROF.lastIndex=0;const bad=FX_LOADED.test(w)||FX_PROF.test(w);FX_LOADED.lastIndex=0;FX_PROF.lastIndex=0;
+    if(!bad)return m;ch.add("Kept the exact words that were said, in quotes");return lead+put('"'+w.toLowerCase()+'"')});
+  return{s,back:t=>t.replace(/\u0002(\d+)\u0003/g,(m,i)=>keep[+i])}}
 function makeFactual(input){const ch=new Set(),feel=[],kept=[];
-  for(const raw of fxSplit(input)){let s=raw;
+  for(const raw0 of fxSplit(input)){const raw=raw0,pr=fxProtect(raw0,ch);let s=pr.s;
     if(/!/.test(s)||/[!?]{2,}/.test(s)){s=s.replace(/\?[!?]+/g,"?").replace(/!+[?!]*/g,".").replace(/\.{2,}/g,".");ch.add("Removed exclamation points")}
     let caps=false;s=s.replace(/\b[A-Z][A-Z']{2,}\b/g,w=>{if(FX_ACR.has(w.replace(/'S$/,"")))return w;caps=true;return w.toLowerCase()});if(caps)ch.add("Removed all-caps words");
     if(FX_FEEL_RE.test(s)){feel.push(raw);ch.add("Moved your feelings to a private note");continue}
     if(FX_RHET.test(s)){feel.push(raw);ch.add("Moved questions like \"How could they…?\" to your private note");continue}
     if(FX_PROF.test(s)){s=s.replace(FX_PROF,"");ch.add("Removed profanity")}FX_PROF.lastIndex=0;
-    if(FX_LOADED.test(s)){s=s.replace(FX_LOADED,"");ch.add("Removed insults and loaded words")}FX_LOADED.lastIndex=0;
+    if(FX_LOADED.test(s)){FX_LOADED.lastIndex=0;const cut=s.replace(FX_LOADED,"").replace(FX_INT,"");
+      /* "The driver is an idiot." / "This is ridiculous." is an opinion; cutting the word leaves half a sentence, so it goes to the private note */
+      if(/\b(is|was|are|were|be|been|being|seems|seemed|looks|looked)\s*(?:(?:an?|the|just|being|acting|such an?)\s*)*(?:[,.;:!?]|\band\b|\bbut\b|$)/i.test(cut)){feel.push(raw);ch.add("Moved opinions like \"this is ridiculous\" to your private note");FX_LOADED.lastIndex=0;continue}
+      s=s.replace(FX_LOADED,"");ch.add("Removed insults and loaded words")}FX_LOADED.lastIndex=0;
     const b=s;s=s.replace(FX_INT,"");if(s!==b)ch.add("Removed words like \"literally\" and \"so\"");
     for(const[re,r]of FX_SWAPS){const b2=s;s=s.replace(re,r);if(s!==b2)ch.add("Replaced absolutes like \"always\" with what a record can show")}
-    s=fxTidy(s);if(s.replace(/[^a-z0-9]/gi,"").length<3){ch.add("Removed sentences that were only emotion");continue}kept.push(s)}
+    s=fxTidy(pr.back(s));if(s.replace(/[^a-z0-9]/gi,"").length<3){ch.add("Removed sentences that were only emotion");continue}kept.push(s)}
   return{text:kept.join(" "),feelings:feel,changes:[...ch]}}
 function openFactual(key){const orig=String(vals[key]||"").trim();
   if(orig.length<10){toast("Write what happened first, then tap Make it factual.");return}
@@ -2806,7 +2821,7 @@ function splitRunOn(s){if(s.split(/\s+/).length<=18||/[,;]/.test(s))return[s];
   for(const p of raw){const piece=carry?carry+" "+p:p;if(words(piece)<4){carry=piece;continue}carry="";out.push(piece)}
   if(carry){if(out.length)out[out.length-1]+=" "+carry;else out.push(carry)}return out}
 function noteUnits(lines){const out=[];for(const l of lines){const m=l.match(/^\[(\d+:\d+)\]\s*(.*)$/);if(!m)continue;
-  const parts=m[2].replace(/([.?!])\s+/g,"$1\u0000").split("\u0000").flatMap(splitRunOn).map(s=>s.trim()).filter(s=>s.split(/\s+/).length>=3);
+  const parts=m[2].replace(/\b(Mr|Mrs|Ms|Dr|Prof|St|Jr|Sr)\.\s+/gi,"$1.\u0001").replace(/([.?!])\s+/g,"$1\u0000").split("\u0000").map(x=>x.replace(/\u0001/g," ")).flatMap(splitRunOn).map(s=>s.trim()).filter(s=>s.split(/\s+/).length>=3);
   for(const p of parts)out.push({t:m[1],s:p.length>240?p.slice(0,237)+"…":p})}return out}
 function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
 const STOP=new Set("a an the and or but so if then than that this these those to of in on at for from with by about as is are was were be been being it its it's i me my we our us you your he him his she her they them their there here what which who whom when where why how do does did done have has had having can could will would should may might must just really very also not no yes okay ok um uh like yeah right well know think going get got go say said says let lets let's one thing things kind sort lot little bit gonna wanna mean".split(" "));

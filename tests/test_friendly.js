@@ -60,7 +60,7 @@ const ok = (n, c, x = "") => { console.log((c ? "  ok   " : "  FAIL ") + n + (x 
   ok("a new case shows 'New here?' right under Log something new", await page.locator("#startCard").isVisible() && await page.evaluate(() => { const a = document.querySelector("#homeAdd").getBoundingClientRect(), c = document.querySelector("#startCard").getBoundingClientRect(); return c.top > a.top && c.top < a.bottom + 40 }));
   await page.click('[data-start="prep"]'); await page.waitForTimeout(400);
   ok("'Get ready for a meeting' asks for the meeting first when none is scheduled", await page.evaluate(() => !!document.querySelector(".sheet")));
-  await page.evaluate(() => { closeSheet(); state.upcoming = [{ id: "m9", title: "Annual IEP meeting", mtype: "IEP meeting", date: "2026-12-10", time: "10:00", minutes: 60 }]; save(); show("plan") }); await page.waitForTimeout(300);
+  await page.evaluate(() => { closeSheet(); state.upcoming = [{ id: "m9", title: "Annual IEP meeting", mtype: "IEP meeting", date: daysAhead(12), time: "10:00", minutes: 60 }]; save(); show("plan") }); await page.waitForTimeout(300);
   ok("Plan tab shows the meeting with a Get ready button", await page.locator('#prepPanel [data-prep="m9"]').isVisible());
   await page.click('#prepPanel [data-prep="m9"]'); await page.waitForTimeout(400);
   ok("...which opens the meeting plan", await page.evaluate(() => /meeting plan|Meeting plan|Questions/i.test(document.querySelector(".sheet")?.innerText || "")));

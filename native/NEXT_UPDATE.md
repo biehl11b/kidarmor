@@ -24,3 +24,9 @@
 ## 1.0.2 (Dec 6)
 - Apple keywords add kid, armor, armour so "Kid Armor" / "Kid Armour" searches find the app.
 - Google listing description mentions "Kid Armor".
+
+- Letters: the To/Dear lines now follow "Send to" (a letter sent to the case manager was addressed to the principal).
+- Follow-up letters no longer repeat "(from <date>)" when the problem was reported the same day.
+- Meeting notes: "Mrs."/"Mr."/"Dr." no longer split a sentence, so "Mrs. Owens will…" lands under School agreed to.
+- Make it factual: insults the child was called stay word for word in quotes (they're evidence); opinions like
+  "The driver is an idiot." move to the private note instead of leaving half a sentence.
