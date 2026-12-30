@@ -33,7 +33,7 @@
 
 ## How releases go out (set up Dec 29, 2026)
 - Run "Build phone apps" on the release branch. iPhone uploads to TestFlight; then run "App Store submit" (bump BUILD/VER and What's New first).
-- Android: the same build sends the signed bundle to Google Play as a DRAFT production release (play=yes). Josh decides when to publish it in Play Console.
+- Android: the same build sends the signed bundle to Google Play as a production release that goes live after Google review (Josh, Dec 29: publish automatically; PLAY_STATUS=draft for a draft).
   Release notes come from native/play-whats-new.txt. "Google Play draft from an earlier build" re-sends an older run's bundle.
 - Sign-in is keyless: GitHub's token is traded for gh-play-release@coastline-play-publishing (Google Cloud project coastline-play-publishing,
   pool "github", provider "github-actions", only repos owned by biehl11b). The account has release permissions for every app on the Play developer account.

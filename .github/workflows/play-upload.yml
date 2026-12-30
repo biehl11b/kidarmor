@@ -1,10 +1,11 @@
-name: Google Play draft from an earlier build
+name: Google Play release from an earlier build
 # Sends the signed bundle from an earlier "Build phone apps" run to Google Play as a DRAFT
-# production release. Josh reviews it and presses publish in Play Console.
+# production release (goes live after Google review). version_code publishes a bundle already uploaded.
 on:
   workflow_dispatch:
     inputs:
-      run_id: { description: "Run ID of the Build phone apps run", required: true }
+      run_id: { description: "Run ID of the Build phone apps run", required: false, default: "" }
+      version_code: { description: "Or: publish this already-uploaded version code", required: false, default: "" }
 permissions:
   contents: read
   actions: read
@@ -16,7 +17,9 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { persist-credentials: false }
       - name: Get the bundle from that run
+        if: github.event.inputs.version_code == ''
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh run download "${{ github.event.inputs.run_id }}" -R "${{ github.repository }}" -n KidArmor-store-bundle -D out && ls -la out
-      - name: Upload to Google Play as a draft
-        run: pip install -q requests && python3 native/scripts/play-upload.py com.coastlinecode.kidarmor out/KidArmor-store.aab native/play-whats-new.txt
+      - name: Send to Google Play
+        env: { VC: "${{ github.event.inputs.version_code }}" }
+        run: pip install -q requests && python3 native/scripts/play-upload.py com.coastlinecode.kidarmor "$( [ -n "$VC" ] && echo "version:$VC" || echo out/KidArmor-store.aab )" native/play-whats-new.txt

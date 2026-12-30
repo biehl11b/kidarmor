@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       upload: { description: "Send the iPhone build to App Store Connect / TestFlight (yes or no)", required: false, default: "yes" }
-      play: { description: "Send the Android build to Google Play as a draft release for Josh to publish (yes or no)", required: false, default: "yes" }
+      play: { description: "Send the Android build to Google Play; it goes live after Google's review (yes or no)", required: false, default: "yes" }
 permissions:
   contents: write
 concurrency:
@@ -46,7 +46,7 @@ jobs:
           name: KidArmor-store-bundle
           path: native/out/KidArmor-store.aab
           retention-days: 30
-      - name: Send to Google Play as a draft (Josh presses publish)
+      - name: Send to Google Play (goes live after Google review)
         if: hashFiles('native/out/KidArmor-store.aab') != '' && github.event_name == 'workflow_dispatch' && github.event.inputs.play != 'no'
         run: pip install -q requests && python3 native/scripts/play-upload.py com.coastlinecode.kidarmor native/out/KidArmor-store.aab native/play-whats-new.txt
       - name: Publish test APK
