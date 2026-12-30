@@ -1,0 +1,36 @@
+Android API 34: 32 passed, 1 failed
+ok   app opens and connects
+ok   web view version  → Chrome/113.0.5672.136
+ok   phone features load (native mode)
+ok   child added
+ok   microphone permission prompt appears  → While using the app
+ok   recording timer runs  → 00:22
+ok   recording saved on the phone  → {"type":"audio/webm","size":142439,"secs":23,"id":"f17985985423964himn"}
+ok   spoken test recording ready
+ok   transcript writer available on this Android  → {"google":true,"supported":true,"api":34,"service":true,"onDevice":true}
+ok   meeting saved from the recording  → "1798598566835"
+ok   Write the transcript button shows for it
+ok   transcript written from the recording (speech service)  → [Recording started 12/30/2026, 2:42:00 AM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+ok   transcript written from the recording (on this phone only)  → [Recording started 12/30/2026, 2:42:00 AM; I announced the recording]
+[00:00] Thank you for meeting with us today the school agreed to provide speech therapy two times a week the teacher will send a progress report every
+ok   meeting notes made from it  → {"overview":"Meeting on Dec 30, 2026 at 2:42 AM, about 1 minute. Talked about speech therapy. Everyone was told it was being recorded.","problems":[],"agreed":[{"text":"The school agreed to provide speech therapy two times a week.","t":"00:00"},{"text":"The teacher will send a progress report every 
+ok   Android file picker opens and shows the photo  → com.coastlinecode.kidarmor
+ok   photo saved with the case  → {"name":"Report card","type":"image/png","size":7965,"pickedSize":7965,"readBytes":7965,"err":""}
+ok   PDF preview library loads  → pdf viewer loaded
+ok   PDF binder is made and shows  → no viewer
+ok   PDF file written for sharing  → -rw------- 1 u0_a192 u0_a192_cache 10812 2026-12-30 02:43 Case Binder - Ava Test - 2026-12-30.pdf
+ok   Android share sheet opens  → android
+ok   notification permission prompt appears
+ok   notifications allowed  → granted
+FAIL app stays on screen while scheduling reminders  → android :: Pixel Launcher isn't responding | Close app | Wait
+ok   meeting reminders scheduled with Android  → pending: 2
+ok   a reminder notification shows on the phone
+ok   app reopens after being closed
+ok   records still there after reopening  → {"entries":2,"docs":1,"name":"Ava Test"} → {"entries":2,"docs":1,"name":"Ava Test"}
+ok   recording still plays-ready after reopening  → 142439 bytes
+ok   back button returns to Home from another screen  → add → home
+ok   back button closes an open file
+ok   back button on Home puts the app away without crashing  → pid 9261, on screen: android
+ok   no app crashes
+ok   no script errors in the app
