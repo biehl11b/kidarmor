@@ -1,0 +1,14 @@
+Store version on Android API 24 (1080x1920): 4 passed, 2 failed
+info phone  → Android API 24, x86_64, screen 1080x1920, WebView ?
+info first frame on screen (Android's launch time)  → 2033 ms
+info app in front  → mResumedActivity: ActivityRecord{d883ab u0 com.coastlinecode.kidarmor/.MainActivity t4}
+FAIL Welcome screen shows (agree box on screen)  → Messenger has stopped | Close app
+info first open, 20 s later  → Messenger has stopped | Close app
+info screen start-ups during first open  → web viewer ready before the first screen / onCreate restored=false / page check: url=https://localhost/ progress=100 size=1080x1731 shown=true attached=true parent=true content= / page check result: "ok"
+ok   app still running  → pid 3772
+info cold start 1 screen  → in front: mResumedActivity: ActivityRecord{f880193 u0 com.coastlinecode.kidarmor/.MainActivity t5} | pid 5089 | text: Messenger has stopped | Close app
+ok   first open after a fresh install, 3 more times  → 4.3s, 4.2s, 4.2s
+FAIL opens every time (5 more cold starts)  → BLANK, 14.3s, 5.4s, 5.5s, 5.5s
+info cold start, slowest / typical  → 14.3 s / 5.5 s
+ok   no crashes
+ok   no script errors
