@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       upload: { description: "Send the iPhone build to App Store Connect / TestFlight (yes or no)", required: false, default: "yes" }
+      play: { description: "Send the Android build to Google Play as a draft release for Josh to publish (yes or no)", required: false, default: "yes" }
 permissions:
   contents: write
 concurrency:
@@ -18,6 +19,9 @@ concurrency:
 jobs:
   android:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write   # keyless sign-in to Google Play (no key file stored anywhere)
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { persist-credentials: false }
@@ -42,6 +46,9 @@ jobs:
           name: KidArmor-store-bundle
           path: native/out/KidArmor-store.aab
           retention-days: 30
+      - name: Send to Google Play as a draft (Josh presses publish)
+        if: hashFiles('native/out/KidArmor-store.aab') != '' && github.event_name == 'workflow_dispatch' && github.event.inputs.play != 'no'
+        run: pip install -q requests && python3 native/scripts/play-upload.py com.coastlinecode.kidarmor native/out/KidArmor-store.aab native/play-whats-new.txt
       - name: Publish test APK
         env:
           GH_TOKEN: ${{ github.token }}
