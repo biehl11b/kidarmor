@@ -1,0 +1,395 @@
+--------- beginning of main
+12-30 02:41:39.576  1897  2463 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:39.576  1897  2219 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:39.592  1897  3195 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:39.593  7031  7042 I gle.android.gm: Background concurrent copying GC freed 65397(3894KB) AllocSpace objects, 14(600KB) LOS objects, 49% free, 4340KB/8681KB, paused 11us total 344.463ms
+12-30 02:41:39.598  1897  3067 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:39.612  1897  2016 I system_server: Clamp target GC heap from 16MB to 16MB
+12-30 02:41:39.612  1897  2016 I system_server: Alloc concurrent copying GC freed 15805(950KB) AllocSpace objects, 7(332KB) LOS objects, 33% free, 10MB/16MB, paused 25us total 249.015ms
+12-30 02:41:39.612  1897  2016 D WifiConfigManager: Remove all networks for app ApplicationInfo{e21c0f9 com.coastlinecode.kidarmor}
+12-30 02:41:39.617  1897  2352 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 239.262ms
+12-30 02:41:39.617  1897  2352 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  2043 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 235.445ms
+12-30 02:41:39.618  1897  2043 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  2200 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 193.368ms
+12-30 02:41:39.618  1897  2200 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  2010 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 129.390ms
+12-30 02:41:39.618  1897  2010 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  3248 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 97.157ms
+12-30 02:41:39.618  1897  3248 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  2854 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 97.239ms
+12-30 02:41:39.618  1897  2854 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.618  1897  1937 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 97.007ms
+12-30 02:41:39.618  1897  1937 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.619  4768  4768 E CarrierServices: [2] cqf.a: Invalid signature found for com.android.contacts: E39B7BFBE0A67D78292F6CC62E06CA27A2EBF255
+12-30 02:41:39.619  1897  2463 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 43.496ms
+12-30 02:41:39.619  1897  2463 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.619  1897  2219 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 43.615ms
+12-30 02:41:39.619  1897  2219 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.642  1897  3195 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 49.541ms
+12-30 02:41:39.642  1897  3195 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.643  1897  3067 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 44.873ms
+12-30 02:41:39.643  1897  3067 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.661  2328  2328 D CarrierSvcBindHelper: No carrier app for: 0
+12-30 02:41:39.729  2057  8273 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-30 02:41:39.741  7031  8020 I Icing   : doRemovePackageData com.coastlinecode.kidarmor
+12-30 02:41:39.762  1897  2016 D WifiConfigStore: Writing to stores completed in 150 ms.
+12-30 02:41:39.763  1897  2016 E PasspointManager: No app ops listener found for com.coastlinecode.kidarmor
+--------- beginning of system
+12-30 02:41:39.764  1897  2016 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+12-30 02:41:39.829  1897  1937 I RoleUserState: Wrote roles.xml successfully
+12-30 02:41:39.910  1897  1931 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.910  1897  1931 I system_server: Starting a blocking GC Alloc
+12-30 02:41:39.913  1897  2823 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:39.920  1897  1931 I system_server: Alloc young concurrent copying GC freed 7520(734KB) AllocSpace objects, 6(248KB) LOS objects, 33% free, 10MB/16MB, paused 24us total 9.865ms
+12-30 02:41:39.920  1897  2823 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 7.511ms
+12-30 02:41:39.920  1897  2823 I system_server: Starting a blocking GC Alloc
+12-30 02:41:40.133  8489  8489 E Parcel  : Reading a NULL string not supported here.
+12-30 02:41:40.138  8489  8489 I chatty  : uid=2000(shell) service identical 15 lines
+12-30 02:41:40.138  8489  8489 E Parcel  : Reading a NULL string not supported here.
+12-30 02:41:40.138  1568  1568 E SELinux : avc:  denied  { find } for service=netd pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:netd_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.138  1568  1568 E SELinux : avc:  denied  { find } for service=dnsresolver pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:dnsresolver_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.139  1568  1568 E SELinux : avc:  denied  { find } for service=android.service.gatekeeper.IGateKeeperService pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:gatekeeper_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.157  1568  1568 E SELinux : avc:  denied  { find } for service=incident pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:incident_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.157  1568  1568 E SELinux : avc:  denied  { find } for service=installd pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:installd_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.157  1568  1568 E SELinux : avc:  denied  { find } for service=suspend_control pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:system_suspend_control_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.157  1568  1568 E SELinux : avc:  denied  { find } for service=apexservice pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:apex_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.157  1568  1568 E SELinux : avc:  denied  { find } for service=vold pid=8489 uid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:vold_service:s0 tclass=service_manager permissive=0
+12-30 02:41:40.122  8489  8489 W service : type=1400 audit(0.0:213): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:wificond:s0 tclass=binder permissive=0
+12-30 02:41:40.142  8489  8489 W service : type=1400 audit(0.0:214): avc: denied { call } for scontext=u:r:shell:s0 tcontext=u:r:idmap:s0 tclass=binder permissive=0
+12-30 02:41:40.323  4528  4528 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c2d package.install- [truncated])
+12-30 02:41:40.312  1897  1897 W Binder:1897_20: type=1400 audit(0.0:215): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:40.312  1897  1897 I chatty  : uid=1000 system_server identical 1 line
+12-30 02:41:40.312  1897  1897 W Binder:1897_20: type=1400 audit(0.0:217): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:40.312  1767  1767 W adbd    : type=1400 audit(0.0:218): avc: denied { shutdown } for scontext=u:r:adbd:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:40.359  4528  4528 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c2d package.install- [truncated])
+12-30 02:41:40.352  1897  1897 W Binder:1897_20: type=1400 audit(0.0:219): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:40.352  1897  1897 I chatty  : uid=1000 system_server identical 1 line
+12-30 02:41:40.352  1897  1897 W Binder:1897_20: type=1400 audit(0.0:221): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:40.395  4528  4528 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c2d package.install- [truncated])
+12-30 02:41:40.686  1897  1951 W PackageParser: Unknown element under <manifest>: queries at /data/app/vmdl1394022959.tmp/base.apk Binary XML file line #21
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_DOCUMENTS from package com.google.android.youtube (protectionLevel=262146 flags=0x30dbbe45)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.WRITE_SECURE_SETTINGS from package com.google.android.apps.enterprise.dmagent (protectionLevel=50 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_INTERNAL from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_USB from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.CHANGE_COMPONENT_ENABLED_STATE from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_CA_CERTIFICATES from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_USERS from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission com.google.android.setupwizard.READ_DEVICE_ORIGIN from package com.google.android.apps.messaging (protectionLevel=18 flags=0x38cbbe45)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.BIND_WALLPAPER from package com.android.camera2 (protectionLevel=18 flags=0x20d8bc45)
+12-30 02:41:40.688  1897  1951 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.gm (protectionLevel=66 flags=0x38cbbe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.BIND_JOB_SERVICE from package com.google.android.music (protectionLevel=2 flags=0x38cbbe65)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS from package com.google.android.captiveportallogin (protectionLevel=18 flags=0x38c8be45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.NETWORK_BYPASS_PRIVATE_DNS from package com.google.android.captiveportallogin (protectionLevel=2 flags=0x38c8be45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.apps.docs (protectionLevel=66 flags=0x38cbbe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.INTERACT_ACROSS_USERS from package com.google.android.syncadapters.contacts (protectionLevel=50 flags=0x20883e45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.android.chrome (protectionLevel=66 flags=0xa0cbbe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS from package com.android.chrome (protectionLevel=2 flags=0xa0cbbe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.CAPTURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_DEVICE_ADMINS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_ACTIVITY_STACKS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.CAPTURE_SECURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-30 02:41:40.689  1897  1951 I PackageManager: Un-granting permission android.permission.MANAGE_ROLLBACKS from package com.google.android.gms (protectionLevel=514 flags=0xb0cabe45)
+12-30 02:41:40.690  1897  1951 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.google.android.videos (protectionLevel=2 flags=0x30dbbe45)
+12-30 02:41:40.690  1897  1951 I PackageManager: Un-granting permission android.permission.WRITE_MEDIA_STORAGE from package com.google.android.apps.photos (protectionLevel=18 flags=0x38d9be45)
+12-30 02:41:40.700  1897  1951 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-30 02:41:40.700  1897  1951 D PackageManager: Clear ephemeral installer activity
+12-30 02:41:40.535  4528  4528 I chatty  : uid=2000(shell) abb identical 2 lines
+12-30 02:41:40.596  4528  4528 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c2d package.install- [truncated])
+12-30 02:41:40.702  1897  1951 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/com.coastlinecode.kidarmor-9DLzX5_5jowMK1SGNwubKg==/base.apk pkg=com.coastlinecode.kidarmor isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/com.coastlinecode.kidarmor-9DLzX5_5jowMK1SGNwubKg==/oat classLoaderContext=PCL[]
+12-30 02:41:40.702  1810  2793 V installd: DexInv: --- BEGIN '/data/app/com.coastlinecode.kidarmor-9DLzX5_5jowMK1SGNwubKg==/base.apk' ---
+12-30 02:41:40.708  8508  8508 W dex2oat : Unexpected CPU variant for X86 using defaults: x86_64
+12-30 02:41:40.708  8508  8508 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/com.coastlinecode.kidarmor-9DLzX5_5jowMK1SGNwubKg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-30 02:41:40.709  8508  8508 I dex2oat : setting boot class path to /apex/com.android.runtime/javalib/core-oj.jar:/apex/com.android.runtime/javalib/core-libart.jar:/apex/com.android.runtime/javalib/okhttp.jar:/apex/com.android.runtime/javalib/bouncycastle.jar:/apex/com.android.runtime/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/android.test.base.jar
+12-30 02:41:40.775  7031  8014 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-30 02:41:40.777  7031  8014 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-30 02:41:40.782  7031  8014 I Icing   : Indexing done com.google.android.gms-apps
+12-30 02:41:40.783  7031  8014 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-30 02:41:40.969  8508  8508 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:40.970  8508  8508 W dex2oat : Accessing hidden method Landroid/icu/number/NumberFormatter;->with()Landroid/icu/number/UnlocalizedNumberFormatter; (blacklist, linking, denied)
+12-30 02:41:40.970  8508  8508 W dex2oat : Accessing hidden method Landroid/icu/number/NumberFormatterSettings;->unit(Landroid/icu/util/MeasureUnit;)Landroid/icu/number/NumberFormatterSettings; (blacklist, linking, denied)
+12-30 02:41:40.970  8508  8508 W dex2oat : Accessing hidden method Landroid/icu/number/UnlocalizedNumberFormatter;->locale(Ljava/util/Locale;)Landroid/icu/number/LocalizedNumberFormatter; (blacklist, linking, denied)
+12-30 02:41:40.970  8508  8508 W dex2oat : Accessing hidden method Landroid/icu/number/LocalizedNumberFormatter;->format(J)Landroid/icu/number/FormattedNumber; (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->show(I)V (blacklist, linking, denied)
+12-30 02:41:40.972  8508  8510 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:40.973  8508  8508 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:40.974  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:40.974  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:40.974  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:40.974  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getTypes()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->isVisible(I)Z (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->isVisible(I)Z (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->tappableElement()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->tappableElement()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemGestures()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemGestures()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+12-30 02:41:40.975  8508  8510 W dex2oat : Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:40.976  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+12-30 02:41:40.976  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->show(I)V (blacklist, linking, denied)
+12-30 02:41:40.976  8508  8508 W dex2oat : Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo$RangeInfo;-><init>(IFFF)V (greylist-max-o, linking, denied)
+12-30 02:41:40.977  8508  8510 W dex2oat : Accessing hidden method Landroid/view/accessibility/AccessibilityWindowInfo;-><init>()V (greylist-max-o, linking, denied)
+12-30 02:41:41.026  8508  8508 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+12-30 02:41:41.026  8508  8510 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:41.026  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+12-30 02:41:41.026  8508  8510 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:41.026  8508  8510 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+12-30 02:41:41.236  1897  2001 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-30 02:41:41.237  1897  1938 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.237  1897  1938 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.241  1897  2001 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.243  1897  1938 I system_server: Alloc young concurrent copying GC freed 42444(2541KB) AllocSpace objects, 22(988KB) LOS objects, 32% free, 10MB/16MB, paused 14us total 6.753ms
+12-30 02:41:41.243  1897  2001 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.246  1897  3195 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=4808 uid=10131 pkg=com.google.android.apps.messaging startFg?=false
+12-30 02:41:41.250  7031  8460 I Vision  : Requesting optional module download of ocr.
+12-30 02:41:41.251  7031  8460 I Vision  : Checking for download completion for 133809 -- ocr
+12-30 02:41:41.251  4808  4926 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from default subscription network country. detected country: us
+12-30 02:41:41.302  2057  6848 I .gms.persisten: Starting a blocking GC Alloc
+12-30 02:41:41.302  2057  6848 I .gms.persisten: Starting a blocking GC Alloc
+12-30 02:41:41.303  8508  8508 I dex2oat : Explicit concurrent copying GC freed 39662(10146KB) AllocSpace objects, 0(0B) LOS objects, 99% free, 712B/1536KB, paused 6us total 1.776ms
+12-30 02:41:41.318  2057  6848 I .gms.persisten: Alloc concurrent copying GC freed 47547(2248KB) AllocSpace objects, 0(0B) LOS objects, 40% free, 8910KB/14MB, paused 9us total 16.804ms
+12-30 02:41:41.367  2057  6848 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-30 02:41:41.367  2057  6848 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-30 02:41:41.367  2057  6848 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-30 02:41:41.367  8508  8508 I dex2oat : dex2oat took 659.456ms (964.623ms cpu) (threads: 2) arena alloc=1000B (1000B) java alloc=16KB (17096B) native alloc=13MB (14001160B) free=842KB (863224B)
+12-30 02:41:41.371  1810  2793 V installd: DexInv: --- END '/data/app/com.coastlinecode.kidarmor-9DLzX5_5jowMK1SGNwubKg==/base.apk' (success) ---
+12-30 02:41:41.371  1897  1951 W PackageManager: Cannot whitelist unknown permission: android.permission.POST_NOTIFICATIONS
+12-30 02:41:41.372  1663  1892 I netd    : trafficSetNetPermForUids(4, [10149]) <0.01ms>
+12-30 02:41:41.372  1810  2793 E         : Couldn't opendir /data/app/vmdl1394022959.tmp: No such file or directory
+12-30 02:41:41.372  1810  2793 E installd: Failed to delete /data/app/vmdl1394022959.tmp: No such file or directory
+12-30 02:41:41.362  1897  1897 W Binder:1897_20: type=1400 audit(0.0:239): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:41.380  1897  1897 I RoleManagerService: Granting default permissions...
+12-30 02:41:41.362  1897  1897 I chatty  : uid=1000 system_server identical 1 line
+12-30 02:41:41.362  1897  1897 W Binder:1897_20: type=1400 audit(0.0:241): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:41.381  1897  2005 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.382  1897  2010 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.382  1897  3248 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 02:41:41.382  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-30 02:41:41.383  1897  2463 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.386  2057  6848 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-30 02:41:41.386  2057  6848 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-30 02:41:41.386  2057  6848 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-30 02:41:41.399  2057  8461 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 02:41:41.399  2057  8193 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 02:41:41.408  7031  8463 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-30 02:41:41.408  7031  8463 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-30 02:41:41.408  7031  7078 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.coastlinecode.kidarmor flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-30 02:41:41.409  1897  2823 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.auth.key.retrieval.service.START pkg=com.google.android.gms } U=0: not found
+12-30 02:41:41.409  1897  3195 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.410  1897  2147 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.410  1897  2854 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.410  1897  2173 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:41.412  1663  1892 I netd    : firewallSetUidRule(2, 10149, 2) <0.01ms>
+12-30 02:41:41.362  1767  1767 W adbd    : type=1400 audit(0.0:242): avc: denied { shutdown } for scontext=u:r:adbd:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-30 02:41:41.422  1897  1914 I system_server: Clamp target GC heap from 16MB to 16MB
+12-30 02:41:41.422  1897  2005 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 40.232ms
+12-30 02:41:41.422  1897  2005 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  2005 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-30 02:41:41.422  1897  2010 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.729ms
+12-30 02:41:41.422  1897  2010 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  2463 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 39.365ms
+12-30 02:41:41.422  1897  2463 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  3195 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 13.095ms
+12-30 02:41:41.422  1897  3195 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  2147 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.310ms
+12-30 02:41:41.422  1897  2147 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  2854 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.319ms
+12-30 02:41:41.422  1897  2854 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.422  1897  2173 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 12.207ms
+12-30 02:41:41.422  1897  2173 I system_server: Starting a blocking GC Alloc
+12-30 02:41:41.431  1897  2219 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@8f55026
+12-30 02:41:41.431  7031  7067 E GmsClient: unable to connect to service: com.google.android.gms.auth.key.retrieval.service.START on com.google.android.gms
+12-30 02:41:41.439  7031  7078 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://6J2DSLbi3H357tPrFcqk43t6bSZTtJGdqnzIdc_e_8UaQQ9tK8e9sxgpMMblgDaHb5LKYgmi6zSp1V2CJ7yGhg==@com.coastlinecode.kidarmor/ was not found. Marking affiliation data as stale...
+12-30 02:41:41.451  1897  1897 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@ADc
+12-30 02:41:41.454  2328  2328 D CarrierSvcBindHelper: No carrier app for: 0
+12-30 02:41:41.455  2328  2328 D CarrierConfigLoader: mHandler: 9 phoneId: 0
+12-30 02:41:41.473  7799  7819 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-30 02:41:41.544  2057  6848 I aopq    : Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-30 02:41:41.737  1897  1937 I RoleUserState: Wrote roles.xml successfully
+12-30 02:41:41.766  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-30 02:41:41.766  1897  1938 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 02:41:41.887  2057  2535 I .gms.persisten: Starting a blocking GC Alloc
+12-30 02:41:41.887  2057  2535 I .gms.persisten: Starting a blocking GC Alloc
+12-30 02:41:41.893  2057  2535 I .gms.persisten: Alloc young concurrent copying GC freed 45425(2598KB) AllocSpace objects, 0(0B) LOS objects, 37% free, 9353KB/14MB, paused 9us total 6.001ms
+12-30 02:41:42.494  7031  8014 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-30 02:41:42.499  7031  8014 I Icing   : Indexing done com.google.android.gms-apps
+12-30 02:41:42.513  7031  8014 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-30 02:41:42.516  7031  8014 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-30 02:41:42.548  1897  1942 I system_server: Starting a blocking GC Alloc
+12-30 02:41:42.548  1897  1942 I system_server: Starting a blocking GC Alloc
+12-30 02:41:42.552  1897  2147 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:42.554  1897  1942 I system_server: Alloc young concurrent copying GC freed 23121(1431KB) AllocSpace objects, 6(248KB) LOS objects, 32% free, 10MB/16MB, paused 15us total 6.188ms
+12-30 02:41:42.555  1897  2147 I system_server: Starting a blocking GC Alloc
+12-30 02:41:43.439  1897  2147 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.coastlinecode.kidarmor/.MainActivity} from uid 2000
+12-30 02:41:43.444  1897  2463 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.444  1897  2463 I chatty  : uid=1000(system) Binder:1897_9 identical 8 lines
+12-30 02:41:43.444  1897  2463 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.447  1897  1933 E system_server: Invalid ID 0x00000000.
+12-30 02:41:43.454  1897  1937 E memtrack: Couldn't load memtrack module
+12-30 02:41:43.454  1897  1937 W android.os.Debug: failed to get memory consumption info: -1
+12-30 02:41:43.457  1664  1664 D Zygote  : Forked child process 8525
+12-30 02:41:43.460  8525  8525 W necode.kidarmo: Unexpected CPU variant for X86 using defaults: x86_64
+12-30 02:41:43.481  1897  1939 I ActivityManager: Start proc 8525:com.coastlinecode.kidarmor/u0a149 for activity {com.coastlinecode.kidarmor/com.coastlinecode.kidarmor.MainActivity}
+12-30 02:41:43.483  1897  2463 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.483  1897  2463 I chatty  : uid=1000(system) Binder:1897_9 identical 28 lines
+12-30 02:41:43.483  1897  2463 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.486  1663  1892 I netd    : firewallSetUidRule(2, 10149, 1) <0.01ms>
+12-30 02:41:43.487  1709  1709 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9850880
+12-30 02:41:43.490  8525  8525 W necode.kidarmo: JIT profile information will not be recorded: profile file does not exits.
+12-30 02:41:43.490  8525  8525 I chatty  : uid=10149(com.coastlinecode.kidarmor) identical 1 line
+12-30 02:41:43.490  8525  8525 W necode.kidarmo: JIT profile information will not be recorded: profile file does not exits.
+12-30 02:41:43.496  8525  8525 I WebViewFactory: Loading com.google.android.webview version 74.0.3729.185 (code 373018568)
+12-30 02:41:43.497  8525  8525 I necode.kidarmo: The ClassLoaderContext is a special shared library.
+12-30 02:41:43.497  8525  8525 I necode.kidarmo: The ClassLoaderContext is a special shared library.
+12-30 02:41:43.542  8525  8525 I cr_LibraryLoader: Time to load native libraries: 1 ms (timestamps 6100-6101)
+12-30 02:41:43.545  3036  3295 I MicroDetector: Keeping mic open: false
+12-30 02:41:43.546  3036  3343 I DeviceStateChecker: DeviceStateChecker cancelled
+12-30 02:41:43.546  3036  4693 I AudioController: internalShutdown
+12-30 02:41:43.546  3036  4686 I MicroRecognitionRunner: Stopping hotword detection.
+12-30 02:41:43.552  1897  2352 I system_server: Starting a blocking GC Alloc
+12-30 02:41:43.552  1897  2352 I system_server: Starting a blocking GC Alloc
+12-30 02:41:43.557  1897  2352 I system_server: Alloc young concurrent copying GC freed 2379(412KB) AllocSpace objects, 3(60KB) LOS objects, 31% free, 10MB/16MB, paused 13us total 5.614ms
+12-30 02:41:43.559  8525  8525 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-30 02:41:43.559  8525  8525 I cr_LibraryLoader: Expected native library version number "74.0.3729.185", actual native library version number "74.0.3729.185"
+12-30 02:41:43.562  1897  1937 E memtrack: Couldn't load memtrack module
+12-30 02:41:43.562  1897  1937 W android.os.Debug: failed to get memory consumption info: -1
+12-30 02:41:43.565  3036  4693 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+12-30 02:41:43.565  3036  4693 E AudioSource: Stop listening is called on already closed AudioSource
+12-30 02:41:43.573  8525  8525 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-30 02:41:43.575  8525  8525 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crashpad: No such file or directory (2)
+12-30 02:41:43.575  8525  8525 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.coastlinecode.kidarmor/cache/WebView/Crashpad: No such file or directory (2)
+12-30 02:41:43.576  8525  8551 W cr_ChildProcLH: Create a new ChildConnectionAllocator with package name = com.google.android.webview, sandboxed = true
+12-30 02:41:43.579  2290  2290 D Zygote  : Forked child process 8553
+12-30 02:41:43.583  8553  8553 W ProcessService: Unexpected CPU variant for X86 using defaults: x86_64
+12-30 02:41:43.586  1897  2463 I ActivityManager: Start proc 8553:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0i8 for  {com.coastlinecode.kidarmor/org.chromium.content.app.SandboxedProcessService0}
+12-30 02:41:43.591  1897  1933 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.591  1897  1933 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-30 02:41:43.591  1897  1933 W InputReader: Device has associated, but no associated display id.
+12-30 02:41:43.594  8553  8553 I LoadedApk: No resource references to update in package com.google.android.webview
+12-30 02:41:43.594  8553  8553 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-30 02:41:43.594  8553  8553 I cr_ChildProcessService: Creating new ChildProcessService pid=8553
+12-30 02:41:43.601  3036  8027 I MicroRecognitionRunner: Detection finished
+12-30 02:41:43.627  8524  8524 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 02:41:43.637  3036  3414 D EGL_emulation: eglMakeCurrent: 0xc36c0060: ver 3 0 (tinfo 0xe060f910)
+12-30 02:41:43.644  8524  8524 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-30 02:41:43.644  8524  8524 I AndroidRuntime: Using default boot image
+12-30 02:41:43.644  8524  8524 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-30 02:41:43.644  8524  8524 I AndroidRuntime: Leaving lock profiling enabled
+12-30 02:41:43.645  8524  8524 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-30 02:41:43.646  8524  8524 I app_process: Core platform API reporting enabled, enforcing=false
+12-30 02:41:43.648  2640  3203 D EGL_emulation: eglMakeCurrent: 0x74503ea37140: ver 3 0 (tinfo 0x74503e929740)
+12-30 02:41:43.673  8525  8525 I KA_LIFE : web viewer ready before the first screen
+12-30 02:41:43.681  1736  1757 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-30 02:41:43.686  1736  1757 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-30 02:41:43.707  8524  8524 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-30 02:41:43.710  8524  8524 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+12-30 02:41:43.710  8524  8524 I app_process: The ClassLoaderContext is a special shared library.
+12-30 02:41:43.710  8524  8524 I app_process: The ClassLoaderContext is a special shared library.
+12-30 02:41:43.716  8524  8524 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-30 02:41:43.718  8524  8524 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 02:41:43.723  8525  8525 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-30 02:41:43.724  8525  8598 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-30 02:41:43.724  8525  8598 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-30 02:41:43.725  8525  8525 I KA_LIFE : onCreate restored=false
+12-30 02:41:43.729  1897  1937 E memtrack: Couldn't load memtrack module
+12-30 02:41:43.729  1897  1937 W android.os.Debug: failed to get memory consumption info: -1
+12-30 02:41:43.733  1897  1897 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-30 02:41:43.622  8524  8524 W app_process: type=1400 audit(0.0:243): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=7650 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-30 02:41:43.642  8524  8524 I chatty  : uid=2000(shell) app_process identical 1 line
+12-30 02:41:43.642  8524  8524 W app_process: type=1400 audit(0.0:245): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=7650 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-30 02:41:43.743  8525  8598 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-30 02:41:43.744  8525  8598 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-30 02:41:43.744  8525  8598 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-30 02:41:43.712  8525  8525 W RenderThread: type=1400 audit(0.0:246): avc: denied { write } for name="property_service" dev="tmpfs" ino=7744 scontext=u:r:untrusted_app:s0:c149,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.coastlinecode.kidarmor
+12-30 02:41:43.784  8525  8525 D Capacitor: Starting BridgeActivity
+12-30 02:41:43.801  8525  8525 W necode.kidarmo: Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:43.801  8525  8525 W necode.kidarmo: Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-30 02:41:43.812  8525  8576 W cr_media: Requires BLUETOOTH permission
+12-30 02:41:43.852  8553  8570 I cr_LibraryLoader: Time to load native libraries: 0 ms (timestamps 6411-6411)
+12-30 02:41:43.853  8553  8570 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-30 02:41:43.853  8553  8570 I cr_LibraryLoader: Expected native library version number "74.0.3729.185", actual native library version number "74.0.3729.185"
+12-30 02:41:43.869  8525  8607 D HostConnection: HostConnection::get() New Host Connection established 0x74503c7a3a20, tid 8607
+12-30 02:41:43.877  8525  8607 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-30 02:41:43.892  8525  8572 I necode.kidarmo: Waiting for a blocking GC Alloc
+12-30 02:41:43.904  8525  8572 I necode.kidarmo: WaitForGcToComplete blocked Alloc on ClassLinker for 11.976ms
+12-30 02:41:43.904  8525  8572 I necode.kidarmo: Starting a blocking GC Alloc
+12-30 02:41:43.908  8525  8584 D HostConnection: HostConnection::get() New Host Connection established 0x74508ab69460, tid 8584
+12-30 02:41:43.910  8525  8607 D EGL_emulation: eglCreateContext: 0x74503c7a3c00: maj 3 min 0 rcv 3
+12-30 02:41:43.910  8525  8607 D EGL_emulation: eglMakeCurrent: 0x74503c7a3c00: ver 3 0 (tinfo 0x74503c7f3da0)
+12-30 02:41:43.910  8525  8584 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-30 02:41:43.911  8525  8584 D EGL_emulation: eglCreateContext: 0x74508ab69500: maj 3 min 0 rcv 3
+12-30 02:41:43.914  8525  8584 D EGL_emulation: eglMakeCurrent: 0x74508ab69500: ver 3 0 (tinfo 0x74508aba70c0)
+12-30 02:41:43.922  1709  1709 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9850880
+12-30 02:41:43.923  1569  1569 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-30 02:41:43.923  8525  8584 W Gralloc3: mapper 3.x is not supported
+12-30 02:41:43.924  8525  8584 D HostConnection: createUnique: call
+12-30 02:41:43.924  8525  8584 D HostConnection: HostConnection::get() New Host Connection established 0x74503bf963e0, tid 8584
+12-30 02:41:43.924  8525  8584 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-30 02:41:43.951  8525  8584 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-30 02:41:43.952  8525  8584 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff6000 size 0x2000
+12-30 02:41:43.952  1709  1709 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9850880
+12-30 02:41:43.959  1709  1709 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9850880
+12-30 02:41:43.962  8525  8607 I VideoCapabilities: Unsupported profile 4 for video/mp4v-es
+12-30 02:41:43.963  8525  8607 W cr_MediaCodecUtil: HW encoder for video/avc is not available on this device.
+12-30 02:41:43.964  8525  8607 D EGL_emulation: eglCreateContext: 0x74503c5d9aa0: maj 3 min 0 rcv 3
+12-30 02:41:43.964  8525  8607 D EGL_emulation: eglMakeCurrent: 0x74503c5d9aa0: ver 3 0 (tinfo 0x74503c7f3da0)
+12-30 02:41:43.968  8525  8607 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.013  8525  8607 I chatty  : uid=10149(com.coastlinecode.kidarmor) Chrome_InProcGp identical 2 lines
+12-30 02:41:44.013  8525  8607 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.068  1897  2194 I system_server: Starting a blocking GC Alloc
+12-30 02:41:44.068  1897  2194 I system_server: Starting a blocking GC Alloc
+12-30 02:41:44.070  1897  2147 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:44.075  1897  2194 I system_server: Alloc young concurrent copying GC freed 4980(468KB) AllocSpace objects, 3(124KB) LOS objects, 31% free, 10MB/16MB, paused 14us total 6.146ms
+12-30 02:41:44.075  1897  2147 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.063ms
+12-30 02:41:44.075  1897  2147 I system_server: Starting a blocking GC Alloc
+12-30 02:41:44.122  8525  8584 D EGL_emulation: eglMakeCurrent: 0x74508ab69500: ver 3 0 (tinfo 0x74508aba70c0)
+12-30 02:41:44.122  8525  8607 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.126  8525  8607 I chatty  : uid=10149(com.coastlinecode.kidarmor) Chrome_InProcGp identical 2 lines
+12-30 02:41:44.126  8525  8607 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.135  8525  8584 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.135  8525  8584 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-30 02:41:44.639  1897  1937 I ActivityTaskManager: Displayed com.coastlinecode.kidarmor/.MainActivity: +1s174ms
+12-30 02:41:44.701  2077  2306 D EGL_emulation: eglMakeCurrent: 0x74508aa64820: ver 3 0 (tinfo 0x74508aa18e60)
+12-30 02:41:44.710  2077  2306 D EGL_emulation: eglMakeCurrent: 0x74508aa64820: ver 3 0 (tinfo 0x74508aa18e60)
+12-30 02:41:44.861  1897  1937 E memtrack: Couldn't load memtrack module
+12-30 02:41:44.861  1897  1937 W android.os.Debug: failed to get memory consumption info: -1
+12-30 02:41:44.873  3036  3295 W SearchServiceCore: Abort, client detached.
+12-30 02:41:44.882  3036  3311 I PBSessionCacheImpl: Deleted sessionId[86705461319] from persistence.
+12-30 02:41:45.482  1772  1772 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-30 02:41:45.531  1785  1785 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-30 02:41:45.634  8525  8572 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-30 02:41:46.293  8524  8524 W AccessibilityNodeInfoDumper: Fetch time: 35ms
+12-30 02:41:46.293  1897  2173 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@35bfb93
+12-30 02:41:46.294  1897  1897 V SettingsProvider: Notifying for 0: content://settings/secure/accessibility_enabled
+12-30 02:41:46.295  1897  3248 I system_server: Starting a blocking GC Alloc
+12-30 02:41:46.295  1897  3248 I system_server: Starting a blocking GC Alloc
+12-30 02:41:46.295  1897  2173 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:46.295  1897  2010 I system_server: Waiting for a blocking GC Alloc
+12-30 02:41:46.300  1897  3248 I system_server: Alloc young concurrent copying GC freed 1288(353KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 11MB/16MB, paused 15us total 5.664ms
+12-30 02:41:46.300  1897  2173 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.112ms
+12-30 02:41:46.300  1897  2173 I system_server: Starting a blocking GC Alloc
+12-30 02:41:46.300  1897  2010 I system_server: WaitForGcToComplete blocked Alloc on HeapTrim for 5.166ms
+12-30 02:41:46.300  1897  2010 I system_server: Starting a blocking GC Alloc
+12-30 02:41:46.302  8524  8524 D AndroidRuntime: Shutting down VM
+12-30 02:41:46.322  1897  1937 E memtrack: Couldn't load memtrack module
+12-30 02:41:46.322  1897  1937 W android.os.Debug: failed to get memory consumption info: -1
